@@ -415,5 +415,42 @@
         "location": "寿都ターミナル・港町・岩内ターミナルの路線表"
       }
     ]
+  },
+  "hokkaido:eniwa": {
+    "status": "approved",
+    "checked": "2026-11-29",
+    "scope": "2026年4月6日更新。現金との併用、利用できる期間、対象施設。交通欄。エコバスとエコタク。2025年4月17日更新。返納後の回数券・申請期限",
+    "paragraphs": [
+      {
+        "text": "恵庭市の令和8年度の健康増進助成券は、対象施設一覧にあるエコバスやエコタクで利用できます。市の案内では現金との併用や複数枚の利用ができ、釣銭と再発行はありません。各施設の使い方は利用先に確認してください。",
+        "sources": [
+          1,
+          2
+        ]
+      },
+      {
+        "text": "免許を返納してエコバス・エコタクの共通回数券を希望する場合は、健康増進助成券とは申請方法が異なります。市の返納案内では返納日から6か月以内に、取消通知書の写しなどを添えて申請します。",
+        "sources": [
+          3
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "恵庭市「令和8年度高齢者健康増進助成券事業について」",
+        "url": "https://www.city.eniwa.hokkaido.jp/soshikikarasagasu/hokenhukushibu/kaigofukushika/kaigo_koreishafukushi/kaigoyobou/9595.html",
+        "location": "2026年4月6日更新。現金との併用、利用できる期間、対象施設"
+      },
+      {
+        "label": "恵庭市「助成券が利用できる施設一覧」",
+        "url": "https://www.city.eniwa.hokkaido.jp/material/files/group/27/riyousisetuitiran.pdf",
+        "location": "交通欄。エコバスとエコタク"
+      },
+      {
+        "label": "恵庭市「市内公共交通の新規利用者拡大事業について」",
+        "url": "https://www.city.eniwa.hokkaido.jp/kurashi/kurashi_tetsuzuki/kotsu/eniwacommunitytaxi/9447.html",
+        "location": "2025年4月17日更新。返納後の回数券・申請期限"
+      }
+    ]
   }
 }
