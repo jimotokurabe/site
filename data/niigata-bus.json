@@ -1882,13 +1882,15 @@
           "fare": "1回の乗車で複数枚利用可。不足分・釣銭の扱いは窓口確認。",
           "routes": "バスで利用。具体的な対象路線・運行事業者は高齢者支援課へ確認。",
           "apply": "民生委員を経由して申請書を市へ提出。作成後は郵送提出も可。",
-          "notes": [],
+          "notes": [
+            "同一敷地内や隣接地に65歳未満の親族がいる場合の除外は、65歳以上の高齢者世帯に属する75歳以上の要件に付記されています。"
+          ],
           "sources": [
             {
               "url": "https://www.city.joetsu.niigata.jp/soshiki/koureisya/lifeguide-246.html",
-              "label": "高齢者外出支援助成",
+              "label": "上越市・高齢者外出支援助成事業",
               "updated": "2026-09-14",
-              "checked": "2026-10-07"
+              "checked": "2026-11-29"
             },
             {
               "url": "https://www.city.joetsu.niigata.jp/uploaded/attachment/249834.pdf",
@@ -1897,15 +1899,16 @@
               "checked": "2026-10-07"
             }
           ],
-          "current": "needs_confirmation"
+          "current": "needs_confirmation",
+          "checked": "2026-11-29"
         }
       ],
       "sources": [
         {
           "url": "https://www.city.joetsu.niigata.jp/soshiki/koureisya/lifeguide-246.html",
-          "label": "高齢者外出支援助成",
+          "label": "上越市・高齢者外出支援助成事業",
           "updated": "2026-09-14",
-          "checked": "2026-10-07"
+          "checked": "2026-11-29"
         },
         {
           "url": "https://www.city.joetsu.niigata.jp/uploaded/attachment/249834.pdf",

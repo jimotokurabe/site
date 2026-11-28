@@ -509,13 +509,15 @@
           "fare": "通常150円が80円。支払い時に証明書か返納カードを提示。提示なしは割引不可。",
           "routes": "くるくるバス、北部循環バス、南部循環線、高江・土川線、川内港シャトルバス、串木野新港線、市内横断シャトルバス等。現在の対象路線は地域公共交通担当へ確認。",
           "apply": "支払い時に証明書を提示。返納カードは令和9年3月31日で発行終了予定、交付済みは継続利用可。",
-          "notes": [],
+          "notes": [
+            "既に交付された自主返納カードは、令和9年4月以降も提示して割引を受けられます。"
+          ],
           "sources": [
             {
               "url": "https://www.city.satsumasendai.lg.jp/soshiki/1008/2/4_1/1/3233.html",
-              "label": "高齢者の運転免許証自主返納に対するコミュニティ交通運賃割引制度のご案内",
+              "label": "薩摩川内市・自主返納後のコミュニティ交通運賃割引",
               "updated": "2026-08-21",
-              "checked": "2026-10-07"
+              "checked": "2026-11-29"
             },
             {
               "url": "https://www.city.satsumasendai.lg.jp/soshiki/1042/2/11-2/1/17467.html",
@@ -530,15 +532,16 @@
               "checked": "2026-10-07"
             }
           ],
-          "current": "needs_confirmation"
+          "current": "needs_confirmation",
+          "checked": "2026-11-29"
         }
       ],
       "sources": [
         {
           "url": "https://www.city.satsumasendai.lg.jp/soshiki/1008/2/4_1/1/3233.html",
-          "label": "高齢者の運転免許証自主返納に対するコミュニティ交通運賃割引制度のご案内／薩摩川内市",
+          "label": "薩摩川内市・自主返納後のコミュニティ交通運賃割引",
           "updated": "2026-08-21",
-          "checked": "2026-10-07"
+          "checked": "2026-11-29"
         },
         {
           "url": "https://www.city.satsumasendai.lg.jp/soshiki/1042/2/11-2/1/17467.html",

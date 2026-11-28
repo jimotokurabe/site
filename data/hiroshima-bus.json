@@ -390,24 +390,27 @@
           "fare": "1乗車枚数上限なし。残額は現金、IC/MOBIRY DAYS併用不可。介助者分は別負担。",
           "routes": "乗降のいずれかが市内の指定事業者バス。予約制高速バス除外。",
           "apply": "初回は地域包括ケア推進課・各支所出張所で本人確認書類。代理は本人と代理人書類。更新郵送希望は6月末まで、条件該当者は翌年から自動更新。",
-          "notes": [],
+          "notes": [
+            "紛失等による再交付はできません。"
+          ],
           "sources": [
             {
               "url": "https://www.city.higashihiroshima.lg.jp/soshiki/kenkofukushi/3/7/27328.html",
-              "label": "高齢者割引乗車券",
+              "label": "東広島市・高齢者割引乗車券",
               "updated": "2025-03-19",
-              "checked": "2026-10-06"
+              "checked": "2026-11-29"
             }
           ],
-          "current": "needs_confirmation"
+          "current": "needs_confirmation",
+          "checked": "2026-11-29"
         }
       ],
       "sources": [
         {
           "url": "https://www.city.higashihiroshima.lg.jp/soshiki/kenkofukushi/3/7/27328.html",
-          "label": "高齢者割引乗車券",
+          "label": "東広島市・高齢者割引乗車券",
           "updated": "2025-03-19",
-          "checked": "2026-10-06"
+          "checked": "2026-11-29"
         }
       ],
       "flag": "2025年3月更新のため、現年度条件・利用できる指定事業者を地域包括ケア推進課（082-420-0984）へ確認してください。"

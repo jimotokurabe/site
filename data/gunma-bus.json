@@ -1454,13 +1454,15 @@
           "fare": "定期券提示で無料乗車、本人のみ。",
           "routes": "おりひめバス全線。",
           "apply": "交通安全協会又は大間々分庁舎で返納し交付申請書写しを受領。1か月以内に市役所3階交通ビジョン推進室へ提出。代理申請可。",
-          "notes": [],
+          "notes": [
+            "返納日から1か月を過ぎると交付を申請できません。"
+          ],
           "sources": [
             {
               "url": "https://www.city.kiryu.lg.jp/kurashi/kotsu/1000999.html",
-              "label": "運転免許証自主返納に係る路線バス等無料乗車券の交付｜桐生市ホームページ",
+              "label": "桐生市・自主返納に係る無料乗車券",
               "updated": "2025-06-27",
-              "checked": "2026-10-07"
+              "checked": "2026-11-29"
             },
             {
               "url": "https://www.city.kiryu.lg.jp/kurashi/kotsu/bus/1000992.html",
@@ -1469,7 +1471,8 @@
               "checked": "2026-10-07"
             }
           ],
-          "current": "needs_confirmation"
+          "current": "needs_confirmation",
+          "checked": "2026-11-29"
         }
       ],
       "sources": [
@@ -1487,9 +1490,9 @@
         },
         {
           "url": "https://www.city.kiryu.lg.jp/kurashi/kotsu/1000999.html",
-          "label": "運転免許証自主返納に係る路線バス等無料乗車券の交付｜桐生市ホームページ",
+          "label": "桐生市・自主返納に係る無料乗車券",
           "updated": "2025-06-27",
-          "checked": "2026-10-07"
+          "checked": "2026-11-29"
         }
       ],
       "flag": "利用方法2025/4/16、返納案内2025/6/27。定期券の現行手続きは交通ビジョン推進室0277-48-9041へ確認してください。"

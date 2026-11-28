@@ -127,31 +127,28 @@
           "fare": "カードを降車時にかざして無料。未交付の場合100円と利用案内に記載。",
           "routes": "春日市コミュニティバス「やよい」。",
           "apply": "市役所都市計画課へ住所・氏名・生年月日を確認できる公的本人確認書類。代理は本人記載委任状＋本人と代理の確認書類。平日8:30～17:00。",
-          "notes": [],
+          "notes": [
+            "高齢者ICカードに有効期限はありません。転出などで対象外になったときは返還してください。"
+          ],
           "sources": [
-            {
-              "url": "https://www.city.kasuga.fukuoka.jp/kurashi/douro/yayoi/1014883.html",
-              "label": "春日市コミュニティバス70歳以上運賃無料化｜春日市",
-              "updated": "2026-10-07",
-              "checked": "2026-10-07"
-            },
             {
               "url": "https://www.city.kasuga.fukuoka.jp/miryoku/yayoi/1002693.html",
               "label": "利用案内｜春日市",
               "updated": "2025-10-01",
               "checked": "2026-10-07"
+            },
+            {
+              "url": "https://www.city.kasuga.fukuoka.jp/kurashi/douro/yayoi/1018900.html",
+              "label": "春日市・コミュニティバス高齢者及び障がい者運賃無料化",
+              "updated": "2026-11-24",
+              "checked": "2026-11-29"
             }
           ],
-          "current": "document_checked"
+          "current": "document_checked",
+          "checked": "2026-11-29"
         }
       ],
       "sources": [
-        {
-          "url": "https://www.city.kasuga.fukuoka.jp/kurashi/douro/yayoi/1014883.html",
-          "label": "春日市コミュニティバス70歳以上運賃無料化｜春日市",
-          "updated": "2026-10-07",
-          "checked": "2026-10-07"
-        },
         {
           "url": "https://www.city.kasuga.fukuoka.jp/miryoku/yayoi/1002693.html",
           "label": "利用案内｜春日市",
@@ -163,6 +160,12 @@
           "label": "交通安全対策｜春日市",
           "updated": "2026-02-18",
           "checked": "2026-10-07"
+        },
+        {
+          "url": "https://www.city.kasuga.fukuoka.jp/kurashi/douro/yayoi/1018900.html",
+          "label": "春日市・コミュニティバス高齢者及び障がい者運賃無料化",
+          "updated": "2026-11-24",
+          "checked": "2026-11-29"
         }
       ],
       "flag": "無料乗車証の条件は令和8年10月7日更新の案内で確認。通常運賃の利用案内は1年以上前のため、都市計画課（092-584-1135）へ確認してください。 旧返納支援の終了案内もあわせてご確認ください。"
