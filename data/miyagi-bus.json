@@ -253,18 +253,25 @@
           "eligibility": "岩沼市内に住所を有する70歳以上で今後自主返納予定、有効期限内の免許。",
           "benefit": "申請日から6か月無料乗車証。1人1回。",
           "fare": "無料乗車証で無料。",
-          "routes": "岩沼市民バス・岩沼AI乗合バス。",
+          "routes": "岩沼市民バス・岩沼AI乗合バス。デマンド型乗合タクシーも対象。",
           "apply": "有効期限内の運転免許証の写しを用意し生活環境課へ。",
           "notes": [],
           "sources": [
             {
               "url": "https://www.city.iwanuma.miyagi.jp/kurashi/kotsu/kotsu-anzen/unntennmennkyosyouzisyuhennnou.html",
-              "label": "市の高齢者運転免許証自主返納支援事業のお知らせ",
+              "label": "岩沼市・高齢者運転免許証自主返納支援事業",
               "updated": "2024-09-25",
-              "checked": "2026-10-07"
+              "checked": "2026-11-29"
+            },
+            {
+              "url": "https://www.city.iwanuma.miyagi.jp/kurashi/kotsu/shimin-bus/",
+              "label": "岩沼市・市民バス",
+              "updated": "2026-11-11",
+              "checked": "2026-11-29"
             }
           ],
-          "current": "needs_confirmation"
+          "current": "needs_confirmation",
+          "checked": "2026-11-29"
         },
         {
           "name": "市民バス70歳以上運賃",
@@ -275,33 +282,36 @@
           "fare": "1回100円、1日券200円。定期1か月3,500円・3か月9,950円・6か月18,900円。",
           "routes": "岩沼市民バス全路線。",
           "apply": "1日券は車内。定期券は玉浦コミュニティセンター・宮交観光サービス岩沼旅行センターで平日9～17時。年齢確認方法は記載なし。",
-          "notes": [],
+          "notes": [
+            "市の運賃表に70歳以上の金額を掲載。年齢確認書類・居住要件は同表に記載なし。"
+          ],
           "sources": [
             {
               "url": "https://www.city.iwanuma.miyagi.jp/kurashi/kotsu/shimin-bus/",
-              "label": "市民バス運賃・定期券",
-              "updated": "2026-10-06",
-              "checked": "2026-10-07"
+              "label": "岩沼市・市民バス",
+              "updated": "2026-11-11",
+              "checked": "2026-11-29"
             }
           ],
-          "current": "needs_confirmation"
+          "current": "document_checked",
+          "checked": "2026-11-29"
         }
       ],
       "sources": [
         {
           "url": "https://www.city.iwanuma.miyagi.jp/kurashi/kotsu/kotsu-anzen/unntennmennkyosyouzisyuhennnou.html",
-          "label": "市の高齢者運転免許証自主返納支援事業のお知らせ",
+          "label": "岩沼市・高齢者運転免許証自主返納支援事業",
           "updated": "2024-09-25",
-          "checked": "2026-10-07"
+          "checked": "2026-11-29"
         },
         {
           "url": "https://www.city.iwanuma.miyagi.jp/kurashi/kotsu/shimin-bus/",
-          "label": "市民バス運賃・定期券",
-          "updated": "2026-10-06",
-          "checked": "2026-10-07"
+          "label": "岩沼市・市民バス",
+          "updated": "2026-11-11",
+          "checked": "2026-11-29"
         }
       ],
-      "flag": "返納支援は2024年9月25日更新の古い案内。現行条件と70歳以上割引の年齢確認方法は生活環境課（0223-23-0584）へ確認。"
+      "flag": "返納支援の詳細は2024年9月25日更新の案内。現行の返納手続きや、70歳以上割引の年齢確認方法は生活環境課（0223-23-0584）へ確認してください。"
     },
     {
       "slug": "tomiya",

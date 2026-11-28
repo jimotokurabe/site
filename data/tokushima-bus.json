@@ -124,22 +124,25 @@
           "fare": "優待券を降車時に提示すると対象区間無料。提示なしは通常運賃。",
           "routes": "地域バス全路線・全区間と、徳島バスの鳴門市内区間（大麻線・引田線は全区間）。",
           "apply": "6か月以内の顔が明確な写真（縦3cm×横2.5cm）を持って長寿介護課で申請。オンライン申請も可。",
-          "notes": [],
+          "notes": [
+            "大麻線・引田線は市外にまたがっても優待券で全区間無料。優待券の有効期限・更新方法は案内に記載なし。"
+          ],
           "sources": [
             {
               "url": "https://www.city.naruto.lg.jp/faq/245/",
-              "label": "高齢者の交通料金に対する助成（無料バス優待券など）はありますか",
+              "label": "鳴門市・高齢者の交通料金に対する助成",
               "updated": "2026-02-10",
-              "checked": "2026-10-07"
+              "checked": "2026-11-29"
             },
             {
               "url": "https://www.city.naruto.lg.jp/docs/2025040100082/",
-              "label": "鳴門市地域バス",
+              "label": "鳴門市・地域バス",
               "updated": "2026-04-14",
-              "checked": "2026-10-07"
+              "checked": "2026-11-29"
             }
           ],
-          "current": "needs_confirmation"
+          "current": "needs_confirmation",
+          "checked": "2026-11-29"
         },
         {
           "name": "地域バス運転免許自主返納者割引",
@@ -171,15 +174,15 @@
       "sources": [
         {
           "url": "https://www.city.naruto.lg.jp/faq/245/",
-          "label": "高齢者の交通料金に対する助成（無料バス優待券など）はありますか",
+          "label": "鳴門市・高齢者の交通料金に対する助成",
           "updated": "2026-02-10",
-          "checked": "2026-10-07"
+          "checked": "2026-11-29"
         },
         {
           "url": "https://www.city.naruto.lg.jp/docs/2025040100082/",
-          "label": "鳴門市地域バス",
+          "label": "鳴門市・地域バス",
           "updated": "2026-04-14",
-          "checked": "2026-10-07"
+          "checked": "2026-11-29"
         },
         {
           "url": "https://www.city.naruto.lg.jp/contents/reiki_int/reiki_honbun/o003RG00000811.html",

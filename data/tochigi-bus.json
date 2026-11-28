@@ -927,13 +927,15 @@
           "fare": "支援カードで無料。",
           "routes": "佐野市生活路線バスさーのって号。",
           "apply": "取消通知書を本庁5階市民生活課・行政センター/指定支所へ持参、又は申請書と必要書類を市民生活課へ郵送。市民生活課以外はカード後日郵送。",
-          "notes": [],
+          "notes": [
+            "市民生活課以外で申請した場合、カードは後日郵送で、到着まで1週間程度かかります。"
+          ],
           "sources": [
             {
               "url": "https://www.city.sano.lg.jp/soshikiichiran/shimin/shiminseikatsu/gyomuannai/6/19754.html",
-              "label": "運転免許証自主返納支援事業／佐野市",
+              "label": "佐野市・運転免許証自主返納支援事業",
               "updated": "2026-01-26",
-              "checked": "2026-10-07"
+              "checked": "2026-11-29"
             },
             {
               "url": "https://www.city.sano.lg.jp/material/files/group/25/jishuhennouR8.pdf",
@@ -948,7 +950,8 @@
               "checked": "2026-10-07"
             }
           ],
-          "current": "needs_confirmation"
+          "current": "document_checked",
+          "checked": "2026-11-29"
         }
       ],
       "sources": [
@@ -966,9 +969,9 @@
         },
         {
           "url": "https://www.city.sano.lg.jp/soshikiichiran/shimin/shiminseikatsu/gyomuannai/6/19754.html",
-          "label": "運転免許証自主返納支援事業／佐野市",
+          "label": "佐野市・運転免許証自主返納支援事業",
           "updated": "2026-01-26",
-          "checked": "2026-10-07"
+          "checked": "2026-11-29"
         },
         {
           "url": "https://www.city.sano.lg.jp/material/files/group/25/jishuhennouR8.pdf",

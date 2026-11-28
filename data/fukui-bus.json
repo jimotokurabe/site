@@ -447,35 +447,44 @@
           "eligibility": "有効期間内のすべての運転免許を正式自主返納した65歳以上の越前市民。",
           "benefit": "市民バスのろっさが無期限無料。",
           "fare": "降車時、運転経歴証明書又は市の運転免許自主返納証明証を運転手に提示して無料。",
-          "routes": "越前市市民バスのろっさ。現行各便の適用詳細は市へ確認。",
+          "routes": "のろっさの市街地循環北・南東・南西ルート。時刻表は令和8年10月1日改正。",
           "apply": "経歴証明書取得済みなら市証の申請不要。市証は取消通知書・本人確認書類を地域交通課又は今立総合支所へ持参、約30分で交付。",
-          "notes": [],
+          "notes": [
+            "のろっさは月曜〜土曜（祝日を含む）に運行。日曜・年末年始は運休。"
+          ],
           "sources": [
             {
               "url": "https://www.city.echizen.lg.jp/office/030/015/communitybus.html",
-              "label": "運転免許自主返納者を支援しています - 越前市",
+              "label": "越前市・運転免許自主返納者の支援",
               "updated": "2025-08-07",
-              "checked": "2026-10-07"
+              "checked": "2026-11-29"
+            },
+            {
+              "url": "https://www.city.echizen.lg.jp/office/030/015/shiminbasujikokuhyou.html",
+              "label": "越前市・市民バス「のろっさ」",
+              "updated": "2026-11-04",
+              "checked": "2026-11-29"
             }
           ],
-          "current": "needs_confirmation"
+          "current": "document_checked",
+          "checked": "2026-11-29"
         }
       ],
       "sources": [
         {
           "url": "https://www.city.echizen.lg.jp/office/030/015/communitybus.html",
-          "label": "運転免許自主返納者を支援しています - 越前市",
+          "label": "越前市・運転免許自主返納者の支援",
           "updated": "2025-08-07",
-          "checked": "2026-10-07"
+          "checked": "2026-11-29"
         },
         {
           "url": "https://www.city.echizen.lg.jp/office/030/015/shiminbasujikokuhyou.html",
-          "label": "市民バス「のろっさ」について - 越前市",
-          "updated": "2026-10-01",
-          "checked": "2026-10-07"
+          "label": "越前市・市民バス「のろっさ」",
+          "updated": "2026-11-04",
+          "checked": "2026-11-29"
         }
       ],
-      "flag": "返納案内2025/8/7。現在の無料対象便の詳細は地域交通課0778-22-3704へ確認してください。"
+      "flag": "返納証明の手続き案内は2025年8月更新です。詳細は地域交通課（0778-22-3704）へ確認してください。"
     },
     {
       "slug": "ikeda",
@@ -737,16 +746,19 @@
           "fare": "券でバス運賃に充当。券枚数・不足額精算は記載なし。",
           "routes": "市コミュニティバス・ぐるっと敦賀周遊バス・福井鉄道バス市内各路線。",
           "apply": "申請不要、R8/4月上中旬に郵送。未着は長寿健康課へ。",
-          "notes": [],
+          "notes": [
+            "交付を受けた本人のみ利用できます。郵送で届かない場合は長寿健康課へ。"
+          ],
           "sources": [
             {
               "url": "https://www.city.tsuruga.lg.jp/page/2547.html",
-              "label": "高齢者外出支援券の交付及び利用について - 敦賀市ホームページ（長寿健康課）",
-              "updated": "",
-              "checked": "2026-10-07"
+              "label": "敦賀市・令和8年度高齢者外出支援券",
+              "updated": "2026-08-01",
+              "checked": "2026-11-29"
             }
           ],
-          "current": "needs_confirmation"
+          "current": "needs_confirmation",
+          "checked": "2026-11-29"
         },
         {
           "name": "自主返納バス・タクシー券",
@@ -756,14 +768,14 @@
           "benefit": "20,000円分、有効期限3年間。紛失再発行不可。",
           "fare": "利用券を運賃に充当。枚数・不足額精算は記載なし。",
           "routes": "敦賀市内コミュニティバス各路線・ぐるっと敦賀・福井鉄道若狭線。",
-          "apply": "警察署/教育センター返納時に同時申請可。別途市生活安全課でも申請可。",
+          "apply": "敦賀警察署・運転者教育センターで返納後に同時申請、又は市生活安全課へ。取消通知書と本人確認証、又は運転経歴証明書を用意。代理申請は委任状が必要。",
           "notes": [],
           "sources": [
             {
               "url": "https://www.city.tsuruga.lg.jp/page/1299.html",
-              "label": "運転免許自主返納支援事業 - 敦賀市ホームページ（生活安全課）",
-              "updated": "",
-              "checked": "2026-10-07"
+              "label": "敦賀市・運転免許自主返納支援事業",
+              "updated": "2026-02-25",
+              "checked": "2026-11-29"
             },
             {
               "url": "https://www.pref.fukui.lg.jp/doc/kenan/koutuu/menkyohennoutirasi_d/fil/simachi080601.pdf",
@@ -772,7 +784,8 @@
               "checked": "2026-10-07"
             }
           ],
-          "current": "needs_confirmation"
+          "current": "needs_confirmation",
+          "checked": "2026-11-29"
         },
         {
           "name": "免許失効バス・タクシー券",
@@ -804,15 +817,15 @@
       "sources": [
         {
           "url": "https://www.city.tsuruga.lg.jp/page/2547.html",
-          "label": "高齢者外出支援券の交付及び利用について - 敦賀市ホームページ（長寿健康課）",
-          "updated": "",
-          "checked": "2026-10-07"
+          "label": "敦賀市・令和8年度高齢者外出支援券",
+          "updated": "2026-08-01",
+          "checked": "2026-11-29"
         },
         {
           "url": "https://www.city.tsuruga.lg.jp/page/1299.html",
-          "label": "運転免許自主返納支援事業 - 敦賀市ホームページ（生活安全課）",
-          "updated": "",
-          "checked": "2026-10-07"
+          "label": "敦賀市・運転免許自主返納支援事業",
+          "updated": "2026-02-25",
+          "checked": "2026-11-29"
         },
         {
           "url": "https://www.pref.fukui.lg.jp/doc/kenan/koutuu/menkyohennoutirasi_d/fil/simachi080601.pdf",
@@ -1380,22 +1393,25 @@
           "fare": "割引券を運賃に充当、釣り銭なし。不足額精算方法は記載なし。",
           "routes": "若狭町営バス又はデマンドタクシー。具体的バス路線名は記載なし。",
           "apply": "申請書・本人確認書類と取消通知書又は経歴証明書コピーを三方庁舎環境安全課又は上中庁舎上中窓口へ。上中受付は書類確認後記録郵便で券発送。",
-          "notes": [],
+          "notes": [
+            "町のチラシでは、上中窓口で受け付けた場合は書類確認後に記録郵便で送付します。"
+          ],
           "sources": [
             {
               "url": "https://www.town.fukui-wakasa.lg.jp/soshiki/kankyoanzenka/gyomuannai/7/486.html",
-              "label": "運転免許自主返納サポート制度／若狭町",
+              "label": "若狭町・運転免許自主返納サポート制度",
               "updated": "2026-06-08",
-              "checked": "2026-10-07"
+              "checked": "2026-11-29"
             },
             {
               "url": "https://www.town.fukui-wakasa.lg.jp/material/files/group/8/hennnousupport.pdf",
-              "label": "若狭町運転免許自主返納サポート制度チラシ",
+              "label": "若狭町・自主返納サポート制度チラシ",
               "updated": "",
-              "checked": "2026-10-07"
+              "checked": "2026-11-29"
             }
           ],
-          "current": "needs_confirmation"
+          "current": "needs_confirmation",
+          "checked": "2026-11-29"
         },
         {
           "name": "免許失効町営バス等割引乗車券",
@@ -1406,36 +1422,39 @@
           "fare": "割引券を運賃に充当、釣り銭なし。不足額精算方法は記載なし。",
           "routes": "若狭町営バス又はデマンドタクシー。具体的バス路線名は記載なし。",
           "apply": "申請書・本人確認書類と経歴証明書コピーを三方庁舎環境安全課又は上中庁舎上中窓口へ。上中受付は書類確認後記録郵便で券発送。",
-          "notes": [],
+          "notes": [
+            "町のチラシでは、上中窓口で受け付けた場合は書類確認後に記録郵便で送付します。"
+          ],
           "sources": [
             {
               "url": "https://www.town.fukui-wakasa.lg.jp/soshiki/kankyoanzenka/gyomuannai/7/486.html",
-              "label": "運転免許自主返納サポート制度／若狭町",
+              "label": "若狭町・運転免許自主返納サポート制度",
               "updated": "2026-06-08",
-              "checked": "2026-10-07"
+              "checked": "2026-11-29"
             },
             {
               "url": "https://www.town.fukui-wakasa.lg.jp/material/files/group/8/hennnousupport.pdf",
-              "label": "若狭町運転免許自主返納サポート制度チラシ",
+              "label": "若狭町・自主返納サポート制度チラシ",
               "updated": "",
-              "checked": "2026-10-07"
+              "checked": "2026-11-29"
             }
           ],
-          "current": "needs_confirmation"
+          "current": "needs_confirmation",
+          "checked": "2026-11-29"
         }
       ],
       "sources": [
         {
           "url": "https://www.town.fukui-wakasa.lg.jp/soshiki/kankyoanzenka/gyomuannai/7/486.html",
-          "label": "運転免許自主返納サポート制度／若狭町",
+          "label": "若狭町・運転免許自主返納サポート制度",
           "updated": "2026-06-08",
-          "checked": "2026-10-07"
+          "checked": "2026-11-29"
         },
         {
           "url": "https://www.town.fukui-wakasa.lg.jp/material/files/group/8/hennnousupport.pdf",
-          "label": "若狭町運転免許自主返納サポート制度チラシ",
+          "label": "若狭町・自主返納サポート制度チラシ",
           "updated": "",
-          "checked": "2026-10-07"
+          "checked": "2026-11-29"
         }
       ],
       "flag": "現行ページ2026/6/8、リンクされたチラシは更新日なし。100円券不足額の精算、現在の対象バス路線は環境安全課0770-45-9126へ確認してください。"

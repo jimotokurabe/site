@@ -1122,22 +1122,25 @@
           "fare": "複数枚・現金併用可、釣銭なし。回数券・定期券購入可。本人のみ。",
           "routes": "登録施設のうちエコバス（富士交通）。各施設の使用方法を確認。",
           "apply": "市から対象者へ送付。未着・対象判定は介護福祉課0123-33-3131内線1224へ。",
-          "notes": [],
+          "notes": [
+            "紛失等による助成券の再発行はありません。使用方法は利用先へ確認してください。"
+          ],
           "sources": [
             {
               "url": "https://www.city.eniwa.hokkaido.jp/soshikikarasagasu/hokenhukushibu/kaigofukushika/kaigo_koreishafukushi/kaigoyobou/9595.html",
-              "label": "恵庭市・R8高齢者健康増進助成券",
+              "label": "恵庭市・令和8年度高齢者健康増進助成券",
               "updated": "2026-04-06",
-              "checked": "2026-10-07"
+              "checked": "2026-11-29"
             },
             {
               "url": "https://www.city.eniwa.hokkaido.jp/material/files/group/27/riyousisetuitiran.pdf",
-              "label": "恵庭市・対象施設一覧",
+              "label": "恵庭市・助成券が利用できる施設一覧",
               "updated": "",
-              "checked": "2026-10-07"
+              "checked": "2026-11-29"
             }
           ],
-          "current": "needs_confirmation"
+          "current": "needs_confirmation",
+          "checked": "2026-11-29"
         },
         {
           "name": "免許証返納者へのエコバス・エコタク回数券",
@@ -1163,15 +1166,15 @@
       "sources": [
         {
           "url": "https://www.city.eniwa.hokkaido.jp/soshikikarasagasu/hokenhukushibu/kaigofukushika/kaigo_koreishafukushi/kaigoyobou/9595.html",
-          "label": "恵庭市・R8高齢者健康増進助成券",
+          "label": "恵庭市・令和8年度高齢者健康増進助成券",
           "updated": "2026-04-06",
-          "checked": "2026-10-07"
+          "checked": "2026-11-29"
         },
         {
           "url": "https://www.city.eniwa.hokkaido.jp/material/files/group/27/riyousisetuitiran.pdf",
-          "label": "恵庭市・対象施設一覧",
+          "label": "恵庭市・助成券が利用できる施設一覧",
           "updated": "",
-          "checked": "2026-10-07"
+          "checked": "2026-11-29"
         },
         {
           "url": "https://www.city.eniwa.hokkaido.jp/kurashi/kurashi_tetsuzuki/kotsu/eniwacommunitytaxi/9447.html",

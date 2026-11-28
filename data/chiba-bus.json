@@ -1283,18 +1283,19 @@
           "eligibility": "要介護・要支援認定者本人。認定されている介護保険証を提示。年齢・居住条件の記載なし。",
           "benefit": "循環バス運賃割引。",
           "fare": "100円（大人300円）。",
-          "routes": "東金市内循環バス福岡路線・豊成路線。",
+          "routes": "市内循環バスの福岡路線・豊成路線。",
           "apply": "乗車時に介護保険証を乗務員へ提示。",
           "notes": [],
           "sources": [
             {
               "url": "https://www.city.togane.chiba.jp/0000000762.html",
-              "label": "市内循環バス | 東金市ホームページ",
+              "label": "東金市・市内循環バス",
               "updated": "2025-04-01",
-              "checked": "2026-10-06"
+              "checked": "2026-11-29"
             }
           ],
-          "current": "needs_confirmation"
+          "current": "needs_confirmation",
+          "checked": "2026-11-29"
         },
         {
           "name": "自主返納者循環バス割引",
@@ -1303,15 +1304,15 @@
           "eligibility": "運転免許自主返納者で運転経歴証明書を提示する方。年齢・居住条件の記載なし。",
           "benefit": "循環バス運賃割引。",
           "fare": "100円（大人300円）。",
-          "routes": "東金市内循環バス。",
+          "routes": "市内循環バスの福岡路線・豊成路線。",
           "apply": "運転経歴証明書を乗務員へ提示。",
           "notes": [],
           "sources": [
             {
               "url": "https://www.city.togane.chiba.jp/0000000762.html",
-              "label": "市内循環バス | 東金市ホームページ",
+              "label": "東金市・市内循環バス",
               "updated": "2025-04-01",
-              "checked": "2026-10-06"
+              "checked": "2026-11-29"
             },
             {
               "url": "https://www.city.togane.chiba.jp/0000000764.html",
@@ -1320,15 +1321,16 @@
               "checked": "2026-10-06"
             }
           ],
-          "current": "needs_confirmation"
+          "current": "needs_confirmation",
+          "checked": "2026-11-29"
         }
       ],
       "sources": [
         {
           "url": "https://www.city.togane.chiba.jp/0000000762.html",
-          "label": "市内循環バス | 東金市ホームページ",
+          "label": "東金市・市内循環バス",
           "updated": "2025-04-01",
-          "checked": "2026-10-06"
+          "checked": "2026-11-29"
         },
         {
           "url": "https://www.city.togane.chiba.jp/0000000764.html",
