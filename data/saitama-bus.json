@@ -247,24 +247,39 @@
           "sources": [
             {
               "url": "https://www.city.niiza.lg.jp/soshiki/18/niibush202104.html",
-              "label": "にいバス利用案内",
+              "label": "新座市・にいバス利用案内",
               "updated": "2025-09-02",
-              "checked": "2026-10-06"
+              "checked": "2026-11-29"
+            },
+            {
+              "url": "https://www.city.niiza.lg.jp/site/digital-niiza/siminmuke-tetuduki.html",
+              "label": "新座市・デジタル市役所（無料乗車証申請）",
+              "updated": "2026-06-03",
+              "checked": "2026-11-29"
             }
           ],
-          "current": "needs_confirmation",
-          "notes": []
+          "current": "document_checked",
+          "notes": [
+            "無料乗車証を持つ方は、別コースに乗り継ぐ際も乗継ぎ券は不要です。"
+          ],
+          "checked": "2026-11-29"
         }
       ],
       "sources": [
         {
           "url": "https://www.city.niiza.lg.jp/soshiki/18/niibush202104.html",
-          "label": "にいバス利用案内",
+          "label": "新座市・にいバス利用案内",
           "updated": "2025-09-02",
-          "checked": "2026-10-06"
+          "checked": "2026-11-29"
+        },
+        {
+          "url": "https://www.city.niiza.lg.jp/site/digital-niiza/siminmuke-tetuduki.html",
+          "label": "新座市・デジタル市役所（無料乗車証申請）",
+          "updated": "2026-06-03",
+          "checked": "2026-11-29"
         }
       ],
-      "flag": "案内の更新日が未記載または1年以上前のため現行条件の確認が必要です。交通政策課 048-477-2484。"
+      "flag": "令和8年6月に無料乗車証の受付継続を確認。乗継ぎや利用条件は2025年9月更新の案内に基づきます。交通政策課 048-477-2484。"
     },
     {
       "slug": "fujimi",
@@ -284,21 +299,24 @@
           "sources": [
             {
               "url": "https://www.city.fujimi.saitama.jp/kurashi_tetsuzuki/05douro/bus/shinai_junkan/bus.html",
-              "label": "ふれあい号・特別乗車証",
-              "updated": "2026-10-01",
-              "checked": "2026-10-06"
+              "label": "富士見市・ふれあい号／特別乗車証",
+              "updated": "2026-10-26",
+              "checked": "2026-11-29"
             }
           ],
           "current": "document_checked",
-          "notes": []
+          "notes": [
+            "市役所で別路線へ1回乗り継ぐ場合は、運転手から乗継券を受け取ります。"
+          ],
+          "checked": "2026-11-29"
         }
       ],
       "sources": [
         {
           "url": "https://www.city.fujimi.saitama.jp/kurashi_tetsuzuki/05douro/bus/shinai_junkan/bus.html",
-          "label": "ふれあい号・特別乗車証",
-          "updated": "2026-10-01",
-          "checked": "2026-10-06"
+          "label": "富士見市・ふれあい号／特別乗車証",
+          "updated": "2026-10-26",
+          "checked": "2026-11-29"
         }
       ],
       "flag": "都市計画課公共交通グループ 049-252-7128。"
@@ -889,13 +907,22 @@
           "sources": [
             {
               "url": "https://www.city.ageo.lg.jp/page/386276.html",
-              "label": "ぐるっとくん特別乗車証",
+              "label": "上尾市・ぐるっとくん特別乗車証",
               "updated": "2025-01-28",
-              "checked": "2026-10-06"
+              "checked": "2026-11-29"
+            },
+            {
+              "url": "https://www.city.ageo.lg.jp/page/36-shinaijunkanbusguruttokun.html",
+              "label": "上尾市・市内循環バス「ぐるっとくん」",
+              "updated": "2026-10-27",
+              "checked": "2026-11-29"
             }
           ],
           "current": "needs_confirmation",
-          "notes": []
+          "notes": [
+            "市の専用案内は、受付後おおむね1か月で住所宛てに郵送と案内しています。"
+          ],
+          "checked": "2026-11-29"
         },
         {
           "name": "自主返納ぐるっとくん回数券",
@@ -921,18 +948,24 @@
       "sources": [
         {
           "url": "https://www.city.ageo.lg.jp/page/386276.html",
-          "label": "ぐるっとくん特別乗車証",
+          "label": "上尾市・ぐるっとくん特別乗車証",
           "updated": "2025-01-28",
-          "checked": "2026-10-06"
+          "checked": "2026-11-29"
         },
         {
           "url": "https://www.city.ageo.lg.jp/page/03612011201.html",
           "label": "自主返納者支援",
           "updated": "2026-09-18",
           "checked": "2026-10-06"
+        },
+        {
+          "url": "https://www.city.ageo.lg.jp/page/36-shinaijunkanbusguruttokun.html",
+          "label": "上尾市・市内循環バス「ぐるっとくん」",
+          "updated": "2026-10-27",
+          "checked": "2026-11-29"
         }
       ],
-      "flag": "案内の日付が未記載または1年以上前のため現行条件は確認が必要です。通常証の案内に住民条件の詳しい記載がないため要確認。交通防犯課 048-775-5138。"
+      "flag": "令和8年10月の運行案内で75歳以上・特別乗車証提示の100円を確認。通常証の詳細な居住要件は案内に記載なし。交通防犯課 048-775-5138。"
     },
     {
       "slug": "okegawa",
