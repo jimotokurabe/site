@@ -1128,30 +1128,36 @@
       "slug": "fujieda",
       "name": "藤枝市",
       "status": "active",
-      "summary": "公式に70歳以上・所得段階条件付きの3000円分のbus等乗車券の案内があります。根拠が2023年のため現年度の継続・引換期間は未確認です。",
+      "summary": "令和8年度の藤の里ふれあい乗車券は、70歳以上で前年の介護保険料段階1〜3などの要件を満たす人に3,000円分。",
       "programs": [
         {
           "name": "藤の里ふれあい乗車券",
           "kind": "voucher",
           "age_min": 70,
-          "eligibility": "4月1日現在70歳以上で、前年度4月の介護保険料所得段階1〜3の方。要介護4・5又は介護老人福祉施設等入所入居者を除く。",
-          "benefit": "3000円分。路線・自主運行bus券、ゆらく線券、taxi券のいずれか一つ。",
+          "eligibility": "市内在住の70歳以上で、前年度4月の介護保険料所得段階1〜3。要介護4・5又は介護老人福祉施設等の入所・入居者を除く。",
+          "benefit": "令和8年度は3,000円分。路線バス・ゆらく線・タクシー券のうち一つを選択。",
           "fare": "差額精算方法・券の使用期限は本文に記載なし。",
           "routes": "しずてつジャストライン路線bus・市自主運行bus（乗車又は降車が市内停留所）、又はゆらく線。",
-          "apply": "市から届くはがきと引換。地域包括ケア推進課は2月末まで、岡部支所・文化センター・地区交流センター・生涯学習センターは7月末までと旧本文が案内。",
+          "apply": "対象者には5月下旬ごろ案内はがき。交付場所・引換期限の年度内運用は市へ確認。",
           "notes": [
-            "原文更新日は2023年4月1日。令和8年度の継続・引換期間・券期限は未確認。"
+            "令和8年度の対象・券額・選択肢は2026年3月広報で確認。交付場所と引換期限は当年度の詳細を市に確認。"
           ],
           "sources": [
             {
               "url": "https://www.city.fujieda.shizuoka.jp/soshiki/kenkofukushi/chiikihokatsu/gyomu/3_/1445914652357.html",
               "label": "藤の里ふれあい乗車券",
               "updated": "2023-04-01",
-              "checked": "2026-10-31"
+              "checked": "2026-12-03"
+            },
+            {
+              "url": "https://www.city.fujieda.shizuoka.jp/material/files/group/1/202603koho.pdf",
+              "label": "広報ふじえだ 2026年3月号",
+              "updated": "",
+              "checked": "2026-12-03"
             }
           ],
-          "current": "needs_confirmation",
-          "checked": "2026-10-31"
+          "current": "document_checked",
+          "checked": "2026-12-03"
         }
       ],
       "sources": [
@@ -1159,16 +1165,22 @@
           "url": "https://www.city.fujieda.shizuoka.jp/kurashi/bus/noriaitaxi/20922.html",
           "label": "高齢者等外出支援デマンドバス",
           "updated": "2022-06-29",
-          "checked": "2026-10-06"
+          "checked": "2026-12-03"
         },
         {
           "url": "https://www.city.fujieda.shizuoka.jp/soshiki/kenkofukushi/chiikihokatsu/gyomu/3_/1445914652357.html",
           "label": "藤の里ふれあい乗車券",
           "updated": "2023-04-01",
-          "checked": "2026-10-31"
+          "checked": "2026-12-03"
+        },
+        {
+          "url": "https://www.city.fujieda.shizuoka.jp/material/files/group/1/202603koho.pdf",
+          "label": "広報ふじえだ 2026年3月号（藤の里ふれあい乗車券）",
+          "updated": "",
+          "checked": "2026-12-03"
         }
       ],
-      "flag": "2023年4月の原文です。令和8年度の継続・引換期間・券の使用期限と差額精算は地域包括ケア推進課（054-643-3225）へ確認してください。"
+      "flag": "令和8年度の対象・券種・3,000円分は市広報2026年3月号で確認。交付場所・交換期限の年度内取扱いは地域包括ケア推進課（054-643-3225）へ確認してください。"
     },
     {
       "slug": "makinohara",
