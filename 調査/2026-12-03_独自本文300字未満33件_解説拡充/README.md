@@ -18,4 +18,4 @@
 
 ## PR
 
-PR URL: 作成後に記入。マージはしていない。
+[PR #343](https://github.com/jimotokurabe/site/pull/343) を作成し、GitHub表示は OPEN・MERGEABLE、レビュー／CIチェックの報告なし。マージはしていない。
