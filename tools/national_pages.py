@@ -11,6 +11,11 @@ from site_header import apply_site_header
 from seo_markup import apply as apply_seo_markup
 
 SIBLINGS_EACH_SIDE = 4
+# Keep older deep links that were present in the published city pages.
+PUBLISHED_LEGACY_IDS = {
+    'osaka-menkyo-henno/settsu.html': {'deadline', 'calc-out', 'calc-date'},
+    'tokyo-menkyo-henno/katsushika.html': {'deadline', 'calc-out', 'calc-date'},
+}
 
 
 def pref_orders(paths):
@@ -98,6 +103,7 @@ def finalize(path, relative, legacy_ids, draft, orders=None):
     siblings_section(soup, relative, orders or {})
     # Keep pre-existing deep links working when sections move into city pages.
     ids = {node['id'] for node in soup.select('[id]')}
+    legacy_ids = set(legacy_ids) | PUBLISHED_LEGACY_IDS.get(relative, set())
     for old_id in sorted(legacy_ids - ids):
         target = soup.select_one('#procedure') if old_id.startswith('step-') else None
         target = target or soup.select_one('#support') if old_id == 'bus' else target
