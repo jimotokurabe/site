@@ -1138,10 +1138,30 @@
               "url": "https://www.city.imizu.toyama.jp/guide/svGuideDtl.aspx?servno=25693",
               "label": "射水市・自主返納支援",
               "updated": "2026-07-01",
-              "checked": "2026-10-07"
+              "checked": "2026-12-03"
             }
           ],
           "current": "document_checked"
+        },
+        {
+          "name": "自主返納者の万葉線回数券",
+          "kind": "henno",
+          "age_min": 65,
+          "eligibility": "市に住民票があり申請時65歳以上、自主返納した人。返納後1年以内に申請。4種支援から1つ選択。",
+          "benefit": "2万円相当分。",
+          "fare": "回数券で運賃を支払い。有効期限・差額の扱いは公式ページに記載なし。",
+          "routes": "万葉線。",
+          "apply": "生活安全課へ窓口・郵送・オンラインで申請。申請書、取消通知書、公的身分証明書等、写真（3cm×2.4cm）が必要。郵送は返納後1年以内の消印有効。",
+          "notes": [],
+          "sources": [
+            {
+              "url": "https://www.city.imizu.toyama.jp/guide/svGuideDtl.aspx?servno=25693",
+              "label": "射水市・自主返納支援",
+              "updated": "2026-07-01",
+              "checked": "2026-12-03"
+            }
+          ],
+          "current": "needs_confirmation"
         },
         {
           "name": "自主返納者の加越能バス回数券",
@@ -1158,7 +1178,7 @@
               "url": "https://www.city.imizu.toyama.jp/guide/svGuideDtl.aspx?servno=25693",
               "label": "射水市・自主返納支援",
               "updated": "2026-07-01",
-              "checked": "2026-10-07"
+              "checked": "2026-12-03"
             }
           ],
           "current": "needs_confirmation"
@@ -1178,13 +1198,13 @@
               "url": "https://www.city.imizu.toyama.jp/guide/svGuideDtl.aspx?servno=25693",
               "label": "射水市・自主返納支援",
               "updated": "2026-07-01",
-              "checked": "2026-10-07"
+              "checked": "2026-12-03"
             },
             {
               "url": "https://www.chitetsu.co.jp/?page_id=47335",
               "label": "富山地方鉄道・IC対応フィーダーバス",
               "updated": "",
-              "checked": "2026-10-07"
+              "checked": "2026-12-03"
             }
           ],
           "current": "needs_confirmation"
@@ -1195,16 +1215,16 @@
           "url": "https://www.city.imizu.toyama.jp/guide/svGuideDtl.aspx?servno=25693",
           "label": "射水市・自主返納支援",
           "updated": "2026-07-01",
-          "checked": "2026-10-07"
+          "checked": "2026-12-03"
         },
         {
           "url": "https://www.chitetsu.co.jp/?page_id=47335",
           "label": "富山地方鉄道・IC対応フィーダーバス",
           "updated": "",
-          "checked": "2026-10-07"
+          "checked": "2026-12-03"
         }
       ],
-      "flag": "回数券・ICカードの対象路線、有効期限、差額の支払いは生活安全課・交通事業者へ確認してください。"
+      "flag": "万葉線・加越能バス回数券と地鉄ICの有効期限、差額の支払い・対象範囲は市生活安全課または交通事業者へ確認してください。"
     },
     {
       "slug": "tonami",
