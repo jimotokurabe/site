@@ -50,4 +50,4 @@
 - テスト：Python unittest 97件成功。全国比較DOMは47県・6,044記録、県比較DOM、家族メモDOM、計測DOMが成功。全国DOMの期待件数は射水の選択肢追加後の6,044件に合わせた。
 - 表示：Playwright標準確認167チェックは再実行で失敗0。対象市ページ5件（射水・和歌山・観音寺・彦根・東根）を320/390px、計10表示で確認し、横はみ出しなし。対象18ページの既存835 ID欠落0。`check_compact_city.py` は1,741自治体・47県・939共通値、issues 0。
 - 全国原文検査は既知の神戸市の終了したICOCA注記1件のみ。PR対象外で、最新mainでも同じ内容の不一致がある。Playwright標準確認は初回に別市の印刷状態・320px拡大表示で失敗が出たが、再実行では167項目すべて通過した。`check_benefit_integration.py` の固定baselineは古い `8765f097` で、main以降の全国データ更新をすべて差分として報告するため、今回の変更判定には使用しない。
-- 独自本文：`audit.py` の基点は `origin/main`。候補版の結果と300字未満の残件は[`audit-base`](audit-base/監査結果.json)・[`audit-candidate`](audit-candidate/監査結果.json)・各TSVに記録する。
+- 独自本文：`audit.py` は基点 `6bde0948` と候補 `0b5710dd` を比較。300字未満は32件から32件で増減なし。基点・候補の自治体別一覧と監査集計、各300字未満一覧を[`audit-base`](audit-base/監査結果.json)・[`audit-candidate`](audit-candidate/監査結果.json)・各TSVに保存した。
