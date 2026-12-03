@@ -202,7 +202,7 @@
       "slug": "noshiro",
       "name": "能代市",
       "status": "active",
-      "summary": "65歳以上の市民は市内対象バスを1乗車上限200円で利用できる案内があります。",
+      "summary": "市内在住65歳以上の方は、秋北バスの対象となる市内区間で運賃が1乗車上限200円になります。",
       "programs": [
         {
           "name": "元気・交流200円バス",
@@ -210,8 +210,8 @@
           "age_min": 65,
           "eligibility": "能代市内に住所を有する65歳以上の人。",
           "benefit": "対象路線の運賃上限を200円に軽減。",
-          "fare": "市内1乗車上限200円。市外をまたぐ場合は市内最後のバス停から市外乗降車までの正規運賃を加算。",
-          "routes": "秋北バス一般路線とコミュニティバスではるん。はまなす・しののめと高速バス除外。",
+          "fare": "要綱で確認した市内一般路線は1乗車上限200円。市外区間を含む場合の精算は未確認。",
+          "routes": "要綱で確認した区間は秋北バス一般路線の能代市内の停留所間。はまなす号・しののめ号は対象外。",
           "apply": "介護保険被保険者証（緑色）を乗務員に提示。2025年4月から乗車証申請不要。",
           "notes": [],
           "sources": [
@@ -219,13 +219,19 @@
               "url": "https://www.city.noshiro.lg.jp/kurashi/fukushi/korei/zaitaku/514",
               "label": "市の元気・交流200円バス",
               "updated": "2025-04-04",
-              "checked": "2026-10-07"
+              "checked": "2026-12-03"
             },
             {
               "url": "https://www.city.noshiro.lg.jp/up/files/www/kurashi/fukushi/korei/zaitaku/R7_%E5%85%83%E6%B0%97%E4%BA%A4%E6%B5%81200%E5%86%86%E3%83%90%E3%82%B9%E3%83%81%E3%83%A9%E3%82%B7.pdf",
               "label": "元気・交流200円バスチラシ（令和7年4月変更）",
               "updated": "",
-              "checked": "2026-10-07"
+              "checked": "2026-12-03"
+            },
+            {
+              "url": "https://www.city.noshiro.lg.jp/up/files/www/section/somu/somu/youkou/%E5%91%8A%E7%A4%BA%E7%AC%AC37%E5%8F%B7%E3%80%80%E8%83%BD%E4%BB%A3%E5%B8%82%E9%AB%98%E9%BD%A2%E8%80%85%E3%81%AB%E5%AF%BE%E3%81%99%E3%82%8B%E3%83%90%E3%82%B9%E6%96%99%E9%87%91%E6%94%AF%E6%8F%B4%E5%88%B6%E5%BA%A6%EF%BC%88%E5%85%83%E6%B0%97_%E4%BA%A4%E6%B5%81%EF%BC%92%EF%BC%90%EF%BC%90%E5%86%86%E3%83%90%E3%82%B9%EF%BC%89%E5%AE%9F%E6%96%BD%E8%A6%81%E7%B6%B1.pdf",
+              "label": "能代市元気・交流200円バス実施要綱",
+              "updated": "2025-03-31",
+              "checked": "2026-12-03"
             }
           ],
           "current": "needs_confirmation"
@@ -236,16 +242,16 @@
           "url": "https://www.city.noshiro.lg.jp/kurashi/fukushi/korei/zaitaku/514",
           "label": "市の元気・交流200円バス",
           "updated": "2025-04-04",
-          "checked": "2026-10-07"
+          "checked": "2026-12-03"
         },
         {
           "url": "https://www.city.noshiro.lg.jp/up/files/www/kurashi/fukushi/korei/zaitaku/R7_%E5%85%83%E6%B0%97%E4%BA%A4%E6%B5%81200%E5%86%86%E3%83%90%E3%82%B9%E3%83%81%E3%83%A9%E3%82%B7.pdf",
           "label": "元気・交流200円バスチラシ（令和7年4月変更）",
           "updated": "",
-          "checked": "2026-10-07"
+          "checked": "2026-12-03"
         }
       ],
-      "flag": "ページ更新2025年4月4日、チラシも令和7年のため1年以上前。現行条件は長寿いきがい課長寿社会係（0185-89-2156）で確認してください。"
+      "flag": "市の案内・チラシと実施要綱で、「ではるん」及び市外をまたぐ乗車の記載範囲が異なります。現行の対象範囲と精算は長寿社会係（0185-89-2156）に確認してください。"
     },
     {
       "slug": "kosaka",
@@ -268,7 +274,7 @@
               "url": "https://www.town.kosaka.akita.jp/machinososhiki/somuka/kikakuzaiseihan/kotsu-kikan/chonaibus_kotsu/2422.html",
               "label": "町のかぶきんパス助成",
               "updated": "2026-04-01",
-              "checked": "2026-10-07"
+              "checked": "2026-12-03"
             }
           ],
           "current": "document_checked"
@@ -288,10 +294,22 @@
               "url": "https://www.town.kosaka.akita.jp/machinososhiki/somuka/kikakuzaiseihan/kotsu-kikan/chonaibus_kotsu/2481.html",
               "label": "町の自主返納支援",
               "updated": "2024-04-30",
-              "checked": "2026-10-07"
+              "checked": "2026-12-03"
+            },
+            {
+              "url": "https://www.town.kosaka.akita.jp/material/files/group/4/menkyo-yoko.pdf",
+              "label": "小坂町運転免許証自主返納支援事業実施要綱",
+              "updated": "",
+              "checked": "2026-12-03"
+            },
+            {
+              "url": "https://www.town.kosaka.akita.jp/material/files/group/4/koutsu-keikaku.pdf",
+              "label": "小坂町地域公共交通計画",
+              "updated": "",
+              "checked": "2026-12-03"
             }
           ],
-          "current": "needs_confirmation"
+          "current": "document_checked"
         }
       ],
       "sources": [
@@ -299,16 +317,16 @@
           "url": "https://www.town.kosaka.akita.jp/machinososhiki/somuka/kikakuzaiseihan/kotsu-kikan/chonaibus_kotsu/2481.html",
           "label": "町の自主返納支援",
           "updated": "2024-04-30",
-          "checked": "2026-10-07"
+          "checked": "2026-12-03"
         },
         {
           "url": "https://www.town.kosaka.akita.jp/machinososhiki/somuka/kikakuzaiseihan/kotsu-kikan/chonaibus_kotsu/2422.html",
           "label": "町のかぶきんパス助成",
           "updated": "2026-04-01",
-          "checked": "2026-10-07"
+          "checked": "2026-12-03"
         }
       ],
-      "flag": "自主返納案内は2024年4月30日で1年以上前のため現行交付条件は総務課企画財政班（0186-29-3907）へ。かぶきんパスの2026年10月販売窓口変更を確認。"
+      "flag": "返納割引券は町の実施要綱と地域公共交通計画を照合。かぶきんパスの購入窓口は2026年10月から変更。"
     },
     {
       "slug": "kamikoani",
@@ -383,13 +401,13 @@
           "url": "https://www.town.mitane.akita.jp/soshikikarasagasu/kikakuseisakuka/1/860.html",
           "label": "公式の交通・高齢者福祉案内",
           "updated": "2025-04-07",
-          "checked": "2026-10-07"
+          "checked": "2026-12-03"
         },
         {
           "url": "https://www.town.mitane.akita.jp/kurashi_tetsuzuki/fureai_junkaibus/index.html",
           "label": "公式の交通・高齢者福祉案内",
           "updated": "",
-          "checked": "2026-10-07"
+          "checked": "2026-12-03"
         }
       ],
       "flag": "交通案内は令和8年時刻表を案内する一方、表示更新日は2025年4月7日で1年以上前。高齢者・返納者独自助成の有無は企画政策課へ。"
@@ -476,13 +494,13 @@
           "url": "https://www.city.oga.akita.jp/soshik/kikakuseisakuka/doro_kotsu/1/4069.html",
           "label": "公式の交通・高齢者福祉案内",
           "updated": "2024-05-20",
-          "checked": "2026-10-07"
+          "checked": "2026-12-03"
         },
         {
           "url": "https://www.city.oga.akita.jp/living_information/kenko_iryo_fukushi/koreishafukushi/1654.html",
           "label": "公式の交通・高齢者福祉案内",
           "updated": "2024-07-01",
-          "checked": "2026-10-07"
+          "checked": "2026-12-03"
         }
       ],
       "flag": "交通・福祉案内の更新は2024年で1年以上前。高齢者・返納者のバス助成有無は企画政策課又は介護サービス課へ。"
@@ -589,14 +607,20 @@
           "benefit": "村内無料定期券を交付。",
           "fare": "村内無料。",
           "routes": "大潟村マイタウンバス村内区間。",
-          "apply": "記載なし。",
+          "apply": "村広報では、本人か家族が役場福祉保健課窓口で受取。現在の受付は福祉保健課（0185-45-2114）へ確認。",
           "notes": [],
           "sources": [
             {
               "url": "https://www.vill.ogata.akita.jp/uploads/public/archive_0000003504_00/%E5%A4%A7%E6%BD%9F%E6%9D%91%E8%80%81%E4%BA%BA%E4%BF%9D%E5%81%A5%E7%A6%8F%E7%A5%89%E8%A8%88%E7%94%BB%E3%83%BB%E5%A4%A7%E6%BD%9F%E6%9D%919%E6%9C%9F%E4%BB%8B%E8%AD%B7%E4%BF%9D%E9%99%BA%E4%BA%8B%E6%A5%AD%E8%A8%88%E7%94%BB.pdf",
               "label": "村老人保健福祉計画・第9期介護保険計画（高齢者バス利用支援）",
               "updated": "",
-              "checked": "2026-10-07"
+              "checked": "2026-12-03"
+            },
+            {
+              "url": "https://www.vill.ogata.akita.jp/uploads/public/archive_0000003070_00/yyyymm.pdf",
+              "label": "広報おおがた（村内のバス利用を支援します）",
+              "updated": "",
+              "checked": "2026-12-03"
             }
           ],
           "current": "needs_confirmation"
@@ -609,14 +633,22 @@
           "benefit": "村内無料定期券を交付。",
           "fare": "村内無料。",
           "routes": "大潟村マイタウンバス村内区間。",
-          "apply": "記載なし。",
-          "notes": [],
+          "apply": "村広報では、本人か家族が役場福祉保健課窓口で受取。現在の受付は福祉保健課（0185-45-2114）へ確認。",
+          "notes": [
+            "村広報には返納者が降車時に運転経歴証明書を提示する方法も記載。現在の取扱いは要確認。"
+          ],
           "sources": [
             {
               "url": "https://www.vill.ogata.akita.jp/uploads/public/archive_0000003504_00/%E5%A4%A7%E6%BD%9F%E6%9D%91%E8%80%81%E4%BA%BA%E4%BF%9D%E5%81%A5%E7%A6%8F%E7%A5%89%E8%A8%88%E7%94%BB%E3%83%BB%E5%A4%A7%E6%BD%9F%E6%9D%919%E6%9C%9F%E4%BB%8B%E8%AD%B7%E4%BF%9D%E9%99%BA%E4%BA%8B%E6%A5%AD%E8%A8%88%E7%94%BB.pdf",
               "label": "村老人保健福祉計画・第9期介護保険計画（高齢者バス利用支援）",
               "updated": "",
-              "checked": "2026-10-07"
+              "checked": "2026-12-03"
+            },
+            {
+              "url": "https://www.vill.ogata.akita.jp/uploads/public/archive_0000003070_00/yyyymm.pdf",
+              "label": "広報おおがた（村内のバス利用を支援します）",
+              "updated": "",
+              "checked": "2026-12-03"
             }
           ],
           "current": "needs_confirmation"
@@ -627,10 +659,10 @@
           "url": "https://www.vill.ogata.akita.jp/uploads/public/archive_0000003504_00/%E5%A4%A7%E6%BD%9F%E6%9D%91%E8%80%81%E4%BA%BA%E4%BF%9D%E5%81%A5%E7%A6%8F%E7%A5%89%E8%A8%88%E7%94%BB%E3%83%BB%E5%A4%A7%E6%BD%9F%E6%9D%919%E6%9C%9F%E4%BB%8B%E8%AD%B7%E4%BF%9D%E9%99%BA%E4%BA%8B%E6%A5%AD%E8%A8%88%E7%94%BB.pdf",
           "label": "村老人保健福祉計画・第9期介護保険計画（高齢者バス利用支援）",
           "updated": "",
-          "checked": "2026-10-07"
+          "checked": "2026-12-03"
         }
       ],
-      "flag": "計画資料に案内がありますが、交付窓口・居住要件・現行路線の詳細は総務企画課（0185-45-2111）で確認してください。更新日記載なし。"
+      "flag": "計画に村内限定の無料定期券の記載あり。村広報の受取先・降車時の提示方法の現在の取扱いは福祉保健課（0185-45-2114）へ確認。"
     },
     {
       "slug": "yurihonjo",
@@ -646,14 +678,14 @@
           "benefit": "半額の利用者証を交付、住民基本台帳登載期間有効。",
           "fare": "コミュニティバス利用料金半額。",
           "routes": "市コミュニティバス。",
-          "apply": "生活環境課又は総合支所市民サービス課へ取消通知書＋年齢確認書類、又は運転経歴証明書を持参。",
+          "apply": "取消通知書と年齢確認書類、または運転経歴証明書を生活環境課か総合支所市民サービス課に持参。支所申請では利用者証は後日送付。",
           "notes": [],
           "sources": [
             {
               "url": "https://www.city.yurihonjo.lg.jp/1000006/1001994/1003976.html",
               "label": "市の65歳以上自主返納支援",
               "updated": "2026-08-18",
-              "checked": "2026-10-07"
+              "checked": "2026-12-03"
             }
           ],
           "current": "document_checked"
@@ -673,7 +705,13 @@
               "url": "https://www.city.yurihonjo.lg.jp/_res/projects/default_project/_page_/001/011/623/482-p16-2025-0415.txt",
               "label": "広報ゆりほんじょう2025年4月15日号16頁テキスト",
               "updated": "",
-              "checked": "2026-10-07"
+              "checked": "2026-12-03"
+            },
+            {
+              "url": "https://www.city.yurihonjo.lg.jp/_res/projects/default_project/_page_/001/012/108/20260116bunkakai.pdf",
+              "label": "由利本荘市地域公共交通計画の実施状況と次年度以降の取組（令和8年1月）",
+              "updated": "",
+              "checked": "2026-12-03"
             }
           ],
           "current": "needs_confirmation"
@@ -693,7 +731,13 @@
               "url": "https://www.city.yurihonjo.lg.jp/_res/projects/default_project/_page_/001/011/623/482-p16-2025-0415.txt",
               "label": "広報ゆりほんじょう2025年4月15日号16頁テキスト",
               "updated": "",
-              "checked": "2026-10-07"
+              "checked": "2026-12-03"
+            },
+            {
+              "url": "https://www.city.yurihonjo.lg.jp/_res/projects/default_project/_page_/001/012/108/20260116bunkakai.pdf",
+              "label": "由利本荘市地域公共交通計画の実施状況と次年度以降の取組（令和8年1月）",
+              "updated": "",
+              "checked": "2026-12-03"
             }
           ],
           "current": "needs_confirmation"
@@ -704,16 +748,16 @@
           "url": "https://www.city.yurihonjo.lg.jp/1000006/1001994/1003976.html",
           "label": "市の65歳以上自主返納支援",
           "updated": "2026-08-18",
-          "checked": "2026-10-07"
+          "checked": "2026-12-03"
         },
         {
           "url": "https://www.city.yurihonjo.lg.jp/_res/projects/default_project/_page_/001/011/623/482-p16-2025-0415.txt",
           "label": "広報ゆりほんじょう2025年4月15日号16頁テキスト",
           "updated": "",
-          "checked": "2026-10-07"
+          "checked": "2026-12-03"
         }
       ],
-      "flag": "ゴールドフリー定期券の条件は2025年4月広報で1年以上前。現行価格は地域づくり推進課（0184-24-6378）へ。更新日記載なし。旧半額補助資料と区別しました。"
+      "flag": "令和8年1月の交通計画資料は定期券補助の継続方針を記載。現在の購入負担額は地域づくり推進課（0184-24-6378）へ確認。市コミュニティバスの返納者半額利用者証は2026年8月の別案内で照合。"
     },
     {
       "slug": "nikaho",
@@ -734,18 +778,18 @@
           "sources": [
             {
               "url": "https://www.city.nikaho.akita.jp/soshikikarasagasu/renkei/gyomuannai/1_1/1477.html",
-              "label": "市のコミュニティバス案内",
+              "label": "にかほ市の公共交通(コミュニティバス)について／にかほ市公式サイト",
               "updated": "2026-09-28",
-              "checked": "2026-10-07"
+              "checked": "2026-12-03"
             },
             {
               "url": "https://www.city.nikaho.akita.jp/soshikikarasagasu/renkei/gyomuannai/1_1/5948.html",
               "label": "市の無料パス申請",
               "updated": "2025-01-16",
-              "checked": "2026-10-07"
+              "checked": "2026-12-03"
             }
           ],
-          "current": "needs_confirmation"
+          "current": "document_checked"
         },
         {
           "name": "コミュニティバス無料パス（返納者）",
@@ -760,18 +804,18 @@
           "sources": [
             {
               "url": "https://www.city.nikaho.akita.jp/soshikikarasagasu/renkei/gyomuannai/1_1/1477.html",
-              "label": "市のコミュニティバス案内",
+              "label": "にかほ市の公共交通(コミュニティバス)について／にかほ市公式サイト",
               "updated": "2026-09-28",
-              "checked": "2026-10-07"
+              "checked": "2026-12-03"
             },
             {
               "url": "https://www.city.nikaho.akita.jp/soshikikarasagasu/renkei/gyomuannai/1_1/5948.html",
               "label": "市の無料パス申請",
               "updated": "2025-01-16",
-              "checked": "2026-10-07"
+              "checked": "2026-12-03"
             }
           ],
-          "current": "needs_confirmation"
+          "current": "document_checked"
         }
       ],
       "sources": [
@@ -779,16 +823,16 @@
           "url": "https://www.city.nikaho.akita.jp/soshikikarasagasu/renkei/gyomuannai/1_1/1477.html",
           "label": "市のコミュニティバス案内",
           "updated": "2026-09-28",
-          "checked": "2026-10-07"
+          "checked": "2026-12-03"
         },
         {
           "url": "https://www.city.nikaho.akita.jp/soshikikarasagasu/renkei/gyomuannai/1_1/5948.html",
           "label": "市の無料パス申請",
           "updated": "2025-01-16",
-          "checked": "2026-10-07"
+          "checked": "2026-12-03"
         }
       ],
-      "flag": "無料パス申請案内は2025年1月で1年以上前。2026年9月の交通案内でも無料対象を確認しましたが、申請書類・現行窓口は連携推進課（0184-43-7510）へ。"
+      "flag": "2026年9月更新の運賃案内と無料パスの申請案内を照合。申請先の問い合わせは連携推進課（0184-43-7510）。"
     },
     {
       "slug": "daisen",
@@ -870,13 +914,13 @@
               "url": "https://www.city.semboku.akita.jp/citizens/menkyohenno_yuguseido.html",
               "label": "市の免許返納者優遇制度",
               "updated": "",
-              "checked": "2026-10-07"
+              "checked": "2026-12-03"
             },
             {
               "url": "https://www.city.semboku.akita.jp/citizens/10_14.html",
               "label": "市の返納・失効支援説明",
               "updated": "",
-              "checked": "2026-10-07"
+              "checked": "2026-12-03"
             }
           ],
           "current": "needs_confirmation"
@@ -896,13 +940,13 @@
               "url": "https://www.city.semboku.akita.jp/citizens/menkyohenno_yuguseido.html",
               "label": "市の免許返納者優遇制度",
               "updated": "",
-              "checked": "2026-10-07"
+              "checked": "2026-12-03"
             },
             {
               "url": "https://www.city.semboku.akita.jp/citizens/10_14.html",
               "label": "市の返納・失効支援説明",
               "updated": "",
-              "checked": "2026-10-07"
+              "checked": "2026-12-03"
             }
           ],
           "current": "needs_confirmation"
@@ -913,13 +957,13 @@
           "url": "https://www.city.semboku.akita.jp/citizens/menkyohenno_yuguseido.html",
           "label": "市の免許返納者優遇制度",
           "updated": "",
-          "checked": "2026-10-07"
+          "checked": "2026-12-03"
         },
         {
           "url": "https://www.city.semboku.akita.jp/citizens/10_14.html",
           "label": "市の返納・失効支援説明",
           "updated": "",
-          "checked": "2026-10-07"
+          "checked": "2026-12-03"
         }
       ],
       "flag": "更新日・居住や年齢の詳細記載なし。現行交付条件はまちづくり課（0187-43-3315）へ。自主返納と失効を分けて掲載。"
@@ -947,10 +991,10 @@
               "url": "https://www.city.yokote.lg.jp/fukushi/1001153/1012688/1003102.html",
               "label": "市の日常生活支援・交通助成券",
               "updated": "2026-10-19",
-              "checked": "2026-10-31"
+              "checked": "2026-12-03"
             }
           ],
-          "current": "needs_confirmation",
+          "current": "document_checked",
           "checked": "2026-10-31"
         },
         {
@@ -970,7 +1014,7 @@
               "url": "https://www.city.yokote.lg.jp/kurashi/1001144/1001292/1003816.html",
               "label": "市の自主返納サポート",
               "updated": "2026-05-22",
-              "checked": "2026-10-07"
+              "checked": "2026-12-03"
             }
           ],
           "current": "document_checked"
@@ -981,16 +1025,16 @@
           "url": "https://www.city.yokote.lg.jp/kurashi/1001144/1001292/1003816.html",
           "label": "市の自主返納サポート",
           "updated": "2026-05-22",
-          "checked": "2026-10-07"
+          "checked": "2026-12-03"
         },
         {
           "url": "https://www.city.yokote.lg.jp/fukushi/1001153/1012688/1003102.html",
           "label": "市の日常生活支援・交通助成券",
           "updated": "2026-10-19",
-          "checked": "2026-10-31"
+          "checked": "2026-12-03"
         }
       ],
-      "flag": "通常の交通助成券を使う際の運賃・差額・釣銭の扱いは、まるごと福祉課に確認してください。"
+      "flag": "2026年10月19日更新の市案内で交付額・対象・使える枚数・申請を確認。通常の交通助成券を使うときの差額・釣銭はまるごと福祉課へ確認。"
     },
     {
       "slug": "yuzawa",
@@ -1003,13 +1047,13 @@
           "url": "https://www.city-yuzawa.jp/soshiki/31/385.html",
           "label": "公式交通案内",
           "updated": "2025-06-03",
-          "checked": "2026-10-07"
+          "checked": "2026-12-03"
         },
         {
           "url": "https://www.city-yuzawa.jp/life/1/8/41/",
           "label": "公式高齢者・外出支援案内",
           "updated": "",
-          "checked": "2026-10-07"
+          "checked": "2026-12-03"
         }
       ],
       "flag": "返納者乗合タクシー又は移送・ライドシェアは本比較のバス助成対象外。日付のない又は古い案内を含むため、独自の高齢者・返納者バス助成の有無は企画課へ確認してください。"
