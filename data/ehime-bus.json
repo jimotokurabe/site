@@ -49,51 +49,30 @@
     {
       "slug": "saijo",
       "name": "西条市",
-      "status": "active",
-      "summary": "75歳以上の市民に、3,000円分のいきいきバス乗車券を1,000円で購入する制度が案内されています。",
-      "programs": [
-        {
-          "name": "いきいきバス乗車券購入助成",
-          "kind": "voucher",
-          "age_min": 75,
-          "eligibility": "市内に住所がある満75歳以上の方。返納不要。",
-          "benefit": "3,000円分の乗車券を1,000円で購入。旧計画では1回3冊まで、購入冊数・期限に制限なし。",
-          "fare": "利用者証を提示し乗車券で支払い。釣銭なし。",
-          "routes": "市内を運行する路線バス（高速バスを除く）。",
-          "apply": "市から利用者証を送付し、市役所・公民館等で乗車券を購入する案内です。現在の購入窓口・発行方法は地域福祉課0897-52-1292へ確認。",
-          "notes": [],
-          "sources": [
-            {
-              "url": "https://www.city.saijo.ehime.jp/soshiki/citypromo/r5kocho-2.html",
-              "label": "市・いきいきバスへの回答",
-              "updated": "2023-11-06",
-              "checked": "2026-10-07"
-            },
-            {
-              "url": "https://www.city.saijo.ehime.jp/uploaded/attachment/40079.pdf",
-              "label": "市・2020年3月交通計画素案の制度概要",
-              "updated": "",
-              "checked": "2026-10-07"
-            }
-          ],
-          "current": "needs_confirmation"
-        }
-      ],
+      "status": "ended",
+      "summary": "いきいきバス（高齢者路線バス利用助成事業）は2025年3月31日に終了しました。既に購入した乗車券も同日で有効期限を迎えています。",
+      "programs": [],
       "sources": [
         {
-          "url": "https://www.city.saijo.ehime.jp/soshiki/citypromo/r5kocho-2.html",
-          "label": "市・いきいきバスへの回答",
-          "updated": "2023-11-06",
-          "checked": "2026-10-07"
+          "url": "https://www.city.saijo.ehime.jp/uploaded/attachment/69824.pdf",
+          "label": "広報さいじょう2024年5月号・いきいきバス終了のお知らせ",
+          "updated": "",
+          "checked": "2026-12-04"
         },
         {
-          "url": "https://www.city.saijo.ehime.jp/uploaded/attachment/40079.pdf",
-          "label": "市・2020年3月交通計画素案の制度概要",
+          "url": "https://www.city.saijo.ehime.jp/uploaded/attachment/77942.pdf",
+          "label": "楠河公民館だより・いきいきバス事業終了報告",
           "updated": "",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
+        },
+        {
+          "url": "https://www.city.saijo.ehime.jp/uploaded/attachment/75747.pdf",
+          "label": "西条市地域公共交通計画",
+          "updated": "",
+          "checked": "2026-12-04"
         }
       ],
-      "flag": "対象・額を記す市の回答は2023年、路線・券の使い方は2020年資料です。現在の額・対象区間・受付を地域福祉課へ確認してください。"
+      "flag": "市広報と市の地域公共交通計画、公民館だよりの終了報告を照合。問い合わせは地域福祉課（0897-52-1292）。"
     },
     {
       "slug": "shikokuchuo",
@@ -318,28 +297,22 @@
           "age_min": 65,
           "eligibility": "東温市に住民登録し、返納時に満65歳以上。2017年9月1日以降に全ての免許を自主返納した方。失効は対象外。本人利用に限る。",
           "benefit": "5,000円分の全国交通系ICカードのチャージ券。タクシー券との選択で1人1回。現金引換不可。",
-          "fare": "チャージ後のIC残高で運賃を支払う。伊予鉄では現金との併用不可。不足時はチャージするか全額現金払い。",
+          "fare": "チャージ後に交通系ICカードの残高で支払う。カード購入費、チャージ券の有効期限と不足額精算は未確認。",
           "routes": "全国交通系ICに対応するバス。伊予鉄は新居浜特急バスの瀬戸内バス運行便・高速バスを除く。",
-          "apply": "返納と同時なら松山南警察署、後日なら市危機管理課へ申請書・取消通知書原本・穴のあいた旧免許証。同時申請は後2点省略可能。交付後は横河原駅・川内バスターミナル等でチャージ。カード購入費・チャージ券期限は市危機管理課（089-964-4483）へ確認。",
+          "apply": "市の危機管理課に申請。チャージ券は横河原駅や川内バスターミナルなどでチャージ。",
           "notes": [],
           "sources": [
             {
               "url": "https://www.city.toon.ehime.jp/soshiki/5/17272.html",
               "label": "運転免許返納サポート事業",
               "updated": "2025-04-18",
-              "checked": "2026-10-07"
+              "checked": "2026-12-04"
             },
             {
-              "url": "https://www.iyotetsu.co.jp/railbus/ticket/",
-              "label": "伊予鉄・全国交通系ICカードが使えるバス",
+              "url": "https://www.police.pref.ehime.jp/menkyokanri/maina/new/hennou/01jititai.pdf",
+              "label": "愛媛県警・自治体の自主返納支援一覧",
               "updated": "",
-              "checked": "2026-10-07"
-            },
-            {
-              "url": "https://www.iyotetsu.co.jp/railbus/icoca/guide.html",
-              "label": "伊予鉄・ICカードの運賃精算",
-              "updated": "",
-              "checked": "2026-10-07"
+              "checked": "2026-12-04"
             }
           ],
           "current": "needs_confirmation"
@@ -350,22 +323,16 @@
           "url": "https://www.city.toon.ehime.jp/soshiki/5/17272.html",
           "label": "運転免許返納サポート事業",
           "updated": "2025-04-18",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
         },
         {
-          "url": "https://www.iyotetsu.co.jp/railbus/ticket/",
-          "label": "伊予鉄・全国交通系ICカードが使えるバス",
+          "url": "https://www.police.pref.ehime.jp/menkyokanri/maina/new/hennou/01jititai.pdf",
+          "label": "愛媛県警・自治体の自主返納支援一覧",
           "updated": "",
-          "checked": "2026-10-07"
-        },
-        {
-          "url": "https://www.iyotetsu.co.jp/railbus/icoca/guide.html",
-          "label": "伊予鉄・ICカードの運賃精算",
-          "updated": "",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
         }
       ],
-      "flag": "市の対象・金額案内は2025年4月更新、IC利用案内は更新日未表示です。カード購入費とチャージ券の期限は危機管理課（089-964-4483）へ確認してください。タクシー券の1年期限をIC券に流用していません。"
+      "flag": "市案内と愛媛県警一覧で返納枠の金額を照合。カード購入費とICチャージ券の有効期限は危機管理課（089-964-4483）へ確認。"
     },
     {
       "slug": "kumakogen",
@@ -582,20 +549,22 @@
           "benefit": "とべ温泉行きバス乗車無料。",
           "fare": "0円。",
           "routes": "月曜：広田・万年・大南、火曜：大角蔵・七折・宮内・高尾田、金曜：外山・五本松・岩谷口・八倉。温泉だけでなく買い物・通院にも利用可。",
-          "apply": "予約不要。運行日・停留所を確認して乗車。本人確認書類の提示要否は記載なし。介護福祉課（089-962-7255）へ確認。",
-          "notes": [],
+          "apply": "予約不要。町の令和8年度時刻表で、利用する地区の停留所と曜日を確認。",
+          "notes": [
+            "広田・万年・大南方面は第1～4週の月曜が祝日のとき、木曜に振替運行。"
+          ],
           "sources": [
             {
               "url": "https://www.town.tobe.ehime.jp/iryo_kenko_fukushi/koreinokatanoshien/7/3476.html",
               "label": "令和8年度とべ温泉行きバス",
               "updated": "2026-04-30",
-              "checked": "2026-10-07"
+              "checked": "2026-12-04"
             },
             {
               "url": "https://www.town.tobe.ehime.jp/material/files/group/8/R8thirashi.pdf",
               "label": "令和8年度とべ温泉行きバス案内",
               "updated": "",
-              "checked": "2026-10-07"
+              "checked": "2026-12-04"
             }
           ],
           "current": "needs_confirmation"
@@ -606,22 +575,22 @@
           "url": "https://www.town.tobe.ehime.jp/iryo_kenko_fukushi/koreinokatanoshien/7/3476.html",
           "label": "令和8年度とべ温泉行きバス",
           "updated": "2026-04-30",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
         },
         {
           "url": "https://www.town.tobe.ehime.jp/material/files/group/8/R8thirashi.pdf",
           "label": "令和8年度とべ温泉行きバス案内",
           "updated": "",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
         },
         {
           "url": "https://www.town.tobe.ehime.jp/soshikikarasagasu/kaigofukushika/4/7/695.html",
           "label": "自主返納支援の受付終了",
           "updated": "2026-03-30",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
         }
       ],
-      "flag": "令和8年度の無料バス案内ですがチラシは発行日未表示です。本人確認書類の提示方法は介護福祉課（089-962-7255）へ確認してください。返納支援終了後、既発行券は券の期限まで利用できます。"
+      "flag": "令和8年度の時刻表とチラシを照合。本人確認書類の提示は介護福祉課（089-962-7255）へ確認。返納支援で交付済みの券は券種別の期限まで利用可能。"
     },
     {
       "slug": "uwajima",
@@ -634,16 +603,22 @@
           "url": "https://www.city.uwajima.ehime.jp/info/menkyohennou.html",
           "label": "自主返納支援・令和7年度終了",
           "updated": "2026-02-24",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
         },
         {
           "url": "https://www.city.uwajima.ehime.jp/soshiki/19/index.html",
           "label": "高齢者福祉課の事業一覧",
           "updated": "",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
+        },
+        {
+          "url": "https://www.city.uwajima.ehime.jp/soshiki/3/demanndouwajima.html",
+          "label": "デマンドタクシー（宇和島地区） - 宇和島市ホームページ　｜　四国・愛媛　伊達十万石の城下町",
+          "updated": "2026-11-25",
+          "checked": "2026-12-04"
         }
       ],
-      "flag": "福祉事業一覧にページ全体の更新日がありません。新たなバス支援の有無は市高齢者福祉課（0895-49-7018）へ確認してください。"
+      "flag": "市の令和8年11月の宇和島地区デマンドタクシー案内と福祉事業一覧を照合。高齢者専用のバス助成の有無は高齢者福祉課（0895-49-7018）へ確認。"
     },
     {
       "slug": "yawatahama",
@@ -719,16 +694,22 @@
           "url": "https://www.city.ozu.ehime.jp/soshiki/kikikanri/57318.html",
           "label": "返納支援・経歴証手数料",
           "updated": "2025-03-24",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
         },
         {
           "url": "https://www.city.ozu.ehime.jp/soshiki/chiikishinkou/31044.html",
           "label": "市内循環バスぐるりんおおず",
           "updated": "2023-06-01",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
+        },
+        {
+          "url": "https://www.city.ozu.ehime.jp/soshiki/chiikishinkou/56325.html",
+          "label": "平野地区デマンド型交通について - 大洲市ホームページ",
+          "updated": "2023-10-12",
+          "checked": "2026-12-04"
         }
       ],
-      "flag": "返納案内は2025年3月、循環バスは2023年6月更新です。新しい高齢者向けバス支援は地域振興課（0893-57-9989）へ確認してください。"
+      "flag": "循環バス・平野地区デマンド型交通の運行案内を照合。市の高齢者専用バス助成は地域振興課（0893-57-9989）へ確認。"
     },
     {
       "slug": "seiyo",
@@ -777,8 +758,8 @@
           "name": "自主返納者の町営バス等助成券",
           "kind": "henno",
           "age_min": 65,
-          "eligibility": "町内に住所があり、返納時満65歳以上。町の詳細案内は2022年4月1日以降の自主返納を対象とする。",
-          "benefit": "100円券150枚、15,000円分。給油券との選択で1人1回。有効期間は発行から1年。",
+          "eligibility": "町内に住所があり、返納時に満65歳以上の方。対象となる返納日の下限は町詳細案内と県警一覧で異なり未確認。",
+          "benefit": "町営バス・デマンドバス等の助成券15,000円分（100円券150枚）か、給油助成券15,000円分の選択。1人1回、発行から1年間有効。",
           "fare": "助成券を利用。釣銭なし。券を超える運賃の支払い方法は記載なし。",
           "routes": "内子町営バス・デマンドバス。町内の指定タクシーにも利用可能。",
           "apply": "内子交番で返納時に申請。大洲警察署・免許センターで返納した方は町本庁総務課・分庁総合窓口センター・小田支所又は内子交番へ取消通知書又は経歴証明書を提示し申請。",
@@ -788,13 +769,19 @@
               "url": "https://www.town.uchiko.ehime.jp/soshiki/1/jisyuhennou.html",
               "label": "高齢者の自主返納支援",
               "updated": "2022-04-01",
-              "checked": "2026-10-07"
+              "checked": "2026-12-04"
             },
             {
               "url": "https://www.town.uchiko.ehime.jp/soshiki/53/144208.html",
               "label": "令和8年・町の支援事業一覧",
               "updated": "2026-04-01",
-              "checked": "2026-10-07"
+              "checked": "2026-12-04"
+            },
+            {
+              "url": "https://www.police.pref.ehime.jp/menkyokanri/maina/new/hennou/01jititai.pdf",
+              "label": "愛媛県警・自治体の自主返納支援一覧",
+              "updated": "",
+              "checked": "2026-12-04"
             }
           ],
           "current": "needs_confirmation"
@@ -805,13 +792,19 @@
           "url": "https://www.town.uchiko.ehime.jp/soshiki/1/jisyuhennou.html",
           "label": "高齢者の自主返納支援",
           "updated": "2022-04-01",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
         },
         {
           "url": "https://www.town.uchiko.ehime.jp/soshiki/53/144208.html",
           "label": "令和8年・町の支援事業一覧",
           "updated": "2026-04-01",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
+        },
+        {
+          "url": "https://www.police.pref.ehime.jp/menkyokanri/maina/new/hennou/01jititai.pdf",
+          "label": "愛媛県警・自治体の自主返納支援一覧",
+          "updated": "",
+          "checked": "2026-12-04"
         }
       ],
       "flag": "詳細は2022年4月更新です。2026年の町支援一覧に事業は掲載されますが、県警一覧は2019年4月以降、町は2022年4月以降と対象返納日が異なります。該当日と現行の利用路線・差額支払いは総務課（0893-44-2111）へ確認してください。"
