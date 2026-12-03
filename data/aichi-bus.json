@@ -209,7 +209,7 @@
               "url": "https://www.city.nisshin.lg.jp/department/toshisangyo/ido/1/4999.html",
               "label": "くるりんばす利用案内",
               "updated": "2026-09-10",
-              "checked": "2026-10-06"
+              "checked": "2026-12-03"
             }
           ],
           "current": "document_checked",
@@ -229,7 +229,7 @@
               "url": "https://www.city.nisshin.lg.jp/department/toshisangyo/ido/1/4999.html",
               "label": "くるりんばす利用案内",
               "updated": "2026-09-10",
-              "checked": "2026-10-06"
+              "checked": "2026-12-03"
             }
           ],
           "current": "document_checked",
@@ -250,7 +250,7 @@
               "url": "https://www.city.nisshin.lg.jp/department/toshisangyo/ido/1/4999.html",
               "label": "くるりんばす利用案内",
               "updated": "2026-09-10",
-              "checked": "2026-10-06"
+              "checked": "2026-12-03"
             }
           ],
           "current": "document_checked"
@@ -269,16 +269,16 @@
               "url": "https://www.city.nisshin.lg.jp/department/toshisangyo/ido/1/seniorpass75.html",
               "label": "にっしんシニアパス75",
               "updated": "2025-04-01",
-              "checked": "2026-10-06"
+              "checked": "2026-12-03"
             },
             {
               "url": "https://www.city.nisshin.lg.jp/department/toshisangyo/ido/1/4999.html",
               "label": "くるりんばす利用案内",
               "updated": "2026-09-10",
-              "checked": "2026-10-06"
+              "checked": "2026-12-03"
             }
           ],
-          "current": "needs_confirmation",
+          "current": "document_checked",
           "notes": []
         },
         {
@@ -289,19 +289,25 @@
           "benefit": "無料パス6か月又は100円券12枚綴り5冊を1回選択。",
           "fare": "パス又は券による無料乗車。",
           "routes": "くるりんばす。",
-          "apply": "移動政策室へ取消通知書・経歴証明書・取消済免許のいずれか持参。期限は経歴証明書発行から5年以内との案内。0561-73-3249。",
+          "apply": "移動政策室へ取消通知書・運転経歴証明書・取消済み免許証のいずれかを持参。失効後の可否と申請期限の起算日は移動政策室（0561-73-3249）へ確認。",
           "sources": [
             {
               "url": "https://www.city.nisshin.lg.jp/department/soumu/bousai/2_1/5080.html",
               "label": "運転免許自主返納支援",
               "updated": "2025-07-01",
-              "checked": "2026-10-06"
+              "checked": "2026-12-03"
             },
             {
               "url": "https://www.pref.aichi.jp/uploaded/attachment/634425.pdf",
               "label": "自主返納支援制度設置自治体一覧・2026年10月現在",
               "updated": "",
-              "checked": "2026-10-31"
+              "checked": "2026-12-03"
+            },
+            {
+              "url": "https://www.city.nisshin.lg.jp/material/files/group/169/R2_1siryou_.pdf",
+              "label": "令和2年度第1回 日進市地域公共交通会議資料",
+              "updated": "",
+              "checked": "2026-12-03"
             }
           ],
           "current": "needs_confirmation",
@@ -312,7 +318,7 @@
         }
       ],
       "sources": [],
-      "flag": "シニアパスの詳細条件本文2025年4月、返納本文2025年7月。失効済み免許の期限文言と対象全免許返納条件が不整合のため失効を正式返納対象とは扱わず、現行詳細は移動政策室確認。 2026年10月現在の県・県警公式一覧を再照合しました。PDFの発行・更新日は記載なし（資料の基準日は明記）。市町の詳細条件に関する既存の確認事項は残しています。"
+      "flag": "市の対象者欄・県警一覧と、市の申請期限欄・令和2年度交通会議資料は、免許失効後の扱いの記載が一致しません。失効した方の対象可否、申請期限の起算日は移動政策室（0561-73-3249）へ確認。"
     },
     {
       "slug": "nagakute",
@@ -645,16 +651,16 @@
               "url": "https://www.town.toyoyama.lg.jp/kurashi/bousai/1001762/1001764.html",
               "label": "町の「高齢者運転免許証自主返納支援事業」のページ",
               "updated": "2024-08-13",
-              "checked": "2026-10-06"
+              "checked": "2026-12-03"
             },
             {
               "url": "https://www.pref.aichi.jp/uploaded/attachment/634425.pdf",
               "label": "自主返納支援制度設置自治体一覧・2026年10月現在",
               "updated": "",
-              "checked": "2026-10-31"
+              "checked": "2026-12-03"
             }
           ],
-          "current": "needs_confirmation",
+          "current": "document_checked",
           "notes": [
             "2026年10月現在の県・県警一覧の当該自治体欄で、支援内容・対象の基本条件を照合。市町の詳細本文・利用時の細則は今回未照合。"
           ],
@@ -662,7 +668,7 @@
         }
       ],
       "sources": [],
-      "flag": "返納詳細本文2024年。県2026一覧で券継続確認、詳細は防災安全課確認。 2026年10月現在の県・県警公式一覧を再照合しました。PDFの発行・更新日は記載なし（資料の基準日は明記）。市町の詳細条件に関する既存の確認事項は残しています。"
+      "flag": "返納者の条件と回数券5,500円相当を町案内と県警の令和8年10月一覧で確認。"
     },
     {
       "slug": "kasugai",
@@ -927,16 +933,22 @@
           "url": "https://www.city.iwakura.aichi.jp/0000002007.html",
           "label": "自主返納タクシー支援",
           "updated": "2019-04-01",
-          "checked": "2026-10-06"
+          "checked": "2026-12-03"
         },
         {
           "url": "https://www.city.iwakura.aichi.jp/category/5-6-5-0-0-0-0-0-0-0.html",
           "label": "公共交通一覧",
           "updated": "",
-          "checked": "2026-10-06"
+          "checked": "2026-12-03"
+        },
+        {
+          "url": "https://www.city.iwakura.aichi.jp/0000003818.html",
+          "label": "ふれ愛タクシー | 岩倉市",
+          "updated": "2026-08-07",
+          "checked": "2026-12-03"
         }
       ],
-      "flag": "古い返納本文と日付なし一覧。ふれ愛タクシーはバス助成対象外。協働安全課防災安全グループ0587-38-5831へ確認。"
+      "flag": "市の公共交通一覧とふれ愛タクシー案内を照合。ふれ愛タクシーは予約制タクシー。高齢者バス助成は協働安全課（0587-38-5831）へ確認。"
     },
     {
       "slug": "oguchi",
@@ -958,7 +970,7 @@
               "url": "https://www.town.oguchi.lg.jp/2325.htm",
               "label": "高齢者福祉施策",
               "updated": "2025-01-22",
-              "checked": "2026-10-06"
+              "checked": "2026-12-03"
             }
           ],
           "current": "needs_confirmation",
@@ -978,15 +990,21 @@
               "url": "https://www.town.oguchi.lg.jp/2325.htm",
               "label": "高齢者福祉施策",
               "updated": "2025-01-22",
-              "checked": "2026-10-06"
+              "checked": "2026-12-03"
+            },
+            {
+              "url": "https://www.pref.aichi.jp/uploaded/attachment/634425.pdf",
+              "label": "愛知県警・自主返納支援制度設置自治体一覧（令和8年10月現在）",
+              "updated": "",
+              "checked": "2026-12-03"
             }
           ],
-          "current": "needs_confirmation",
+          "current": "document_checked",
           "notes": []
         }
       ],
       "sources": [],
-      "flag": "本文2025年1月で1年以上前。県2026一覧で正式返納券22回継続を確認、現行詳細は長寿ふくし課0587-94-0051。"
+      "flag": "返納支援の22回分を町案内と県警の令和8年10月一覧で確認。外出支援サービスの発行月別枚数は記載なし。長寿ふくし課（0587-94-0051）へ確認。"
     },
     {
       "slug": "fuso",
@@ -1067,45 +1085,45 @@
           "name": "きんちゃんバス高齢者割引",
           "kind": "discount",
           "age_min": 75,
-          "eligibility": "75歳以上、年齢証明提示。居住要件の明記なし。",
+          "eligibility": "75歳以上。居住要件の記載なし。",
           "benefit": "普通運賃半額。",
           "fare": "1乗車100円（通常200円）。",
           "routes": "きんちゃんバス。",
-          "apply": "乗車時年齢証明提示。市民協働課0567-65-1111。",
+          "apply": "現金・回数券で前払い。割引時の確認方法は市民協働課（0567-65-1111）へ。",
           "sources": [
             {
               "url": "https://www.city.yatomi.lg.jp/kurashi/1000511/1000567/1000570.html",
               "label": "コミュニティバスきんちゃんバス",
-              "updated": "",
-              "checked": "2026-10-06"
+              "updated": "2025-10-06",
+              "checked": "2026-12-03"
             }
           ],
-          "current": "needs_confirmation",
+          "current": "document_checked",
           "notes": []
         },
         {
           "name": "きんちゃんバス運転経歴証明書所持者割引",
           "kind": "discount",
           "age_min": null,
-          "eligibility": "運転経歴証明書所持。年齢居住条件記載なし。失効等による証明書も含むか要確認。",
+          "eligibility": "運転経歴証明書所持者。年齢・居住地や証明書の取得経緯に関する条件は本文に記載なし。",
           "benefit": "経歴証明書所持者運賃半額。",
           "fare": "1乗車100円。",
           "routes": "きんちゃんバス。",
-          "apply": "乗車時経歴証明書提示の詳細は市民協働課0567-65-1111へ。",
+          "apply": "現金・回数券で前払い。割引時の確認方法は市民協働課（0567-65-1111）へ。",
           "sources": [
             {
               "url": "https://www.city.yatomi.lg.jp/kurashi/1000511/1000567/1000570.html",
               "label": "コミュニティバスきんちゃんバス",
-              "updated": "",
-              "checked": "2026-10-06"
+              "updated": "2025-10-06",
+              "checked": "2026-12-03"
             }
           ],
-          "current": "needs_confirmation",
+          "current": "document_checked",
           "notes": []
         }
       ],
       "sources": [],
-      "flag": "バス本文の更新日未確認。経歴証明書取得理由が正式返納限定かは市民協働課0567-65-1111へ要確認。"
+      "flag": "75歳以上・運転経歴証明書所持者とも運賃100円を確認。割引時の提示方法は本文に記載なし。市民協働課（0567-65-1111）へ確認。"
     },
     {
       "slug": "ama",
@@ -1168,13 +1186,13 @@
           "url": "https://www.town.oharu.aichi.jp/1944.htm",
           "label": "福祉巡回バス",
           "updated": "",
-          "checked": "2026-10-06"
+          "checked": "2026-12-03"
         },
         {
           "url": "https://www.town.oharu.aichi.jp/3064.htm",
           "label": "交通安全",
           "updated": "",
-          "checked": "2026-10-06"
+          "checked": "2026-12-03"
         }
       ],
       "flag": "本文日付未確認。民生課052-444-2711へ要確認。"
@@ -1477,10 +1495,10 @@
               "url": "https://www.town.aichi-higashiura.lg.jp/higashiura_kurasu/torikumi/1455265666743.html",
               "label": "う・ら・ら運賃・定期券",
               "updated": "",
-              "checked": "2026-10-06"
+              "checked": "2026-12-03"
             }
           ],
-          "current": "needs_confirmation",
+          "current": "document_checked",
           "notes": []
         },
         {
@@ -1497,7 +1515,7 @@
               "url": "https://www.town.aichi-higashiura.lg.jp/higashiura_kurasu/torikumi/1455265666743.html",
               "label": "う・ら・ら運賃・定期券",
               "updated": "",
-              "checked": "2026-10-06"
+              "checked": "2026-12-03"
             }
           ],
           "current": "needs_confirmation",
@@ -1517,7 +1535,7 @@
               "url": "https://www.town.aichi-higashiura.lg.jp/soshiki/juminjichi/community/gyomu/kotsuanzen/1459742305344.html",
               "label": "高齢者運転免許自主返納支援事業",
               "updated": "2026-03-30",
-              "checked": "2026-10-06"
+              "checked": "2026-12-03"
             }
           ],
           "current": "document_checked",
@@ -1525,7 +1543,7 @@
         }
       ],
       "sources": [],
-      "flag": "定期券案内は日付なし。現行運賃と返納者定期の要件は都市整備課公共交通係0562-83-3111へ確認。返納時交付は2026年3月の別案内を確認。"
+      "flag": "運賃表で割引額を確認。自主返納者用定期券の購入時に必要な証明書と年齢・居住要件は記載なし。都市整備課公共交通係（0562-83-3111）へ確認。"
     },
     {
       "slug": "minamichita",
@@ -1547,19 +1565,19 @@
               "url": "https://www.town.minamichita.lg.jp/kurashi/anzen/1001120/1001121.html",
               "label": "高齢者運転免許証自主返納支援事業",
               "updated": "2024-04-04",
-              "checked": "2026-10-31"
+              "checked": "2026-12-03"
             },
             {
               "url": "https://www.pref.aichi.jp/uploaded/attachment/634425.pdf",
               "label": "県の自主返納支援自治体一覧・2026年10月現在",
               "updated": "",
-              "checked": "2026-10-31"
+              "checked": "2026-12-03"
             },
             {
               "url": "https://www.town.minamichita.lg.jp/kenkofukushi/koureisya/1005752.html",
               "label": "町・海っ子バス敬老パス",
               "updated": "2026-08-26",
-              "checked": "2026-10-31"
+              "checked": "2026-12-03"
             },
             {
               "url": "https://www.town.minamichita.lg.jp/_res/projects/default_project/_page_/001/005/752/youkou1.pdf",
@@ -1592,7 +1610,7 @@
         }
       ],
       "sources": [],
-      "flag": "2026年8月26日の町本文と9月1日施行の要綱・利用規約を照合。旧2024年の一日券12枚案内ではなく現行ICパスを掲載しています。添付要綱・規約は発行日の記載なし（施行日は明記）。再発行の実費額は記載なし。旧一日券支援の現在の受付継続は別に未確認です。"
+      "flag": "敬老パスを町の本文と県警の令和8年10月一覧で確認。旧一日券の新規受付と併用可否、敬老パス再発行の実費額は未確認。ふくし課（0569-65-0711）へ確認。"
     },
     {
       "slug": "mihama",
@@ -1603,9 +1621,9 @@
       "sources": [
         {
           "url": "https://www.town.aichi-mihama.lg.jp/soshiki/chiikisenryaku/chiikikyodo/1/11/1/167.html",
-          "label": "巡回ミニバス自然号",
+          "label": "巡回ミニバス「自然号」／愛知県美浜町",
           "updated": "2026-07-17",
-          "checked": "2026-10-06"
+          "checked": "2026-12-03"
         }
       ],
       "flag": "確認先：地域戦略課地域協働係0569-82-1111内線232。"
@@ -2077,15 +2095,21 @@
               "url": "https://www.city.aichi-miyoshi.lg.jp/iryo_kenko_fukushi/koreishafukushi_kaigo/koreishamukenosupport/teatejosei/5307.html",
               "label": "高齢者さんさんバス料金助成",
               "updated": "2024-12-24",
-              "checked": "2026-10-06"
+              "checked": "2026-12-03"
+            },
+            {
+              "url": "https://www.city.aichi-miyoshi.lg.jp/soshiki/keieikikaku/kikaku/koukyoukoutu/sansanbusu/9996.html",
+              "label": "さんさんバスの利用方法／みよし市",
+              "updated": "2026-04-14",
+              "checked": "2026-12-03"
             }
           ],
-          "current": "needs_confirmation",
+          "current": "document_checked",
           "notes": []
         }
       ],
       "sources": [],
-      "flag": "案内は2024年12月と古い。現行条件は長寿介護課0561-32-8009へ確認。"
+      "flag": "2026年4月14日更新の利用案内と、2024年12月24日更新の助成案内を照合。"
     },
     {
       "slug": "kota",
@@ -2096,15 +2120,15 @@
       "sources": [
         {
           "url": "https://www.town.kota.lg.jp/soshiki/4/1155.html",
-          "label": "えこたんバス",
-          "updated": "2026-03-11",
-          "checked": "2026-10-06"
+          "label": "えこたんバス - 幸田町公式ホームページ",
+          "updated": "2026-11-30",
+          "checked": "2026-12-03"
         },
         {
           "url": "https://www.town.kota.lg.jp/soshiki/7/1356.html",
           "label": "運転免許自主返納",
           "updated": "2020-07-27",
-          "checked": "2026-10-06"
+          "checked": "2026-12-03"
         }
       ],
       "flag": "返納案内は2020年と古い。防災安全課交通防犯グループ0564-62-1111内線371・372へ市独自支援の有無を確認。"
@@ -2568,7 +2592,7 @@
           "url": "https://www.town.toei.aichi.jp/1701.htm",
           "label": "町営バス",
           "updated": "",
-          "checked": "2026-10-06"
+          "checked": "2026-12-03"
         }
       ],
       "flag": "バス案内の更新日なし。現行の高齢者助成の有無は政策推進課0536-76-0502へ確認。"
@@ -2576,18 +2600,45 @@
     {
       "slug": "toyone",
       "name": "豊根村",
-      "status": "notfound",
-      "summary": "村営バス・高齢福祉・返納支援を調査した範囲で、高齢者限定のバス助成は未発見。",
-      "programs": [],
+      "status": "active",
+      "summary": "村内在住の満65歳以上の方は、敬老等乗車券で指定区間の運賃が無料になります。交付手数料は1,000円です。",
+      "programs": [
+        {
+          "name": "豊根村敬老等乗車券",
+          "kind": "pass",
+          "age_min": 65,
+          "eligibility": "豊根村に住所がある満65歳以上の方。年齢以外の交付対象は要綱第2条を参照。",
+          "benefit": "敬老等乗車券を提示すると、指定区間の運賃が無料。",
+          "fare": "指定区間の運賃は無料。交付手数料は1件1,000円。",
+          "routes": "坂宇場線・三沢線・富山線は全線。豊根東栄線は石堂〜折古戸、豊根設楽線は大立〜下津具の相互間。",
+          "apply": "敬老等乗車券交付申請書を村へ提出し、利用時に運転手へ提示。",
+          "notes": [],
+          "sources": [
+            {
+              "url": "https://www.vill.toyone.aichi.jp/section/reiki_int/reiki_honbun/i577RG00000263.html",
+              "label": "豊根村敬老等乗車券交付要綱",
+              "updated": "",
+              "checked": "2026-12-03"
+            },
+            {
+              "url": "https://www.vill.toyone.aichi.jp/section/reiki_int/reiki_honbun/i577RG00000135.html",
+              "label": "豊根村使用料及び手数料条例",
+              "updated": "",
+              "checked": "2026-12-03"
+            }
+          ],
+          "current": "document_checked"
+        }
+      ],
       "sources": [
         {
           "url": "https://www.vill.toyone.aichi.jp/section/reiki_int/reiki_honbun/i577RG00000055.html",
           "label": "村営バス設置管理条例",
           "updated": "",
-          "checked": "2026-10-06"
+          "checked": "2026-12-03"
         }
       ],
-      "flag": "条例は掲載更新日なし。村独自の現行助成の有無は総務課（代表0536-85-1311）へ確認。"
+      "flag": "交付要綱・手数料条例は掲載更新日の記載なし。対象区間と交付手数料は村の例規で確認。"
     }
   ],
   "common": {

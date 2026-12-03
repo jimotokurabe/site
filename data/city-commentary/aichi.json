@@ -38,8 +38,8 @@
   },
   "aichi:toyone": {
     "status": "approved",
-    "checked": "2026-11-28",
-    "scope": "2026年10月1日更新、JRからの乗継、村営バスの休日と予約便。",
+    "checked": "2026-12-03",
+    "scope": "2026年10月1日更新、JRからの乗継、村営バスの休日と予約便。敬老等乗車券交付要綱第2・3・7・8条と別表、使用料及び手数料条例の交付手数料欄",
     "paragraphs": [
       {
         "text": "JR飯田線から豊根村へ入るときは、村の交通案内で鉄道とバスの乗り継ぎ経路を確認できます。村営バスは土曜・日曜・祝日と12月29日から1月3日まで運休するため、往復で利用するときは帰る日も確かめてください。",
@@ -52,6 +52,13 @@
         "sources": [
           1
         ]
+      },
+      {
+        "text": "村内に住所がある満65歳以上の方が申請できる敬老等乗車券は、交付手数料が1,000円です。坂宇場線・三沢線・富山線は全線で使えますが、豊根東栄線と豊根設楽線は使える停留所の区間が決まっています。乗車券を使うときは運転手に提示します。",
+        "sources": [
+          2,
+          3
+        ]
       }
     ],
     "sources": [
@@ -59,6 +66,16 @@
         "label": "豊根村「公共交通機関」",
         "url": "https://www.vill.toyone.aichi.jp/gyosei/toyonegaiyo/746.html",
         "location": "2026年10月1日更新、JRからの乗継、村営バスの休日と予約便"
+      },
+      {
+        "label": "豊根村敬老等乗車券交付要綱",
+        "url": "https://www.vill.toyone.aichi.jp/section/reiki_int/reiki_honbun/i577RG00000263.html",
+        "location": "敬老等乗車券交付要綱第2・3・7・8条と別表、使用料及び手数料条例の交付手数料欄"
+      },
+      {
+        "label": "豊根村使用料及び手数料条例",
+        "url": "https://www.vill.toyone.aichi.jp/section/reiki_int/reiki_honbun/i577RG00000135.html",
+        "location": "敬老等乗車券交付要綱第2・3・7・8条と別表、使用料及び手数料条例の交付手数料欄"
       }
     ]
   },
@@ -131,6 +148,218 @@
         "label": "知立市ミニバスQ&A・自主返納支援案内（2017年10月更新）",
         "url": "https://www.city.chiryu.aichi.jp/kurashi/kotsu/1/1451813554499.html",
         "location": "知立市ミニバスQ&A・自主返納支援案内（2017年10月更新）"
+      }
+    ]
+  },
+  "aichi:higashiura": {
+    "status": "approved",
+    "checked": "2026-12-03",
+    "scope": "定期券の料金・販売所と、返納支援の対象・期限・受付窓口",
+    "paragraphs": [
+      {
+        "text": "「う・ら・ら」の定期券は利用開始の10日前から買えます。75歳以上の定期券は販売窓口で年齢と身分が分かる書類を提示し、免許を自主返納した方の割引定期券は役場都市整備課で購入します。町内在住の満65歳以上で有効な免許をすべて自主返納した方には、返納後1年以内に住民自治課へ申請できる利用券の交付もあります。",
+        "sources": [
+          1,
+          2
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "東浦町運行バス「う・ら・ら」",
+        "url": "https://www.town.aichi-higashiura.lg.jp/higashiura_kurasu/torikumi/1455265666743.html",
+        "location": "定期券の料金・販売所と、返納支援の対象・期限・受付窓口"
+      },
+      {
+        "label": "東浦町高齢者運転免許自主返納支援事業",
+        "url": "https://www.town.aichi-higashiura.lg.jp/soshiki/juminjichi/community/gyomu/kotsuanzen/1459742305344.html",
+        "location": "定期券の料金・販売所と、返納支援の対象・期限・受付窓口"
+      }
+    ]
+  },
+  "aichi:iwakura": {
+    "status": "approved",
+    "checked": "2026-12-03",
+    "scope": "ふれ愛タクシーの登録要件・窓口受取・岩倉駅周辺の降車実験",
+    "paragraphs": [
+      {
+        "text": "ふれ愛タクシーは、満65歳以上の方や運転免許証を返納した方などが、事前登録して利用できます。市の窓口で登録を申請すると、その場で利用登録証を受け取れます。2026年12月28日まで、土日祝日を除き岩倉駅周辺で降りられる実証実験があり、予約時に駅周辺で降りることを伝えます。",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "ふれ愛タクシー | 岩倉市",
+        "url": "https://www.city.iwakura.aichi.jp/0000003818.html",
+        "location": "ふれ愛タクシーの登録要件・窓口受取・岩倉駅周辺の降車実験"
+      }
+    ]
+  },
+  "aichi:kota": {
+    "status": "approved",
+    "checked": "2026-12-03",
+    "scope": "えこたんバスの利用案内・リフト車両予約・12月7日再編後のダイヤ",
+    "paragraphs": [
+      {
+        "text": "無料の「えこたんバス」は、役場や駅を起点に病院や商業施設などを回ります。2026年12月7日からルートと時刻表が変わるので、乗る日付に対応する時刻表を確認してください。車いす用のリフト車両を希望する場合は、利用日の前日までに財政課管財グループへ電話で予約します。",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "えこたんバス - 幸田町公式ホームページ",
+        "url": "https://www.town.kota.lg.jp/soshiki/4/1155.html",
+        "location": "えこたんバスの利用案内・リフト車両予約・12月7日再編後のダイヤ"
+      }
+    ]
+  },
+  "aichi:mihama": {
+    "status": "approved",
+    "checked": "2026-12-03",
+    "scope": "自然号の運賃・7月19日改正・車いす利用休止のお知らせ",
+    "paragraphs": [
+      {
+        "text": "無料の巡回ミニバス「自然号」は東部・西部・巡回のコースに分かれています。2026年7月19日から東部コースに停留所が増えました。町の案内では車両故障により車いすでの利用を休止しているため、車いすを使う方は出発前に利用の再開を確かめてください。",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "巡回ミニバス「自然号」",
+        "url": "https://www.town.aichi-mihama.lg.jp/soshiki/chiikisenryaku/chiikikyodo/1/11/1/167.html",
+        "location": "自然号の運賃・7月19日改正・車いす利用休止のお知らせ"
+      }
+    ]
+  },
+  "aichi:minamichita": {
+    "status": "approved",
+    "checked": "2026-12-03",
+    "scope": "敬老パスの対象条件・降車時タッチ",
+    "paragraphs": [
+      {
+        "text": "南知多町の敬老パスは海っ子バスで使うICカードです。町内に住所がある65歳以上で、他の交通費助成を受けておらず、免許を自主返納した方や有効な免許を持たない方が対象です。降りるときにカードをタッチします。原動機付自転車の免許は、町の有効な免許の判定から除かれます。",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "高齢者海っ子バス運賃補助事業（敬老パス事業）｜南知多町公式ウェブサイト",
+        "url": "https://www.town.minamichita.lg.jp/kenkofukushi/koureisya/1005752.html",
+        "location": "敬老パスの対象条件・降車時タッチ"
+      }
+    ]
+  },
+  "aichi:miyoshi": {
+    "status": "approved",
+    "checked": "2026-12-03",
+    "scope": "さんさんバス助成の対象・証明書・乗継時の支払い案内",
+    "paragraphs": [
+      {
+        "text": "みよし市内に住む65歳以上の方は、年齢と住所を確認できる身分証明書を乗車時に運転手へ提示すると、さんさんバスの運賃が全額助成されます。市の利用案内には乗継タクシーとバスを続けて使う場合の支払い方法も載っています。両方を利用するときは、出発前に乗継時の案内を確認できます。",
+        "sources": [
+          1,
+          2
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "高齢者さんさんバス料金助成",
+        "url": "https://www.city.aichi-miyoshi.lg.jp/iryo_kenko_fukushi/koreishafukushi_kaigo/koreishamukenosupport/teatejosei/5307.html",
+        "location": "さんさんバス助成の対象・証明書・乗継時の支払い案内"
+      },
+      {
+        "label": "さんさんバスの利用方法",
+        "url": "https://www.city.aichi-miyoshi.lg.jp/soshiki/keieikikaku/kikaku/koukyoukoutu/sansanbusu/9996.html",
+        "location": "さんさんバス助成の対象・証明書・乗継時の支払い案内"
+      }
+    ]
+  },
+  "aichi:nisshin": {
+    "status": "approved",
+    "checked": "2026-12-03",
+    "scope": "シニアパス75のチャージ・支払い・還元対象と還元日",
+    "paragraphs": [
+      {
+        "text": "にっしんシニアパス75は、最初に現金でチャージし、バスで運賃を支払います。くるりんばす全線は全額がポイントで戻り、翌月10日以降に駅や市役所の還元機で受け取れます。月によって還元が遅れることもあります。",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "「にっしんシニアパス75」事業について",
+        "url": "https://www.city.nisshin.lg.jp/department/toshisangyo/ido/1/seniorpass75.html",
+        "location": "シニアパス75のチャージ・支払い・還元対象と還元日"
+      }
+    ]
+  },
+  "aichi:oguchi": {
+    "status": "approved",
+    "checked": "2026-12-03",
+    "scope": "外出支援の選択肢・発行月別の枚数・代理申請",
+    "paragraphs": [
+      {
+        "text": "大口町の外出支援サービス助成では、バス回数券だけ、タクシー助成だけ、両方の組み合わせから選べます。券の枚数は発行月によって変わるため、交付を受ける時期に使える枚数を長寿ふくし課で確認できます。代理で申請する場合は委任状と代理人の身分証明書が必要です。",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "高齢者福祉施策/大口町",
+        "url": "https://www.town.oguchi.lg.jp/2325.htm",
+        "location": "外出支援の選択肢・発行月別の枚数・代理申請"
+      }
+    ]
+  },
+  "aichi:toyoyama": {
+    "status": "approved",
+    "checked": "2026-12-03",
+    "scope": "返納支援の提出書類・期限・選択肢・タクシー券の有効期間",
+    "paragraphs": [
+      {
+        "text": "豊山町の返納支援を申し込むときは、返納から6か月以内に申請書、取消通知書、取り消された免許証を防災安全課へ提出します。タウンバス回数券と町指定の事業者で使えるタクシー券のどちらかを選びます。タクシー券の使用期限は交付日から1年です。",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "高齢者運転免許証自主返納支援事業｜豊山町公式ウェブサイト",
+        "url": "https://www.town.toyoyama.lg.jp/kurashi/bousai/1001762/1001764.html",
+        "location": "返納支援の提出書類・期限・選択肢・タクシー券の有効期間"
+      }
+    ]
+  },
+  "aichi:yatomi": {
+    "status": "approved",
+    "checked": "2026-12-03",
+    "scope": "きんちゃんバス利用案内の運賃・支払い・運休日",
+    "paragraphs": [
+      {
+        "text": "きんちゃんバスは75歳以上の方、または運転経歴証明書を持つ方なら1乗車100円です。運賃は現金か回数券で先に支払います。土日祝日は運休するため、通院などの予定を入れるときは平日の時刻表で往復を確かめられます。",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "コミュニティバス｜弥富市公式ホームページ",
+        "url": "https://www.city.yatomi.lg.jp/kurashi/1000511/1000567/1000570.html",
+        "location": "きんちゃんバス利用案内の運賃・支払い・運休日"
       }
     ]
   }
