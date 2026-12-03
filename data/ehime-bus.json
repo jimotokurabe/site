@@ -169,23 +169,29 @@
           "apply": "返納のみは取消通知書・自主返納申請受理書・印鑑を各総合支所へ提出し、特典を簡易書留で郵送。経歴証の手数料補助も申請する場合は預金通帳を追加。総務課0897-77-2504。",
           "notes": [
             "令和8年度の町公式補助制度一覧で、バス回数券又は商品券3,000円相当の支援を確認。詳細ページは表示上2019年更新ですが現在の手数料・マイナ経歴手順も掲載。",
-            "県警の作成日なし自治体表には2023年3月31日までの旧期限が残るため、令和8年度の町本文を優先。券の有効期限と差額精算は両町本文に記載なし。"
+            "県警一覧は2023年3月31日までと記載。現在の申請受付、交付用回数券の有効期限・差額精算は未確認。"
           ],
           "sources": [
             {
               "url": "https://www.town.kamijima.lg.jp/soshiki/2/13762.html",
               "label": "町・返納推進事業",
               "updated": "2019-01-11",
-              "checked": "2026-10-31"
+              "checked": "2026-12-04"
             },
             {
               "url": "https://www.town.kamijima.lg.jp/soshiki/4/27622.html",
               "label": "町・令和8年度補助一覧",
               "updated": "2026-06-26",
-              "checked": "2026-10-31"
+              "checked": "2026-12-04"
+            },
+            {
+              "url": "https://www.police.pref.ehime.jp/menkyokanri/maina/new/hennou/01jititai.pdf",
+              "label": "愛媛県警・自治体の返納支援一覧",
+              "updated": "",
+              "checked": "2026-12-04"
             }
           ],
-          "current": "document_checked",
+          "current": "needs_confirmation",
           "checked": "2026-10-31"
         }
       ],
@@ -194,16 +200,28 @@
           "url": "https://www.town.kamijima.lg.jp/soshiki/2/13762.html",
           "label": "町・返納推進事業",
           "updated": "2019-01-11",
-          "checked": "2026-10-31"
+          "checked": "2026-12-04"
         },
         {
           "url": "https://www.town.kamijima.lg.jp/soshiki/4/27622.html",
           "label": "町・令和8年度補助一覧",
           "updated": "2026-06-26",
-          "checked": "2026-10-31"
+          "checked": "2026-12-04"
+        },
+        {
+          "url": "https://www.town.kamijima.lg.jp/soshiki/10/27516.html",
+          "label": "チョイソコゆめしま（デマンド交通）運行エリア拡大について - 上島町公式ホームページ",
+          "updated": "2026-05-31",
+          "checked": "2026-12-04"
+        },
+        {
+          "url": "https://www.police.pref.ehime.jp/menkyokanri/maina/new/hennou/01jititai.pdf",
+          "label": "愛媛県警・自治体の返納支援一覧",
+          "updated": "",
+          "checked": "2026-12-04"
         }
       ],
-      "flag": "令和8年度町一覧と町詳細本文を照合。県警の日付なし一覧に残る2023年3月末の旧期限とは相違しますが、町の2026年度一覧には同支援が掲載されています。詳細の表示更新日は2019年のため、券の利用期限・差額の扱いは総務課へ確認してください。"
+      "flag": "令和8年度の町補助一覧に掲載。県警一覧は2023年3月31日までと記載しているため、現在の申請受付と利用期限は総務課（0897-77-2500）へ確認。"
     },
     {
       "slug": "matsuyama",
@@ -231,13 +249,13 @@
       "slug": "iyo",
       "name": "伊予市",
       "status": "henno",
-      "summary": "65歳以上の自主返納者に、市コミュニティバス等の利用券10回分を交付します。",
+      "summary": "自主返納した市民にコミュニティバス・デマンドタクシーの利用券10回分を交付。65歳での適用は資料間で異なり未確認。",
       "programs": [
         {
           "name": "自主返納者のバス利用券",
           "kind": "henno",
-          "age_min": 65,
-          "eligibility": "伊予市に住民登録がある65歳以上で、有効な運転免許証を自主返納した方。失効後の返納は対象に含めない。",
+          "age_min": null,
+          "eligibility": "伊予市に住民登録があり、有効な免許を自主返納した方。年齢は市案内・チラシが65歳以上、県警自治体一覧が66歳以上とするため、65歳での適用は未確認。",
           "benefit": "市コミュニティバス又はデマンドタクシーの利用券10回分を無料交付。1人1回限り。",
           "fare": "利用券で乗車。券1回分での支払い範囲・追加料金の有無は記載なし。",
           "routes": "伊予市コミュニティバス「あいくる」。デマンドタクシーにも利用できる。",
@@ -248,13 +266,19 @@
               "url": "https://www.city.iyo.lg.jp/keizaikoyou/matidukuri/untenmenkyojisyuhennou.html",
               "label": "自主返納者への利用券",
               "updated": "2026-09-01",
-              "checked": "2026-10-07"
+              "checked": "2026-12-04"
             },
             {
               "url": "https://www.city.iyo.lg.jp/keizaikoyou/matidukuri/documents/mennkyohnnnou_tirasi20260901.pdf",
               "label": "利用券交付チラシ（2026年9月案内からのリンク）",
               "updated": "",
-              "checked": "2026-10-07"
+              "checked": "2026-12-04"
+            },
+            {
+              "url": "https://www.police.pref.ehime.jp/menkyokanri/maina/new/hennou/01jititai.pdf",
+              "label": "愛媛県警・自治体の返納支援一覧",
+              "updated": "",
+              "checked": "2026-12-04"
             }
           ],
           "current": "needs_confirmation"
@@ -265,16 +289,22 @@
           "url": "https://www.city.iyo.lg.jp/keizaikoyou/matidukuri/untenmenkyojisyuhennou.html",
           "label": "自主返納者への利用券",
           "updated": "2026-09-01",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
         },
         {
           "url": "https://www.city.iyo.lg.jp/keizaikoyou/matidukuri/documents/mennkyohnnnou_tirasi20260901.pdf",
           "label": "利用券交付チラシ（2026年9月案内からのリンク）",
           "updated": "",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
+        },
+        {
+          "url": "https://www.police.pref.ehime.jp/menkyokanri/maina/new/hennou/01jititai.pdf",
+          "label": "愛媛県警・自治体の返納支援一覧",
+          "updated": "",
+          "checked": "2026-12-04"
         }
       ],
-      "flag": "県警一覧は66歳以上、市の2026年9月案内は65歳以上と異なり、市の案内を優先しています。チラシに発行日がなく、利用期限・券の支払い範囲と本人確認書類の扱いは都市整備課（089-909-6360）へ確認してください。"
+      "flag": "65歳での適用、券の利用期限・支払範囲は都市整備課（089-909-6360）へ確認。"
     },
     {
       "slug": "toon",
@@ -348,7 +378,7 @@
           "kind": "voucher",
           "age_min": null,
           "eligibility": "町内に住所を有し、2027年3月31日までに75歳以上となる方。返納不要。",
-          "benefit": "令和8年度交通利用券。4～6月申請24,000円、7～9月18,000円、10～12月12,000円、1～3月6,000円。使用期限2027年3月31日。金額表の10～12月枠は2026年10月1日～12月28日の申請。",
+          "benefit": "令和8年度交通利用券。4～6月申請24,000円、7～9月18,000円、10～12月12,000円、1～3月6,000円。使用期限2027年3月31日。金額表の10～12月枠は2026年10月1日～12月28日の申請。1～3月枠は2027年1月4日から3月31日まで受付。",
           "fare": "交通利用券を利用。1乗車の利用枚数・差額負担・釣銭は記載なし。",
           "routes": "JR四国バス・町営バスなど町内の掲載交通機関。伊予鉄南予バスの現在使える路線は町へ確認。",
           "apply": "住所・年齢を証する原本（マイナンバーカード・免許証等）を持ち、本庁保健福祉課又は各支所へ。受付2026年4月1日〜2027年3月31日の平日。事前記入の申請書も誓約欄は本人自署。",
@@ -360,13 +390,13 @@
               "url": "https://www.kumakogen.jp/soshiki/3/26036.html",
               "label": "令和8年度・交通利用券",
               "updated": "2026-04-01",
-              "checked": "2026-10-31"
+              "checked": "2026-12-04"
             },
             {
               "url": "https://www.kumakogen.jp/uploaded/image/9084.jpg",
               "label": "令和8年度・申請時期別交付金額（発行日記載なし・令和8年度金額表）",
               "updated": "",
-              "checked": "2026-10-31",
+              "checked": "2026-12-04",
               "document_date": "発行日記載なし・令和8年度金額表"
             }
           ],
@@ -378,7 +408,7 @@
           "kind": "henno",
           "age_min": null,
           "eligibility": "町内に住所を有し、75歳未満で身体・療育・精神の障害者手帳を持たず、免許を自主返納した方。",
-          "benefit": "令和8年度交通利用券。4～6月申請24,000円、7～9月18,000円、10～12月12,000円、1～3月6,000円。使用期限2027年3月31日。金額表の10～12月枠は2026年10月1日～12月28日の申請。",
+          "benefit": "令和8年度交通利用券。4～6月申請24,000円、7～9月18,000円、10～12月12,000円、1～3月6,000円。使用期限2027年3月31日。金額表の10～12月枠は2026年10月1日～12月28日の申請。1～3月枠は2027年1月4日から3月31日まで受付。",
           "fare": "交通利用券を利用。1乗車の利用枚数・差額負担・釣銭は記載なし。",
           "routes": "JR四国バス・町営バスなど町内の掲載交通機関。伊予鉄南予バスの現在使える路線は町へ確認。",
           "apply": "返納を証明する運転経歴証明書等の原本を持ち、本庁保健福祉課又は各支所へ。受付2026年4月1日〜2027年3月31日の平日。事前記入の申請書も誓約欄は本人自署。",
@@ -391,13 +421,13 @@
               "url": "https://www.kumakogen.jp/soshiki/3/26036.html",
               "label": "令和8年度・交通利用券",
               "updated": "2026-04-01",
-              "checked": "2026-10-31"
+              "checked": "2026-12-04"
             },
             {
               "url": "https://www.kumakogen.jp/uploaded/image/9084.jpg",
               "label": "令和8年度・申請時期別交付金額（発行日記載なし・令和8年度金額表）",
               "updated": "",
-              "checked": "2026-10-31",
+              "checked": "2026-12-04",
               "document_date": "発行日記載なし・令和8年度金額表"
             }
           ],
@@ -421,7 +451,7 @@
               "url": "https://www.kumakogen.jp/soshiki/2/14210.html",
               "label": "町営バス・免許返納割引",
               "updated": "2025-03-19",
-              "checked": "2026-10-31"
+              "checked": "2026-12-04"
             }
           ],
           "current": "needs_confirmation",
@@ -433,23 +463,23 @@
           "url": "https://www.kumakogen.jp/soshiki/3/26036.html",
           "label": "令和8年度・交通利用券",
           "updated": "2026-04-01",
-          "checked": "2026-10-31"
+          "checked": "2026-12-04"
         },
         {
           "url": "https://www.kumakogen.jp/uploaded/image/9084.jpg",
           "label": "令和8年度・申請時期別交付金額（発行日記載なし・令和8年度金額表）",
           "updated": "",
-          "checked": "2026-10-31",
+          "checked": "2026-12-04",
           "document_date": "発行日記載なし・令和8年度金額表"
         },
         {
           "url": "https://www.kumakogen.jp/soshiki/2/14210.html",
           "label": "町営バス・免許返納割引",
           "updated": "2025-03-19",
-          "checked": "2026-10-31"
+          "checked": "2026-12-04"
         }
       ],
-      "flag": "令和8年度町本文と金額画像を照合。10～12月枠の申請は2026年12月28日まで、使用期限2027年3月31日。差額・釣銭・1回使用枚数と伊予鉄南予バスの対象路線は未記載。失効免許を申請書類とする記載と自主返納対象欄の関係は未確定。町営バス半額案内は2025年3月19日表示で、住所/年齢条件・券併用の記載なし。"
+      "flag": "令和8年度町本文と金額画像を照合。10～12月枠の申請は2026年12月28日まで、使用期限2027年3月31日。差額・釣銭・1回使用枚数と伊予鉄南予バスの対象路線は未記載。失効免許を申請書類とする記載と自主返納対象欄の関係は未確定。町営バス半額案内は2025年3月19日表示で、住所/年齢条件・券併用の記載なし。自主返納と失効書類の扱い、県警の自家用車での移動困難の記載が町案内の対象欄にも適用されるかは保健福祉課（0892-21-1111）へ確認。"
     },
     {
       "slug": "masaki",
@@ -472,7 +502,7 @@
               "url": "https://www.town.masaki.ehime.jp/soshiki/3/6920.html",
               "label": "ひまわりバスの運賃",
               "updated": "2022-03-30",
-              "checked": "2026-10-07"
+              "checked": "2026-12-04"
             }
           ],
           "current": "needs_confirmation"
@@ -483,16 +513,16 @@
           "age_min": 65,
           "eligibility": "町の住民基本台帳に記録があり、65歳になってから自主返納した方。失効者及び重度障害者タクシー助成対象者は除外。",
           "benefit": "1万円分の全国交通系ICカードへのチャージ引換券。タクシー券と選択し1人1回。交付から6か月以内にチャージ。",
-          "fare": "券のまま乗車不可。入金後IC残高で支払い。カードなしは2,000円（保証金500円・入金1,500円）でICOCA購入が必要。不足時はチャージ又は全額現金。",
+          "fare": "引換券を交通系ICカードへチャージして利用。モバイルアプリへのチャージ不可。カードを持っていない場合、ICOCAの購入は2,000円（保証金500円・チャージ1,500円）。",
           "routes": "IC対応の伊予鉄バス等。新居浜特急バスの瀬戸内バス運行便・高速バスを除く。",
-          "apply": "返納同時は伊予警察署、後日は町危機管理課に申請書と返納証明4種類のいずれかの写し（取消通知書又は運転免許経歴証明書の場合は別途本人確認）。10月15日までは松前駅、16日から古泉駅でカード販売・チャージ。代理は委任状等を事前相談。",
+          "apply": "返納同時は伊予警察署、後日は町危機管理課に申請書と返納証明4種類のいずれかの写し（取消通知書又は運転免許経歴証明書の場合は別途本人確認）。町内のカード購入とチャージは古泉駅へ（2026年10月16日から）。代理は委任状等を事前相談。",
           "notes": [],
           "sources": [
             {
               "url": "https://www.town.masaki.ehime.jp/soshiki/47/31412.html",
               "label": "自主返納支援・2026年4月IC追加",
               "updated": "2026-03-30",
-              "checked": "2026-10-07"
+              "checked": "2026-12-04"
             },
             {
               "url": "https://www.iyotetsu.co.jp/railbus/ticket/",
@@ -515,13 +545,13 @@
           "url": "https://www.town.masaki.ehime.jp/soshiki/3/6920.html",
           "label": "ひまわりバスの運賃",
           "updated": "2022-03-30",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
         },
         {
           "url": "https://www.town.masaki.ehime.jp/soshiki/47/31412.html",
           "label": "自主返納支援・2026年4月IC追加",
           "updated": "2026-03-30",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
         },
         {
           "url": "https://www.iyotetsu.co.jp/railbus/ticket/",
@@ -536,7 +566,7 @@
           "checked": "2026-10-07"
         }
       ],
-      "flag": "ひまわりバスは2022年3月更新、IC運賃案内は更新日未表示のため現行の取扱いは財政課又は危機管理課（089-989-5103）へ確認してください。ICチャージ窓口は2026年10月16日から古泉駅へ変わります。"
+      "flag": "2026年10月16日から町内の販売・チャージ窓口は古泉駅。事業者のIC精算細則は危機管理課（089-989-5103）へ確認。"
     },
     {
       "slug": "tobe",
@@ -796,9 +826,9 @@
           "name": "自主返納者の交通利用券",
           "kind": "henno",
           "age_min": 65,
-          "eligibility": "町内に住所がある満65歳以上で、2017年4月1日以降に全ての運転免許を自主返納した方。年齢の判定時点は記載なし。",
+          "eligibility": "町内に住所があり、保有する免許をすべて自主返納した方。要綱では申請時に満65歳以上。返納日の下限は資料間で異なり未確認。",
           "benefit": "町内バス・タクシー交通利用券又は地域商品券のいずれか。毎年15,000円分、3年を限度。",
-          "fare": "交通利用券を使う。1回利用枚数・差額・釣銭は記載なし。",
+          "fare": "要綱では、協力事業者に運賃に応じた利用券を手渡す。券の期限、差額・釣銭の扱いは未確認。",
           "routes": "伊方町内のバス及びタクシー。具体的事業者・路線は記載なし。",
           "apply": "年度ごとに申請書と取消通知書の写し又は経歴証明書の写しを提出。町総務課（0894-38-2655）又は瀬戸・三崎支所へ相談。",
           "notes": [],
@@ -807,7 +837,13 @@
               "url": "https://www.town.ikata.ehime.jp/soshiki/1/8561.html",
               "label": "高齢者運転免許自主返納支援",
               "updated": "2019-10-07",
-              "checked": "2026-10-07"
+              "checked": "2026-12-04"
+            },
+            {
+              "url": "https://www.town.ikata.ehime.jp/uploaded/attachment/17757.pdf",
+              "label": "伊方町高齢者運転免許自主返納支援事業実施要綱",
+              "updated": "",
+              "checked": "2026-12-04"
             }
           ],
           "current": "needs_confirmation"
@@ -818,10 +854,16 @@
           "url": "https://www.town.ikata.ehime.jp/soshiki/1/8561.html",
           "label": "高齢者運転免許自主返納支援",
           "updated": "2019-10-07",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
+        },
+        {
+          "url": "https://www.town.ikata.ehime.jp/uploaded/attachment/17757.pdf",
+          "label": "伊方町高齢者運転免許自主返納支援事業実施要綱",
+          "updated": "",
+          "checked": "2026-12-04"
         }
       ],
-      "flag": "町の詳細案内は2019年10月更新です。県警2026年9月一覧にも掲載されますが、対象の年齢判定時点、現行路線・利用期限・支払い方法は総務課（0894-38-2655）へ確認してください。"
+      "flag": "町案内と愛媛県警一覧は2017年4月1日以降、掲載要綱は2009年4月1日以降の返納と記載。現行要件・対象路線は総務課（0894-38-2655）へ確認。"
     },
     {
       "slug": "matsuno",
@@ -844,13 +886,13 @@
               "url": "https://www.town.matsuno.ehime.jp/soshiki/3/17912.html",
               "label": "2026年10月本格運行・定路バスと共通定額券",
               "updated": "2026-09-07",
-              "checked": "2026-10-07"
+              "checked": "2026-12-04"
             },
             {
               "url": "https://www.town.matsuno.ehime.jp/uploaded/attachment/7295.pdf",
               "label": "定時定路線時刻表・令和8年10月1日改正",
               "updated": "",
-              "checked": "2026-10-07"
+              "checked": "2026-12-04"
             }
           ],
           "current": "needs_confirmation"
@@ -863,14 +905,22 @@
           "benefit": "1か月3,000円でコミュニティバスと「あいBusまつの」共通の定額乗り放題。",
           "fare": "定額券購入後、期間中は追加料金なし。",
           "routes": "平日のコミュニティバス目黒循環線・蕨奥循環線の1・2便、葛川線・上家地線の1便。10月1日から土曜の定路便は運行しない。 共通券はデマンド交通にも利用可能。",
-          "apply": "定期券購入申込書を町ふるさと創生課窓口へ。必要な年齢証明や期間の開始日は記載なし。",
-          "notes": [],
+          "apply": "役場ふるさと創生課で定期券購入申込書を提出。申込書に住所、生年月日、会員番号、利用開始希望日を記入。",
+          "notes": [
+            "町の本格運行案内と購入申込書を照合。希望日の指定範囲、追加の証明書類は未記載。"
+          ],
           "sources": [
             {
               "url": "https://www.town.matsuno.ehime.jp/soshiki/3/17912.html",
               "label": "2026年10月本格運行・定路バスと共通定額券",
               "updated": "2026-09-07",
-              "checked": "2026-10-07"
+              "checked": "2026-12-04"
+            },
+            {
+              "url": "https://www.town.matsuno.ehime.jp/uploaded/attachment/6995.pdf",
+              "label": "松野町コミュニティバス定期券購入申込書",
+              "updated": "",
+              "checked": "2026-12-04"
             }
           ],
           "current": "needs_confirmation"
@@ -890,13 +940,13 @@
               "url": "https://www.town.matsuno.ehime.jp/soshiki/3/17912.html",
               "label": "2026年10月本格運行・定路バスと共通定額券",
               "updated": "2026-09-07",
-              "checked": "2026-10-07"
+              "checked": "2026-12-04"
             },
             {
               "url": "https://www.town.matsuno.ehime.jp/uploaded/attachment/7107.pdf",
               "label": "広報まつの令和8年5月・返納等支援",
               "updated": "",
-              "checked": "2026-10-07"
+              "checked": "2026-12-04"
             }
           ],
           "current": "needs_confirmation"
@@ -916,13 +966,13 @@
               "url": "https://www.town.matsuno.ehime.jp/soshiki/3/17912.html",
               "label": "2026年10月本格運行・定路バスと共通定額券",
               "updated": "2026-09-07",
-              "checked": "2026-10-07"
+              "checked": "2026-12-04"
             },
             {
               "url": "https://www.town.matsuno.ehime.jp/uploaded/attachment/7107.pdf",
               "label": "広報まつの令和8年5月・返納等支援",
               "updated": "",
-              "checked": "2026-10-07"
+              "checked": "2026-12-04"
             }
           ],
           "current": "needs_confirmation"
@@ -933,25 +983,31 @@
           "url": "https://www.town.matsuno.ehime.jp/soshiki/3/17912.html",
           "label": "2026年10月本格運行・定路バスと共通定額券",
           "updated": "2026-09-07",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
         },
         {
           "url": "https://www.town.matsuno.ehime.jp/uploaded/attachment/7295.pdf",
           "label": "定時定路線時刻表・令和8年10月1日改正",
           "updated": "",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
         },
         {
           "url": "https://www.town.matsuno.ehime.jp/uploaded/attachment/7107.pdf",
           "label": "広報まつの令和8年5月・返納等支援",
           "updated": "",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
         },
         {
           "url": "https://www.town.matsuno.ehime.jp/site/chocho/15977.html",
           "label": "町長・あいBusを乗合タクシー方式と説明",
           "updated": "2025-08-29",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
+        },
+        {
+          "url": "https://www.town.matsuno.ehime.jp/uploaded/attachment/6995.pdf",
+          "label": "松野町コミュニティバス定期券購入申込書",
+          "updated": "",
+          "checked": "2026-12-04"
         }
       ],
       "flag": "時刻表と5月広報は発行日の表示がありませんが令和8年の内容です。通常割引の居住条件、定額券の必要書類・期間開始日、医療上の取消者の年齢判定・必要書類はふるさと創生課（0895-42-1116）又は防災安全課（0895-42-1110）へ確認してください。あいBusは乗合タクシー方式と町が説明しており、単発のデマンド運賃はここに含めていません。"
@@ -1003,23 +1059,29 @@
       "slug": "ainan",
       "name": "愛南町",
       "status": "notfound",
-      "summary": "あいなんバスは一般共通の1回100円です。高齢者・返納者の町助成はタクシー向けで、バス運賃に限った高齢者支援は確認した案内では見つかりませんでした。",
+      "summary": "あいなんバスの一般運賃は片道1回100円。西海地域の指定便に乗継券があります。高齢者専用のバス助成は確認できませんでした。",
       "programs": [],
       "sources": [
         {
           "url": "https://www.town.ainan.ehime.jp/kurashi/tetsuduki/seikatsu/ainanbus/bus.html",
           "label": "あいなんバス運行と運賃",
           "updated": "2026-06-09",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
         },
         {
           "url": "https://www.town.ainan.ehime.jp/kurashi/kenko/fukushi/koreifukushi/2017-0630-1150.html",
           "label": "高齢者返納支援・タクシー補助",
           "updated": "2024-10-30",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
+        },
+        {
+          "url": "https://www.town.ainan.ehime.jp/kurashi/chosei/koho/kohoainan/files2/202507koho_10-19.pdf",
+          "label": "広報あいなん令和7年7月号",
+          "updated": "",
+          "checked": "2026-12-04"
         }
       ],
-      "flag": "返納案内は2024年10月更新です。新たなバス支援の有無は総務課（0895-72-1211）又は高齢者支援課（0895-73-7125）へ確認してください。"
+      "flag": "町の運行案内と広報を照合。高齢者専用のバス助成は高齢者支援課（0895-73-7125）へ確認。"
     }
   ],
   "common": {

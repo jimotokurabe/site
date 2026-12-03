@@ -243,25 +243,33 @@
           "fare": "紙券を運賃支払いに利用。おさんぽバスは通常1回100円、乗換には別運賃。紙券の組合せ・不足額の扱いは記載なし。",
           "routes": "市内路線バス（京成バス千葉ウエスト千鳥営業所一般路線）・おさんぽバス。",
           "apply": "前年紙券受取者へ令和8年3月23日発送。転入者は市役所3階高齢者福祉課へ申請。未使用券のIC助成への交換は令和9年2月26日まで。",
-          "notes": [],
+          "notes": [
+            "未使用の紙券は令和9年2月26日までIC助成に切替申請可能。"
+          ],
           "sources": [
             {
               "url": "https://www.city.urayasu.lg.jp/fukushi/koureisha/josei/gaishutsu/1001216.html",
               "label": "バス券の交付（高齢者）｜浦安市公式サイト",
               "updated": "2026-03-24",
-              "checked": "2026-10-06"
+              "checked": "2026-12-04"
             },
             {
               "url": "https://www.city.urayasu.lg.jp/todokede/machi/bus/1000478.html",
               "label": "おさんぽバスとは｜浦安市公式サイト",
               "updated": "2026-09-16",
-              "checked": "2026-10-06"
+              "checked": "2026-12-04"
             },
             {
               "url": "https://www.city.urayasu.lg.jp/_res/projects/default_project/_page_/001/001/216/r8civer.jpg",
               "label": "福祉乗車券",
               "updated": "",
-              "checked": "2026-10-06"
+              "checked": "2026-12-04"
+            },
+            {
+              "url": "https://www.city.urayasu.lg.jp/_res/projects/default_project/_page_/001/001/216/r8shinsei.pdf",
+              "label": "浦安市令和8年度福祉乗車券申請書",
+              "updated": "",
+              "checked": "2026-12-04"
             }
           ],
           "current": "needs_confirmation"
@@ -274,14 +282,14 @@
           "benefit": "1年度6,500円分を手持ち交通系ICカードへチャージ。",
           "fare": "利用する交通機関の通常運賃をICカード残高から支払い。",
           "routes": "バス・電車・タクシー等、交通系ICカードを利用できる交通機関。",
-          "apply": "令和9年2月28日まで電子申請、難しい方は申請書を高齢者福祉課へ提出。決定通知・案内はがき後セブン銀行ATMで受取。",
+          "apply": "令和8年度は令和9年2月28日まで電子または高齢者福祉課で申請。案内はがきで、年度末までにセブン銀行ATMでチャージ。",
           "notes": [],
           "sources": [
             {
               "url": "https://www.city.urayasu.lg.jp/fukushi/koureisha/josei/gaishutsu/1043993.html",
               "label": "外出支援ICカード利用負担額助成（高齢者の外出支援助成）｜浦安市公式サイト",
               "updated": "2026-06-05",
-              "checked": "2026-10-06"
+              "checked": "2026-12-04"
             }
           ],
           "current": "document_checked"
@@ -292,28 +300,28 @@
           "url": "https://www.city.urayasu.lg.jp/fukushi/koureisha/josei/gaishutsu/1001216.html",
           "label": "バス券の交付（高齢者）｜浦安市公式サイト",
           "updated": "2026-03-24",
-          "checked": "2026-10-06"
+          "checked": "2026-12-04"
         },
         {
           "url": "https://www.city.urayasu.lg.jp/fukushi/koureisha/josei/gaishutsu/1043993.html",
           "label": "外出支援ICカード利用負担額助成（高齢者の外出支援助成）｜浦安市公式サイト",
           "updated": "2026-06-05",
-          "checked": "2026-10-06"
+          "checked": "2026-12-04"
         },
         {
           "url": "https://www.city.urayasu.lg.jp/todokede/machi/bus/1000478.html",
           "label": "おさんぽバスとは｜浦安市公式サイト",
           "updated": "2026-09-16",
-          "checked": "2026-10-06"
+          "checked": "2026-12-04"
         },
         {
           "url": "https://www.city.urayasu.lg.jp/_res/projects/default_project/_page_/001/001/216/r8civer.jpg",
           "label": "福祉乗車券",
           "updated": "",
-          "checked": "2026-10-06"
+          "checked": "2026-12-04"
         }
       ],
-      "flag": "紙券の表紙は令和8年度の表示ですが更新日がありません。残券利用・券の使い方は高齢者福祉課047-381-9071へ確認してください。"
+      "flag": "令和8年度の紙券表紙と市案内を照合。紙券の組合せと不足額の支払いは高齢者福祉課（047-381-9071）へ確認。"
     },
     {
       "slug": "matsudo",
@@ -951,7 +959,7 @@
           "url": "https://www.town.shisui.chiba.jp/docs/2014021804545/",
           "label": "高齢者福祉 | 酒々井町ホームページ",
           "updated": "",
-          "checked": "2026-10-06"
+          "checked": "2026-12-04"
         }
       ],
       "flag": "バス支援の有無は健康福祉課高齢者支援班043-496-1171へ確認してください。"
@@ -1023,17 +1031,23 @@
       "slug": "kozaki",
       "name": "神崎町",
       "status": "notfound",
-      "summary": "確認した高齢者福祉・交通関連案内では、高齢者バス乗車料金助成は見つかりませんでした。タクシー利用助成は別の支援です。",
+      "summary": "町営循環バス「きらきら号」は無料で運行しています。高齢者専用のバス助成は確認できませんでした。",
       "programs": [],
       "sources": [
         {
-          "url": "https://www.town.kozaki.chiba.jp/kurashi/fukushi/korei_shogai.html",
-          "label": "高齢者福祉・障がい者福祉｜千葉県神崎町役場ウェブサイト",
+          "url": "https://www.town.kozaki.chiba.jp/kurashi/shisetsu/bus.html",
+          "label": "町営循環バス「きらきら号」｜千葉県神崎町役場ウェブサイト",
           "updated": "",
-          "checked": "2026-10-06"
+          "checked": "2026-12-04"
+        },
+        {
+          "url": "https://www.town.kozaki.chiba.jp/kurashi/fukushi/koreishafukushi/2026-0915-1406-39.html",
+          "label": "福祉タクシー券｜千葉県神崎町役場ウェブサイト",
+          "updated": "",
+          "checked": "2026-12-04"
         }
       ],
-      "flag": "バス支援の有無は保健福祉課0478-72-1603へ確認してください。"
+      "flag": "きらきら号の案内に更新日の記載なし。運行はまちづくり課（0478-72-2114）へ。高齢者専用助成は保健福祉課（0478-72-1603）へ確認。"
     },
     {
       "slug": "tako",
@@ -1056,7 +1070,7 @@
               "url": "https://www.town.tako.chiba.jp/docs/2018011600223/",
               "label": "多古-成田空港間シャトルバス | 多古町ウェブサイト",
               "updated": "2025-10-01",
-              "checked": "2026-10-06"
+              "checked": "2026-12-04"
             }
           ],
           "current": "needs_confirmation"
@@ -1067,32 +1081,38 @@
           "url": "https://www.town.tako.chiba.jp/docs/2018011600223/",
           "label": "多古-成田空港間シャトルバス | 多古町ウェブサイト",
           "updated": "2025-10-01",
-          "checked": "2026-10-06"
+          "checked": "2026-12-04"
         }
       ],
-      "flag": "案内に明示更新日がないため、証明書取得理由による資格・現行運賃は企画政策課0479-76-5417へ確認してください。"
+      "flag": "公式案内の更新表示は2025年10月1日。失効を理由に取得した運転経歴証明書による割引の扱いは企画政策課（0479-76-5417）へ確認。"
     },
     {
       "slug": "tonosho",
       "name": "東庄町",
       "status": "notfound",
-      "summary": "町のおでかけ号は広く住民が利用できる巡回バスです。確認した案内では高齢者だけのバス料金助成は見つかりませんでした。",
+      "summary": "外出支援巡回バス「おでかけ号」は町の広報で無料と案内しています。高齢者専用のバス助成は確認できませんでした。",
       "programs": [],
       "sources": [
         {
           "url": "https://www.town.tohnosho.chiba.jp/kokyokotsu/5815.html",
           "label": "町の外出支援巡回バス「おでかけ号」／東庄町",
           "updated": "2025-10-01",
-          "checked": "2026-10-06"
+          "checked": "2026-12-04"
         },
         {
           "url": "https://www.town.tohnosho.chiba.jp/hojokin_joseikin/koreishafukushi_kaigo/1975.html",
           "label": "高齢者タクシー利用料金助成事業／東庄町",
           "updated": "2022-09-29",
-          "checked": "2026-10-06"
+          "checked": "2026-12-04"
+        },
+        {
+          "url": "https://www.town.tohnosho.chiba.jp/material/files/group/4/koho714_all.pdf",
+          "label": "広報とうのしょう令和7年10月号",
+          "updated": "",
+          "checked": "2026-12-04"
         }
       ],
-      "flag": "おでかけ号の料金と高齢者独自支援は健康福祉課福祉係0478-79-0910へ確認してください。2025年10月の運行資料の現行性も要確認。デマンドタクシーの65歳以上割引は別交通です。"
+      "flag": "令和7年10月の運行案内・町広報を照合。高齢者専用支援の有無は健康福祉課福祉係（0478-79-0910）へ確認。"
     },
     {
       "slug": "choshi",
@@ -1431,17 +1451,23 @@
       "slug": "kujukuri",
       "name": "九十九里町",
       "status": "notfound",
-      "summary": "確認した高齢者・返納支援案内ではバス乗車料金助成は見つかりませんでした。町の返納タクシー券は別支援です。",
+      "summary": "千葉県警は九十九里バスのノーカー優待証による69歳以上の返納者向け現金運賃半額を案内しています。町独自の高齢者バス助成は確認できませんでした。",
       "programs": [],
       "sources": [
         {
           "url": "https://www.town.kujukuri.chiba.jp/0000008663.html",
           "label": "九十九里町タクシー利用助成事業について | 九十九里町ホームページ",
           "updated": "",
-          "checked": "2026-10-06"
+          "checked": "2026-12-04"
+        },
+        {
+          "url": "https://www.police.pref.chiba.jp/kotsusomuka/traffic-safety_defend-03_bus.html",
+          "label": "路線バス | 高齢者の交通事故を防ぐために | 千葉県警察",
+          "updated": "",
+          "checked": "2026-12-04"
         }
       ],
-      "flag": "バス独自支援は社会福祉課0475-70-3162へ確認してください。"
+      "flag": "県警の事業者一覧には更新日の表示なし。対象路線などは運行事業者へ。町独自の助成は町へ確認。"
     },
     {
       "slug": "shibayama",
@@ -1501,7 +1527,13 @@
               "url": "https://www.town.yokoshibahikari.chiba.jp/soshiki/3/1106.html",
               "label": "町内バス - 横芝光町公式ホームページ",
               "updated": "2025-04-01",
-              "checked": "2026-10-06"
+              "checked": "2026-12-04"
+            },
+            {
+              "url": "https://www.police.pref.chiba.jp/kotsusomuka/traffic-safety_defend-03_municipality.html",
+              "label": "自治体（28市・11町・１村） | 高齢者の交通事故を防ぐために | 千葉県警察",
+              "updated": "",
+              "checked": "2026-12-04"
             }
           ],
           "current": "needs_confirmation"
@@ -1512,10 +1544,16 @@
           "url": "https://www.town.yokoshibahikari.chiba.jp/soshiki/3/1106.html",
           "label": "町内バス - 横芝光町公式ホームページ",
           "updated": "2025-04-01",
-          "checked": "2026-10-06"
+          "checked": "2026-12-04"
+        },
+        {
+          "url": "https://www.police.pref.chiba.jp/kotsusomuka/traffic-safety_defend-03_municipality.html",
+          "label": "自治体（28市・11町・１村） | 高齢者の交通事故を防ぐために | 千葉県警察",
+          "updated": "",
+          "checked": "2026-12-04"
         }
       ],
-      "flag": "2025年4月の案内のため現行運賃・居住条件は企画空港課0479-84-1279へ確認してください。"
+      "flag": "町案内と県警の一覧で返納者の運賃割引を照合。町内バスの居住要件とICでの割引適用方法は企画空港課（0479-84-1279）へ確認。"
     },
     {
       "slug": "mobara",
@@ -1586,23 +1624,29 @@
       "slug": "mutsuzawa",
       "name": "睦沢町",
       "status": "notfound",
-      "summary": "町の路線バス定期券・回数券の半額助成は年齢限定のない制度です。高齢者・返納者独自のバス料金支援は確認した案内で見つかりませんでした。",
+      "summary": "町内在住・通勤・通学の方は対象2区間の定期券・回数券購入助成を利用できます。高齢者専用のバス助成は確認できませんでした。",
       "programs": [],
       "sources": [
         {
           "url": "https://www.town.mutsuzawa.chiba.jp/kurashi/allowance/allowance-health/%e7%a6%8f%e7%a5%89%e3%82%bf%e3%82%af%e3%82%b7%e3%83%bc%e5%8a%a9%e6%88%90%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6.html",
           "label": "福祉タクシー助成について | 睦沢町公式ホームページ",
           "updated": "",
-          "checked": "2026-10-06"
+          "checked": "2026-12-04"
         },
         {
           "url": "https://www.town.mutsuzawa.chiba.jp/reiki/reiki_honbun/g063RG00000647.html",
           "label": "睦沢町路線バス利用促進事業助成要綱",
           "updated": "",
-          "checked": "2026-10-06"
+          "checked": "2026-12-04"
+        },
+        {
+          "url": "https://www.town.mutsuzawa.chiba.jp/kurashi/sumai/rosenbusjikoku.html",
+          "label": "路線バス（小湊鉄道株式会社） | 睦沢町公式ホームページ",
+          "updated": "",
+          "checked": "2026-12-04"
         }
       ],
-      "flag": "高齢者独自支援の有無、例規の現行運用は町代表0475-44-2501へ確認してください。"
+      "flag": "町の運行案内と要綱第2～5条を照合。回数券の助成上限は年度5万円。高齢者専用の助成は企画財政課（0475-44-2501）へ確認。"
     },
     {
       "slug": "chosei",
@@ -1630,23 +1674,29 @@
       "slug": "shirako",
       "name": "白子町",
       "status": "notfound",
-      "summary": "町公式の返納バス半額案内は小湊鐵道の制度です。町独自の高齢者バス料金助成は確認した資料で見つかりませんでした。",
+      "summary": "千葉県警は小湊鐵道のノーカー優待証による69歳以上の返納者向け現金運賃半額を案内しています。町独自の高齢者バス助成は確認できませんでした。",
       "programs": [],
       "sources": [
         {
           "url": "https://www.town.shirako.lg.jp/0000000674.html",
           "label": "高齢者運転免許返納者バス運賃割引制度 | 白子町",
           "updated": "2016-01-06",
-          "checked": "2026-10-06"
+          "checked": "2026-12-04"
         },
         {
           "url": "https://www.town.shirako.lg.jp/0000004529.html",
           "label": "福祉タクシー事業 | 白子町",
           "updated": "2024-04-01",
-          "checked": "2026-10-06"
+          "checked": "2026-12-04"
+        },
+        {
+          "url": "https://www.police.pref.chiba.jp/kotsusomuka/traffic-safety_defend-03_bus.html",
+          "label": "路線バス | 高齢者の交通事故を防ぐために | 千葉県警察",
+          "updated": "",
+          "checked": "2026-12-04"
         }
       ],
-      "flag": "古い事業者割引案内の現行性と町独自支援は町代表0475-33-2111へ確認してください。"
+      "flag": "県警の事業者一覧には更新日の表示なし。対象路線などは運行事業者へ。町独自の助成は町へ確認。"
     },
     {
       "slug": "nagara",
@@ -1659,23 +1709,23 @@
           "kind": "discount",
           "age_min": 65,
           "eligibility": "長柄町内に住所を有する65歳以上の方。登録者証の交付を受ける。",
-          "benefit": "定期券・回数券購入金額の2分の1を助成。回数券の年間助成上限28,000円、定期券上限なし。",
+          "benefit": "定期券・回数券の購入金額の半額。回数券の年間助成上限は28,000円。",
           "fare": "対象券を半額で購入。乗車時の追加負担は記載なし。",
           "routes": "茂原駅～ロングウッドステーション、茂原駅～労災病院。浜野駅～ロングウッドステーションは対象外。",
-          "apply": "登録申請書を役場へ提出。登録者証を持参し町企画財政課（回数券のみ）または小湊バス長南営業所で購入。払い戻し不可。",
+          "apply": "登録申請書を役場へ提出。登録者証を持参し回数券は町企画財政課または小湊バス長南営業所、定期券は小湊バス長南営業所で購入。払い戻し不可。",
           "notes": [],
           "sources": [
             {
               "url": "https://www.town.nagara.chiba.jp/uploaded/attachment/5014.pdf",
               "label": "町路線バス利用促進助成チラシ",
               "updated": "",
-              "checked": "2026-10-06"
+              "checked": "2026-12-04"
             },
             {
               "url": "https://www.pref.chiba.lg.jp/koufuku/seikatusienn/documents/202506bus.pdf",
               "label": "県令和7年度高齢者バス支援一覧",
               "updated": "",
-              "checked": "2026-10-06"
+              "checked": "2026-12-04"
             }
           ],
           "current": "needs_confirmation"
@@ -1685,29 +1735,29 @@
           "kind": "henno",
           "age_min": null,
           "eligibility": "自主的に運転免許証を返納し、長柄町高齢者等外出支援タクシー利用助成を受けている方。町内住所の在宅者で本人・同一世帯員に町税等滞納なし。バス助成の年齢条件は記載なし。登録者証が必要。",
-          "benefit": "定期券・回数券購入金額の2分の1を助成。回数券の年間助成上限28,000円、定期券上限なし。",
+          "benefit": "定期券・回数券の購入金額の半額。回数券の年間助成上限は28,000円。",
           "fare": "対象券を半額で購入。乗車時の追加負担は記載なし。",
           "routes": "茂原駅～ロングウッドステーション、茂原駅～労災病院。浜野駅～ロングウッドステーションは対象外。",
-          "apply": "登録申請書を役場へ提出。登録者証を持参し町企画財政課（回数券のみ）または小湊バス長南営業所で購入。払い戻し不可。",
+          "apply": "登録申請書を役場へ提出。登録者証を持参し回数券は町企画財政課または小湊バス長南営業所、定期券は小湊バス長南営業所で購入。払い戻し不可。",
           "notes": [],
           "sources": [
             {
               "url": "https://www.town.nagara.chiba.jp/uploaded/attachment/5014.pdf",
               "label": "町路線バス利用促進助成チラシ",
               "updated": "",
-              "checked": "2026-10-06"
+              "checked": "2026-12-04"
             },
             {
               "url": "https://www.pref.chiba.lg.jp/koufuku/seikatusienn/documents/202506bus.pdf",
               "label": "県令和7年度高齢者バス支援一覧",
               "updated": "",
-              "checked": "2026-10-06"
+              "checked": "2026-12-04"
             },
             {
               "url": "https://www.town.nagara.chiba.jp/soshiki/21/927.html",
               "label": "高齢者等外出支援タクシー利用助成制度 - 長柄町",
               "updated": "2026-07-01",
-              "checked": "2026-10-06"
+              "checked": "2026-12-04"
             }
           ],
           "current": "needs_confirmation"
@@ -1718,25 +1768,25 @@
           "url": "https://www.town.nagara.chiba.jp/soshiki/2/1158.html",
           "label": "路線バスの運賃を助成します - 長柄町",
           "updated": "2024-05-29",
-          "checked": "2026-10-06"
+          "checked": "2026-12-04"
         },
         {
           "url": "https://www.town.nagara.chiba.jp/uploaded/attachment/5014.pdf",
           "label": "町路線バス利用促進助成チラシ",
           "updated": "",
-          "checked": "2026-10-06"
+          "checked": "2026-12-04"
         },
         {
           "url": "https://www.town.nagara.chiba.jp/soshiki/21/927.html",
           "label": "高齢者等外出支援タクシー利用助成制度 - 長柄町",
           "updated": "2026-07-01",
-          "checked": "2026-10-06"
+          "checked": "2026-12-04"
         },
         {
           "url": "https://www.pref.chiba.lg.jp/koufuku/seikatusienn/documents/202506bus.pdf",
           "label": "県令和7年度高齢者バス支援一覧",
           "updated": "",
-          "checked": "2026-10-06"
+          "checked": "2026-12-04"
         }
       ],
       "flag": "路線バス案内は2024年5月、チラシに日付なし。県令和7年度一覧と照合済みですが、現行購入条件は企画財政課企画広報統計係0475-35-2110へ確認してください。"
@@ -1780,10 +1830,16 @@
           "url": "https://www.city.katsuura.lg.jp/page/5659.html",
           "label": "高齢者タクシー利用料助成事業について - 勝浦市公式ホームページ（高齢者支援課）",
           "updated": "2025-04-14",
-          "checked": "2026-10-06"
+          "checked": "2026-12-04"
+        },
+        {
+          "url": "https://www.city.katsuura.lg.jp/page/1270.html",
+          "label": "デマンドタクシー - 勝浦市公式ホームページ（企画課）",
+          "updated": "2024-10-01",
+          "checked": "2026-12-04"
         }
       ],
-      "flag": "バス独自支援の有無は高齢者支援課0470-73-6616へ確認してください。"
+      "flag": "市の予約制乗合タクシーでは運転経歴証明書所持者は200円。市の高齢者専用バス助成は高齢者支援課（0470-73-6616）へ確認。"
     },
     {
       "slug": "isumi",
@@ -1978,13 +2034,13 @@
               "url": "https://www.city.minamiboso.chiba.jp/0000000703.html",
               "label": "高齢者外出支援バス利用助成事業  | 南房総市ホームページ",
               "updated": "2026-04-01",
-              "checked": "2026-10-06"
+              "checked": "2026-12-04"
             },
             {
-              "url": "https://www.city.minamiboso.chiba.jp/cmsfiles/contents/0000024/24847/hukushire2026.pdf",
-              "label": "令和8年度高齢者福祉事業リーフレット",
+              "url": "https://www.city.minamiboso.chiba.jp/cmsfiles/contents/0000000/703/bus-rei.pdf",
+              "label": "南房総市・高齢者外出支援バス券申請書の記入例",
               "updated": "",
-              "checked": "2026-10-06"
+              "checked": "2026-12-04"
             }
           ],
           "current": "needs_confirmation"
@@ -2004,13 +2060,13 @@
               "url": "https://www.city.minamiboso.chiba.jp/0000000703.html",
               "label": "高齢者外出支援バス利用助成事業  | 南房総市ホームページ",
               "updated": "2026-04-01",
-              "checked": "2026-10-06"
+              "checked": "2026-12-04"
             },
             {
-              "url": "https://www.city.minamiboso.chiba.jp/cmsfiles/contents/0000024/24847/hukushire2026.pdf",
-              "label": "令和8年度高齢者福祉事業リーフレット",
+              "url": "https://www.city.minamiboso.chiba.jp/cmsfiles/contents/0000000/703/bus-rei.pdf",
+              "label": "南房総市・高齢者外出支援バス券申請書の記入例",
               "updated": "",
-              "checked": "2026-10-06"
+              "checked": "2026-12-04"
             }
           ],
           "current": "needs_confirmation"
@@ -2021,13 +2077,7 @@
           "url": "https://www.city.minamiboso.chiba.jp/0000000703.html",
           "label": "高齢者外出支援バス利用助成事業  | 南房総市ホームページ",
           "updated": "2026-04-01",
-          "checked": "2026-10-06"
-        },
-        {
-          "url": "https://www.city.minamiboso.chiba.jp/cmsfiles/contents/0000024/24847/hukushire2026.pdf",
-          "label": "令和8年度高齢者福祉事業リーフレット",
-          "updated": "",
-          "checked": "2026-10-06"
+          "checked": "2026-12-04"
         }
       ],
       "flag": "100円未満の端数に対する券の使い方は、高齢者支援課（0470-36-1152）へ確認してください。"
@@ -2043,7 +2093,7 @@
           "kind": "henno",
           "age_min": 65,
           "eligibility": "鋸南町住民登録の満65歳以上で、有効期限内に運転免許を自主返納した方。返納日から6か月以内申請。",
-          "benefit": "町営循環バス回数券4,950円分を無料交付。",
+          "benefit": "町営循環バス回数券3冊（計4,950円分）を無料交付。",
           "fare": "回数券を充当。通常5区間まで200円、6区間以上300円、現金又は回数券のみ。",
           "routes": "鋸南町町営循環バス。",
           "apply": "取消通知書、申請書、本人確認書類、印鑑を総務企画課総務管理室（役場2階）へ提出。",
@@ -2053,13 +2103,19 @@
               "url": "https://www.town.kyonan.chiba.jp/soshiki/5/2809.html",
               "label": "高齢者運転免許証自主返納支援事業 - 鋸南町ホームページ（総務管理室）",
               "updated": "2020-04-01",
-              "checked": "2026-10-06"
+              "checked": "2026-12-04"
             },
             {
               "url": "https://www.town.kyonan.chiba.jp/soshiki/6/0013635.html",
               "label": "町内でのご移動 - 鋸南町ホームページ（企画財政室）",
               "updated": "2026-02-11",
-              "checked": "2026-10-06"
+              "checked": "2026-12-04"
+            },
+            {
+              "url": "https://www.town.kyonan.chiba.jp/uploaded/attachment/7539.pdf",
+              "label": "鋸南町地域公共交通計画（令和8年3月）",
+              "updated": "",
+              "checked": "2026-12-04"
             }
           ],
           "current": "needs_confirmation"
@@ -2070,16 +2126,22 @@
           "url": "https://www.town.kyonan.chiba.jp/soshiki/5/2809.html",
           "label": "高齢者運転免許証自主返納支援事業 - 鋸南町ホームページ（総務管理室）",
           "updated": "2020-04-01",
-          "checked": "2026-10-06"
+          "checked": "2026-12-04"
         },
         {
           "url": "https://www.town.kyonan.chiba.jp/soshiki/6/0013635.html",
           "label": "町内でのご移動 - 鋸南町ホームページ（企画財政室）",
           "updated": "2026-02-11",
-          "checked": "2026-10-06"
+          "checked": "2026-12-04"
+        },
+        {
+          "url": "https://www.town.kyonan.chiba.jp/uploaded/attachment/7539.pdf",
+          "label": "鋸南町地域公共交通計画（令和8年3月）",
+          "updated": "",
+          "checked": "2026-12-04"
         }
       ],
-      "flag": "支援案内は2020年更新です。町営バスの現行運賃は2026年交通案内で確認、交付券枚数・利用期限は総務管理室0470-55-4801へ確認してください。"
+      "flag": "町の令和8年3月地域公共交通計画と県警一覧で交付内訳を照合。交付券の利用期限は総務管理室（0470-55-4801）へ確認。"
     },
     {
       "slug": "kisarazu",
