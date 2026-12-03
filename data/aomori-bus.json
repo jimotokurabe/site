@@ -222,10 +222,16 @@
               "url": "https://www.vill.yomogita.lg.jp/kurashi/kotsu/bus.html",
               "label": "コミュニティバス",
               "updated": "",
-              "checked": "2026-10-07"
+              "checked": "2026-12-03"
+            },
+            {
+              "url": "https://www.vill.yomogita.lg.jp/reiki/H411901010002/H411901010002_j.html",
+              "label": "蓬田村コミュニティバス運行に関する条例",
+              "updated": "",
+              "checked": "2026-12-03"
             }
           ],
-          "current": "needs_confirmation"
+          "current": "document_checked"
         }
       ],
       "sources": [
@@ -233,10 +239,10 @@
           "url": "https://www.vill.yomogita.lg.jp/kurashi/kotsu/bus.html",
           "label": "コミュニティバス",
           "updated": "",
-          "checked": "2026-10-07"
+          "checked": "2026-12-03"
         }
       ],
-      "flag": "更新日と年齢確認方法は記載なし。無料運賃の現行条件は総務課行政班へ確認してください。"
+      "flag": "条例第7条と村の利用案内で満75歳以上の無料を確認。年齢確認書類の扱いは村総務課行政班（0174-27-2111）へ。"
     },
     {
       "slug": "sotogahama",
@@ -249,7 +255,7 @@
           "url": "https://www.town.sotogahama.lg.jp/kurashi/koutsuu/fee.html",
           "label": "町営バス料金・減免",
           "updated": "",
-          "checked": "2026-10-07"
+          "checked": "2026-12-03"
         }
       ],
       "flag": "運賃案内の減免対象は乳幼児・学生・障がい者等です。わんタクは乗合タクシーのため対象外です。未発見は制度なしという意味ではありません。総務課（0174-31-1111）へ現行のバス支援を確認してください。"
@@ -374,7 +380,7 @@
           "url": "https://www.nishimeya.jp/kurashi_tetsuzuki/kokyokotsu/300.html",
           "label": "西目屋村コミュニティバス",
           "updated": "2026-03-18",
-          "checked": "2026-10-07"
+          "checked": "2026-12-03"
         }
       ],
       "flag": "高齢福祉・返納支援を検索し、バス公式運賃は一般一律100円（小学生50円）、乳幼児等の無料のみを案内。 未発見は制度なしという意味ではありません。現行の支援は自治体の公共交通担当・高齢福祉担当に確認してください。"
@@ -534,7 +540,7 @@
           "url": "https://www.town.takko.lg.jp/index.cfm/8%2C0%2C90%2Chtml",
           "label": "田子町コミュニティバス",
           "updated": "2022-03-27",
-          "checked": "2026-10-07"
+          "checked": "2026-12-03"
         }
       ],
       "flag": "高齢福祉・返納支援・交通を探索。町内100円は一般一律、返納支援は買い物商品券でバス用途を確認できません。 未発見は制度なしという意味ではありません。現行の支援は自治体の公共交通担当・高齢福祉担当に確認してください。"
@@ -560,10 +566,22 @@
               "url": "https://www.town.aomori-nanbu.lg.jp/page/1160.html",
               "label": "運転免許自主返納の優遇制度",
               "updated": "2025-03-24",
-              "checked": "2026-10-07"
+              "checked": "2026-12-03"
+            },
+            {
+              "url": "https://www.town.aomori-nanbu.lg.jp/uploaded/attachment/7338.pdf",
+              "label": "なんぶちぇりバス運行時刻表（令和8年4月版）",
+              "updated": "",
+              "checked": "2026-12-03"
+            },
+            {
+              "url": "https://www.town.aomori-nanbu.lg.jp/page/1088.html",
+              "label": "なんぶちぇりバス時刻表と運行時刻の変更 - 青森県南部町ホームページ",
+              "updated": "2026-11-25",
+              "checked": "2026-12-03"
             }
           ],
-          "current": "needs_confirmation"
+          "current": "document_checked"
         }
       ],
       "sources": [
@@ -571,10 +589,10 @@
           "url": "https://www.town.aomori-nanbu.lg.jp/page/1160.html",
           "label": "運転免許自主返納の優遇制度",
           "updated": "2025-03-24",
-          "checked": "2026-10-07"
+          "checked": "2026-12-03"
         }
       ],
-      "flag": "2025年3月更新。証明書の種類（マイナ経歴証明書）と現行利用条件は住民生活課（0178-38-5963）へ確認してください。別の全年齢向け町内運賃無料は高齢者制度として数えていません。"
+      "flag": "令和8年4月の運賃表に証明書提示による無料乗車を記載。マイナ経歴証明書だけで乗る場合の提示方法は住民生活課（0178-38-5963）へ確認。ハチカによる町内区間無料は別制度。"
     },
     {
       "slug": "hashikami",
@@ -632,7 +650,7 @@
           "url": "https://www.vill.shingo.aomori.jp/live/nenkeihukushi/",
           "label": "健康・福祉一覧",
           "updated": "2026-01-05",
-          "checked": "2026-10-07"
+          "checked": "2026-12-03"
         }
       ],
       "flag": "住民サービスバスの無料運行は案内されています。高齢者向けの助成の有無や現在の利用条件は、村の公共交通担当・高齢福祉担当に確認してください。"
@@ -844,7 +862,7 @@
           "url": "https://www.town.itayanagi.aomori.jp/life/health/index.html",
           "label": "健康・福祉一覧",
           "updated": "",
-          "checked": "2026-10-07"
+          "checked": "2026-12-03"
         }
       ],
       "flag": "高齢福祉、公共交通、免許返納の3系統を検索し、健康・福祉と交通安全の本文を確認。高齢者バス助成は未発見。更新日記載なし。 未発見は制度なしという意味ではありません。現行の支援は自治体の公共交通担当・高齢福祉担当に確認してください。"
@@ -860,26 +878,59 @@
           "url": "https://www.town.tsuruta.lg.jp/kurashi/kurashi-hoken/index.html",
           "label": "保健・福祉・医療一覧",
           "updated": "",
-          "checked": "2026-10-07"
+          "checked": "2026-12-03"
+        },
+        {
+          "url": "https://www.town.tsuruta.lg.jp/kurashi/Aidemand-testrun.html",
+          "label": "青森県鶴田町 ｜ 鶴田町AIデマンド交通実証運行（本体ページ）",
+          "updated": "",
+          "checked": "2026-12-03"
         }
       ],
-      "flag": "高齢福祉、交通、返納を検索し、福祉と安心・安全の本文を確認。将来の返納者移動支援の計画はありますが、実施条件を示すバス助成案内は未発見。更新日記載なし。 未発見は制度なしという意味ではありません。現行の支援は自治体の公共交通担当・高齢福祉担当に確認してください。"
+      "flag": "地域巡回バスは2026年12月1日から2027年3月末まで休止。年齢・返納による条件を設けない無料のAIデマンド交通を試験運行しています。高齢者・返納者専用バス助成は未確認。"
     },
     {
       "slug": "nakadomari",
       "name": "中泊町",
-      "status": "notfound",
-      "summary": "確認した公式資料では、高齢者向けまたは免許返納者向けのバス助成は見つかりませんでした。",
-      "programs": [],
+      "status": "active",
+      "summary": "中泊町に住む65歳以上の方は、いきいきパスポートで町の対象2路線に半額で乗れます。",
+      "programs": [
+        {
+          "name": "いきいきパスポート",
+          "kind": "pass",
+          "age_min": 65,
+          "eligibility": "中泊町に住所がある65歳以上の方。当該年度中に65歳になる方は4月1日時点で交付。",
+          "benefit": "いきいきパスポートを支払い時に提示すると、対象バスの運賃が半額。",
+          "fare": "通常1乗降200円。パスポート提示で100円。",
+          "routes": "中泊町地域拠点連絡バス、武田・中里地区循環バス。",
+          "apply": "新たに対象となる方には年度が始まる前に町が送付。紛失・破損などの場合は再交付申請書と本人確認書類の写しを提出。",
+          "sources": [
+            {
+              "url": "https://www.town.nakadomari.lg.jp/section/reiki_int/reiki_honbun/r114RG00000873.html",
+              "label": "中泊deいきいき生活推進事業実施要綱",
+              "updated": "",
+              "checked": "2026-12-03"
+            },
+            {
+              "url": "https://www.town.nakadomari.lg.jp/soshikikarasagasu/sogosenryakuka/gyomuannai/7/1/4530.html",
+              "label": "コミュニティバスを運行中！！町民の皆様ご利用ください／青森県中泊町",
+              "updated": "2023-11-25",
+              "checked": "2026-12-03"
+            }
+          ],
+          "notes": [],
+          "current": "document_checked"
+        }
+      ],
       "sources": [
         {
           "url": "https://www.town.nakadomari.lg.jp/iryo_kenko_fukushi/koreishafukushi_kaigo/koreishamukenosupport/1815.html",
           "label": "中泊町・高齢者福祉サービス",
           "updated": "2025-10-07",
-          "checked": "2026-10-07"
+          "checked": "2026-12-03"
         }
       ],
-      "flag": "高齢者福祉と返納・公共交通の公式検索を確認。福祉タクシーは対象外。 未発見は制度なしという意味ではありません。現行の支援は自治体の公共交通担当・高齢福祉担当に確認してください。"
+      "flag": "運行案内と中泊deいきいき生活推進事業実施要綱を照合。運行時刻は町の案内で確認。"
     },
     {
       "slug": "towada",
@@ -990,7 +1041,7 @@
           "url": "https://www.town.noheji.aomori.jp/life/seikatsu/hukushi/2877/4338",
           "label": "野辺地町・高齢者交通費助成事業",
           "updated": "",
-          "checked": "2026-10-07"
+          "checked": "2026-12-03"
         }
       ],
       "flag": "公式高齢者支援資料とバス・返納検索を確認。掲載交通費助成はタクシーに限りバス助成対象外。 未発見は制度なしという意味ではありません。現行の支援は自治体の公共交通担当・高齢福祉担当に確認してください。"
@@ -1059,7 +1110,7 @@
           "url": "https://www.town.yokohama.lg.jp/index.cfm/6,9099,15,207,html",
           "label": "横浜町・温泉お買い物バス",
           "updated": "2021-12-02",
-          "checked": "2026-10-07"
+          "checked": "2026-12-03"
         }
       ],
       "flag": "温泉・買物バスの令和8年4月運行表リンクはあるが、本文では高齢者限定の料金助成条件を確認できない。福祉・返納検索でも未発見。施設への送迎はバス運賃助成と区別。 未発見は制度なしという意味ではありません。現行の支援は自治体の公共交通担当・高齢福祉担当に確認してください。"
@@ -1083,30 +1134,57 @@
     {
       "slug": "rokkasho",
       "name": "六ヶ所村",
-      "status": "unknown",
-      "summary": "高齢者等の外出支援バスの案内がありますが、現在の料金・利用条件は確認が必要です。",
-      "programs": [],
+      "status": "active",
+      "summary": "無料入浴券を持つ65歳以上の方などは、買い物や役場への外出支援バス「はっぴぃ号」を利用できます。",
+      "programs": [
+        {
+          "name": "外出支援バス「はっぴぃ号」",
+          "kind": "discount",
+          "age_min": 65,
+          "eligibility": "65歳以上の高齢者や生活保護受給者などの無料入浴券所持者。",
+          "benefit": "地区と役場・商業施設などを結ぶ外出支援バスを利用できます。地区ごとに週1回。",
+          "fare": "無料（村の地域公共交通計画資料編）。",
+          "routes": "尾駮・出戸、戸鎖、倉内・平沼、千歳平の各地区と、役場、ショッピングセンターリーブ、薬王堂等。",
+          "apply": "運行時刻・利用方法は福祉課地域包括支援センター室（0175-72-4457）へ。",
+          "notes": [],
+          "sources": [
+            {
+              "url": "https://www.rokkasho.jp/index.cfm/11,10802,c,html/10802/20260701-095805.pdf",
+              "label": "広報ろっかしょ令和8年7月号・外出支援バス",
+              "updated": "2026-07-01",
+              "checked": "2026-12-03"
+            },
+            {
+              "url": "https://www.rokkasho.jp/index.cfm/14%2C19918%2Cc%2Chtml/19918/20250620-120536.pdf",
+              "label": "六ヶ所村地域公共交通計画・資料編",
+              "updated": "",
+              "checked": "2026-12-03"
+            }
+          ],
+          "current": "document_checked"
+        }
+      ],
       "sources": [
         {
           "url": "https://www.rokkasho.jp/index.cfm/10,18923,21,109,html",
           "label": "六ヶ所村・介護タクシー利用助成",
           "updated": "2024-08-29",
-          "checked": "2026-10-07"
+          "checked": "2026-12-03"
         },
         {
           "url": "https://www.rokkasho.jp/index.cfm/14,19918,c,html/19918/20250620-120455.pdf",
           "label": "六ヶ所村地域公共交通計画（令和7～11年度）",
           "updated": "",
-          "checked": "2026-10-07"
+          "checked": "2026-12-03"
         },
         {
           "url": "https://www.rokkasho.jp/index.cfm/10%2C15345%2Cc%2Chtml/15345/20230328-084712.pdf",
           "label": "六ヶ所村暮らしのガイド（2023年）",
           "updated": "",
-          "checked": "2026-10-07"
+          "checked": "2026-12-03"
         }
       ],
-      "flag": "2023年の暮らしのガイドと2025年の交通計画に、買い物施設や役場へ向かう外出支援バスの記載があります。現在の料金・対象者・登録方法・運行日は福祉課地域包括支援センター室（0175-72-4457）へ確認してください。"
+      "flag": "令和8年7月広報と交通計画を照合。便の時刻と個別の利用方法は地域包括支援センター室（0175-72-4457）へ。"
     },
     {
       "slug": "oirase",
@@ -1205,13 +1283,21 @@
           "fare": "購入時に5,000円割引。超過分は本人負担。",
           "routes": "下北交通、JRバス東北青森支店大湊営業所、脇野沢交通、むつ車体工業。",
           "apply": "自主返納後、運転経歴証明書または申請による運転免許の取消通知書のコピーを持参し大間町企画経営課に申請（申請書は窓口）。むつ市民以外もむつ市交通政策課で申請可。資格者証をバス会社で購入時に提出。むつ市以外の窓口では交付に数日。",
-          "notes": [],
+          "notes": [
+            "要綱上の申請・資格者証の期限は助成を受けようとする年度の3月31日。受付は年度予算の成立後。"
+          ],
           "sources": [
             {
               "url": "https://www.city.mutsu.lg.jp/kurashi/koutsu/koutsu_sisaku/menkyo_hennou.html",
               "label": "むつ市・下北地域高齢者等運転免許証自主返納支援事業",
               "updated": "",
-              "checked": "2026-10-07"
+              "checked": "2026-12-03"
+            },
+            {
+              "url": "https://www.city.mutsu.lg.jp/kurashi/koutsu/koutsu_sisaku/files/jisyuhennouyoukou.pdf",
+              "label": "下北地域高齢者等運転免許証自主返納支援事業実施要綱",
+              "updated": "2021-05-12",
+              "checked": "2026-12-03"
             }
           ],
           "current": "needs_confirmation"
@@ -1222,7 +1308,7 @@
           "url": "https://www.city.mutsu.lg.jp/kurashi/koutsu/koutsu_sisaku/menkyo_hennou.html",
           "label": "むつ市・下北地域高齢者等運転免許証自主返納支援事業",
           "updated": "",
-          "checked": "2026-10-07"
+          "checked": "2026-12-03"
         }
       ],
       "flag": "更新日表示なし。毎年度5月ごろの協議会総会で予算成立後に開始するため、2026年度の受付・予算残は大間町企画経営課で確認してください。通常の高齢者向け制度はバス・高齢福祉検索で追加確認できませんでした。"
@@ -1287,13 +1373,21 @@
           "fare": "購入時に5,000円割引。超過分は本人負担。",
           "routes": "下北交通、JRバス東北青森支店大湊営業所、脇野沢交通、むつ車体工業。",
           "apply": "自主返納後、運転経歴証明書または申請による運転免許の取消通知書のコピーを持参し風間浦村企画政策課に申請（申請書は窓口）。むつ市民以外もむつ市交通政策課で申請可。資格者証をバス会社で購入時に提出。むつ市以外の窓口では交付に数日。",
-          "notes": [],
+          "notes": [
+            "要綱上の申請・資格者証の期限は助成を受けようとする年度の3月31日。受付は年度予算の成立後。"
+          ],
           "sources": [
             {
               "url": "https://www.city.mutsu.lg.jp/kurashi/koutsu/koutsu_sisaku/menkyo_hennou.html",
               "label": "むつ市・下北地域高齢者等運転免許証自主返納支援事業",
               "updated": "",
-              "checked": "2026-10-07"
+              "checked": "2026-12-03"
+            },
+            {
+              "url": "https://www.city.mutsu.lg.jp/kurashi/koutsu/koutsu_sisaku/files/jisyuhennouyoukou.pdf",
+              "label": "下北地域高齢者等運転免許証自主返納支援事業実施要綱",
+              "updated": "2021-05-12",
+              "checked": "2026-12-03"
             }
           ],
           "current": "needs_confirmation"
@@ -1304,7 +1398,7 @@
           "url": "https://www.city.mutsu.lg.jp/kurashi/koutsu/koutsu_sisaku/menkyo_hennou.html",
           "label": "むつ市・下北地域高齢者等運転免許証自主返納支援事業",
           "updated": "",
-          "checked": "2026-10-07"
+          "checked": "2026-12-03"
         }
       ],
       "flag": "更新日表示なし。毎年度5月ごろの協議会総会で予算成立後に開始するため、2026年度の受付・予算残は風間浦村企画政策課で確認してください。通常の高齢者向け制度はバス・高齢福祉検索で追加確認できませんでした。"
@@ -1324,13 +1418,21 @@
           "fare": "購入時に5,000円割引。超過分は本人負担。",
           "routes": "下北交通、JRバス東北青森支店大湊営業所、脇野沢交通、むつ車体工業。",
           "apply": "自主返納後、運転経歴証明書または申請による運転免許の取消通知書のコピーを持参し佐井村総合戦略課に申請（申請書は窓口）。むつ市民以外もむつ市交通政策課で申請可。資格者証をバス会社で購入時に提出。むつ市以外の窓口では交付に数日。",
-          "notes": [],
+          "notes": [
+            "要綱上の申請・資格者証の期限は助成を受けようとする年度の3月31日。受付は年度予算の成立後。"
+          ],
           "sources": [
             {
               "url": "https://www.city.mutsu.lg.jp/kurashi/koutsu/koutsu_sisaku/menkyo_hennou.html",
               "label": "むつ市・下北地域高齢者等運転免許証自主返納支援事業",
               "updated": "",
-              "checked": "2026-10-07"
+              "checked": "2026-12-03"
+            },
+            {
+              "url": "https://www.city.mutsu.lg.jp/kurashi/koutsu/koutsu_sisaku/files/jisyuhennouyoukou.pdf",
+              "label": "下北地域高齢者等運転免許証自主返納支援事業実施要綱",
+              "updated": "2021-05-12",
+              "checked": "2026-12-03"
             }
           ],
           "current": "needs_confirmation"
@@ -1341,7 +1443,7 @@
           "url": "https://www.city.mutsu.lg.jp/kurashi/koutsu/koutsu_sisaku/menkyo_hennou.html",
           "label": "むつ市・下北地域高齢者等運転免許証自主返納支援事業",
           "updated": "",
-          "checked": "2026-10-07"
+          "checked": "2026-12-03"
         }
       ],
       "flag": "更新日表示なし。毎年度5月ごろの協議会総会で予算成立後に開始するため、2026年度の受付・予算残は佐井村総合戦略課で確認してください。通常の高齢者向け制度はバス・高齢福祉検索で追加確認できませんでした。"

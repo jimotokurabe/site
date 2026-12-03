@@ -852,14 +852,14 @@
           "benefit": "対象運行区間を無料。",
           "fare": "フレアイカ提示で無料。",
           "routes": "ふれあいバス、宗像路線、六合路線、印旛学園線の運行区間。",
-          "apply": "交付申請書を市役所・各出張所の窓口へ持参。郵送は市役所のみ。電子申請可。",
+          "apply": "市の申請窓口またはちば電子申請サービスで申請。乗車時にカードを乗務員に提示。紛失・破損時は再交付を申請できます。",
           "notes": [],
           "sources": [
             {
               "url": "https://www.city.inzai.lg.jp/0000021204.html",
               "label": "高齢者ふれあいバス等無料乗車カードFUREiCA（フレアイカ） | 印西市ホームページ",
-              "updated": "",
-              "checked": "2026-10-06"
+              "updated": "2026-12-01",
+              "checked": "2026-12-03"
             }
           ],
           "current": "document_checked"
@@ -870,16 +870,16 @@
           "url": "https://www.city.inzai.lg.jp/0000021204.html",
           "label": "高齢者ふれあいバス等無料乗車カードFUREiCA（フレアイカ） | 印西市ホームページ",
           "updated": "",
-          "checked": "2026-10-06"
+          "checked": "2026-12-03"
         },
         {
           "url": "https://www.city.inzai.lg.jp/0000006456.html",
           "label": "運転免許自主返納について | 印西市ホームページ",
           "updated": "",
-          "checked": "2026-10-06"
+          "checked": "2026-12-03"
         }
       ],
-      "flag": "カードの利用区間・申請方法は市高齢者福祉課の案内で確認してください。"
+      "flag": "令和8年12月1日更新の市案内と2月再編のふれあいバス案内を照合。申請・再交付は市高齢者福祉課へ。"
     },
     {
       "slug": "shiroi",
@@ -1565,16 +1565,22 @@
           "url": "https://www.town.ichinomiya.chiba.jp/kurashi/kotuanzen/14.html",
           "label": "運転免許証の自主返納について | 一宮町役場",
           "updated": "",
-          "checked": "2026-10-06"
+          "checked": "2026-12-03"
         },
         {
           "url": "https://www.town.ichinomiya.chiba.jp/iryou/kaigofukushi/fukushi/14.html",
           "label": "福祉タクシーの運賃助成 | 一宮町役場",
           "updated": "",
-          "checked": "2026-10-06"
+          "checked": "2026-12-03"
+        },
+        {
+          "url": "https://www.town.ichinomiya.chiba.jp/iryou/kaigofukushi/fukushi/2.html",
+          "label": "新にこにこサービス（高齢者等外出支援事業） | 一宮町役場",
+          "updated": "",
+          "checked": "2026-12-03"
         }
       ],
-      "flag": "市町独自バス支援の有無は福祉健康課福祉係0475-42-1431へ確認してください。"
+      "flag": "新にこにこサービスは登録制の町内送迎。福祉タクシーの助成とともに別サービス。年齢による路線バス支援は福祉健康課福祉係（0475-42-1431）へ確認。"
     },
     {
       "slug": "mutsuzawa",
@@ -1609,13 +1615,13 @@
           "url": "https://www.vill.chosei.chiba.jp/0000000595.html",
           "label": "福祉タクシー事業 | 長生村",
           "updated": "2026-07-14",
-          "checked": "2026-10-06"
+          "checked": "2026-12-03"
         },
         {
           "url": "https://www.vill.chosei.chiba.jp/0000000572.html",
           "label": "外出支援サービス事業 | 長生村",
           "updated": "2024-03-07",
-          "checked": "2026-10-06"
+          "checked": "2026-12-03"
         }
       ],
       "flag": "バス料金支援の有無と送迎サービスの車種・運行区分は福祉課0475-32-2112へ確認してください。"
@@ -1746,16 +1752,22 @@
           "url": "https://www.town.chonan.chiba.jp/kenkoufukusi/shougaisya/271/",
           "label": "長南町公式ホームページ",
           "updated": "2026-08-07",
-          "checked": "2026-10-06"
+          "checked": "2026-12-03"
         },
         {
           "url": "https://www.town.chonan.chiba.jp/kurashi/chominbasu/",
           "label": "長南町公式ホームページ",
           "updated": "",
-          "checked": "2026-10-06"
+          "checked": "2026-12-03"
+        },
+        {
+          "url": "https://www.town.chonan.chiba.jp/%E6%9C%AA%E5%88%86%E9%A1%9E/48103/",
+          "label": "長南町・町民マイクロバスべにばな号",
+          "updated": "2026-08-21",
+          "checked": "2026-12-03"
         }
       ],
-      "flag": "町民バスの料金と高齢者独自支援は町代表0475-46-2111へ確認してください。案内に明示更新日がない資料は現行性を要確認。"
+      "flag": "「べにばな号」は10～25人の団体向け利用。町のデマンドのりあいタクシーと福祉タクシーは別の支援。高齢者向け路線バス助成は未確認。"
     },
     {
       "slug": "katsuura",
@@ -1896,7 +1908,7 @@
           "age_min": 65,
           "eligibility": "有効期間内の免許を自主返納した65歳以上で、ノーカー・サポート優待証を持つ方。居住条件の記載なし。",
           "benefit": "コミュニティバス乗車運賃割引。",
-          "fare": "優待証200円（通常1乗車300円）。古い返納ページの半額表示とは異なるため確認が必要。",
+          "fare": "運行案内と運行事業者の時刻表は通常300円・優待証所持者200円。返納案内と県警一覧は半額を記載。現行の優待運賃は未確認。",
           "routes": "鴨川市コミュニティバス循環系統・短縮系統。",
           "apply": "取消通知書原本、カラー写真3.5×4.5cm、発行料530円を日東交通JR安房鴨川駅前窓口へ持参し優待証申請。降車運賃支払時に提示。",
           "notes": [],
@@ -1905,13 +1917,25 @@
               "url": "https://www.city.kamogawa.lg.jp/site/schedule/26010.html",
               "label": "コミュニティバス（R6.4.1～） - 鴨川市公式ホームページ",
               "updated": "2024-04-01",
-              "checked": "2026-10-06"
+              "checked": "2026-12-03"
             },
             {
               "url": "https://www.city.kamogawa.lg.jp/site/schedule/159.html",
               "label": "運転免許証の自主返納者対象　路線バス運賃が半額に！ - 鴨川市公式ホームページ",
               "updated": "2020-02-26",
-              "checked": "2026-10-06"
+              "checked": "2026-12-03"
+            },
+            {
+              "url": "https://www.police.pref.chiba.jp/kotsusomuka/traffic-safety_defend-03_municipality.html",
+              "label": "千葉県警・運転免許自主返納者への優遇措置（自治体）",
+              "updated": "",
+              "checked": "2026-12-03"
+            },
+            {
+              "url": "https://www.nitto-kotsu.co.jp/pdf/20240401%20kamogawakomibus.pdf",
+              "label": "日東交通・鴨川市コミュニティバス循環線の案内",
+              "updated": "",
+              "checked": "2026-12-03"
             }
           ],
           "current": "needs_confirmation"
@@ -1922,16 +1946,16 @@
           "url": "https://www.city.kamogawa.lg.jp/site/schedule/26010.html",
           "label": "コミュニティバス（R6.4.1～） - 鴨川市公式ホームページ",
           "updated": "2024-04-01",
-          "checked": "2026-10-06"
+          "checked": "2026-12-03"
         },
         {
           "url": "https://www.city.kamogawa.lg.jp/site/schedule/159.html",
           "label": "運転免許証の自主返納者対象　路線バス運賃が半額に！ - 鴨川市公式ホームページ",
           "updated": "2020-02-26",
-          "checked": "2026-10-06"
+          "checked": "2026-12-03"
         }
       ],
-      "flag": "返納案内は2020年に半額と記載、運行ページは2024年に通常300円・優待証200円と記載されており料金差があります。現行運賃・証明書発行条件は企画政策課04-7093-7828／日東交通鴨川営業所04-7092-1234へ確認してください。"
+      "flag": "市の循環線運行案内・日東交通の時刻表は200円、市の返納案内・千葉県警の一覧は半額と記載。現行額は企画政策課（04-7093-7828）・日東交通鴨川営業所（04-7092-1234）へ確認。"
     },
     {
       "slug": "minamiboso",
