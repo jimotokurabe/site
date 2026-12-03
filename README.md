@@ -33,6 +33,7 @@ GitHub Pages（main ブランチの直下）で公開しています。
 | `site.css` | 返納詳細ページの黒基調を全ページで共用する見た目。印刷時は白地にする |
 | `index.html` ほか `*.html`、`hyogo-menkyo-henno/*.html`、`sitemap.xml`、`robots.txt` | `tools/build.py` が作るもの。手で直さない |
 | `CNAME`、`.nojekyll` | 独自ドメインの設定と、ファイルをそのまま公開する設定 |
+| `ads.txt` | 広告（Google AdSense）の販売者の届け出。手で置いたファイルで、`tools/build.py` は作り直さない（消さない） |
 
 ## 更新のしかた
 
