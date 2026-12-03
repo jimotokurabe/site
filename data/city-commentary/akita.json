@@ -96,8 +96,8 @@
   },
   "akita:oga": {
     "status": "approved",
-    "checked": "2026-11-29",
-    "scope": "2026年10月1日以降の改正。五里合線の上り第2便、男鹿南線の変更、バスマップの基準日",
+    "checked": "2026-12-03",
+    "scope": "2026年10月1日以降の改正。五里合線の上り第2便、男鹿南線の変更、バスマップの基準日。男鹿市の運賃案内「乗継乗車券」の対象路線と使い方",
     "paragraphs": [
       {
         "text": "男鹿市の五里合線を朝に使う人は、2026年10月1日改正の時刻表を確認してください。上り第2便は中石の出発が7時10分から7時に変わり、以降の停留所も10分ずつ早くなりました。",
@@ -110,6 +110,12 @@
         "sources": [
           1
         ]
+      },
+      {
+        "text": "男鹿北線から入道崎線、安全寺線、加茂線、男鹿中線へ乗り継ぐ場合や、その逆方向では、乗継乗車券を利用できます。最初のバスを降りる前に運転手へ乗り継ぐことを伝えて券を受け取り、次のバスを降りるときに渡します。",
+        "sources": [
+          2
+        ]
       }
     ],
     "sources": [
@@ -117,6 +123,11 @@
         "label": "男鹿市「市内路線バスの路線案内・時刻表」",
         "url": "https://www.city.oga.akita.jp/soshik/kikakuseisakuka/doro_kotsu/1/4904.html",
         "location": "2026年10月1日以降の改正。五里合線の上り第2便、男鹿南線の変更、バスマップの基準日"
+      },
+      {
+        "label": "運賃・乗車券",
+        "url": "https://www.city.oga.akita.jp/soshik/kikakuseisakuka/doro_kotsu/1/4069.html",
+        "location": "男鹿市の運賃案内「乗継乗車券」の対象路線と使い方"
       }
     ]
   },
@@ -197,6 +208,210 @@
         "label": "八峰町巡回バスの利用について | 八峰町",
         "url": "https://www.town.happo.lg.jp/archive/contents-49",
         "location": "巡回バスの運賃・能代市内の乗降制限・12月1日改正時刻表"
+      }
+    ]
+  },
+  "akita:kosaka": {
+    "status": "approved",
+    "checked": "2026-12-03",
+    "scope": "かぶきんパスの購入窓口・本人確認と返納回数券の申請",
+    "paragraphs": [
+      {
+        "text": "小坂町の「かぶきんパス」は、住所と年齢が分かる公的な身分証明書と申込書を用意して購入します。2026年10月1日からは、あきた小坂屋、秋北バス花輪営業所、大館駅チケットカウンターで購入できます。免許を自主返納した町民向けの割引回数券は、運転経歴証明書か取消通知書の写しを付けて町へ申請します。",
+        "sources": [
+          1,
+          2
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "小坂町民限定の路線バスフリー定期券「かぶきんパス」",
+        "url": "https://www.town.kosaka.akita.jp/machinososhiki/somuka/kikakuzaiseihan/kotsu-kikan/chonaibus_kotsu/2422.html",
+        "location": "かぶきんパスの購入窓口・本人確認と返納回数券の申請"
+      },
+      {
+        "label": "運転免許証自主返納支援事業",
+        "url": "https://www.town.kosaka.akita.jp/machinososhiki/somuka/kikakuzaiseihan/kotsu-kikan/chonaibus_kotsu/2481.html",
+        "location": "かぶきんパスの購入窓口・本人確認と返納回数券の申請"
+      }
+    ]
+  },
+  "akita:mitane": {
+    "status": "approved",
+    "checked": "2026-12-03",
+    "scope": "ふれあいバス・巡回バスの改正時刻表、予約注記、年末年始の運行日",
+    "paragraphs": [
+      {
+        "text": "三種町のふれあいバス・巡回バスでは、集落によって予約が必要です。2026年4月6日改正の時刻表で、自宅近くの乗り場と予約の要否を確認できます。町の案内では年末年始の運休日のうち、12月30日は運行します。",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "三種町ふれあいバス・巡回バスについて(令和8年4月6日改正)",
+        "url": "https://www.town.mitane.akita.jp/soshikikarasagasu/kikakuseisakuka/1/860.html",
+        "location": "ふれあいバス・巡回バスの改正時刻表、予約注記、年末年始の運行日"
+      }
+    ]
+  },
+  "akita:nikaho": {
+    "status": "approved",
+    "checked": "2026-12-03",
+    "scope": "9月更新の運賃案内、証明書の提示、無料パスの申請窓口",
+    "paragraphs": [
+      {
+        "text": "にかほ市内に住む75歳以上の方や免許を返納した方は、降車時に被保険者証や運転経歴証明書など、対象であることが分かる書類を見せるとコミュニティバスが無料になります。市は無料パスの取得も案内しており、申請は各庁舎窓口で受け付けています。",
+        "sources": [
+          1,
+          2
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "にかほ市の公共交通(コミュニティバス)について",
+        "url": "https://www.city.nikaho.akita.jp/soshikikarasagasu/renkei/gyomuannai/1_1/1477.html",
+        "location": "9月更新の運賃案内、証明書の提示、無料パスの申請窓口"
+      },
+      {
+        "label": "コミュニティバス無料パスについて",
+        "url": "https://www.city.nikaho.akita.jp/soshikikarasagasu/renkei/gyomuannai/1_1/5948.html",
+        "location": "9月更新の運賃案内、証明書の提示、無料パスの申請窓口"
+      }
+    ]
+  },
+  "akita:noshiro": {
+    "status": "approved",
+    "checked": "2026-12-03",
+    "scope": "元気・交流200円バス実施要綱第2～4条",
+    "paragraphs": [
+      {
+        "text": "能代市内に住所がある満65歳以上の方は、対象となる一般路線バスで、支払時に介護保険被保険者証を運転手へ見せると市内区間の運賃が1回200円までになります。市街地巡回バス「はまなす号」と向能代・落合地区の「しののめ号」はこの支援の対象外です。",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "能代市元気・交流200円バス実施要綱",
+        "url": "https://www.city.noshiro.lg.jp/up/files/www/section/somu/somu/youkou/%E5%91%8A%E7%A4%BA%E7%AC%AC37%E5%8F%B7%E3%80%80%E8%83%BD%E4%BB%A3%E5%B8%82%E9%AB%98%E9%BD%A2%E8%80%85%E3%81%AB%E5%AF%BE%E3%81%99%E3%82%8B%E3%83%90%E3%82%B9%E6%96%99%E9%87%91%E6%94%AF%E6%8F%B4%E5%88%B6%E5%BA%A6%EF%BC%88%E5%85%83%E6%B0%97_%E4%BA%A4%E6%B5%81%EF%BC%92%EF%BC%90%EF%BC%90%E5%86%86%E3%83%90%E3%82%B9%EF%BC%89%E5%AE%9F%E6%96%BD%E8%A6%81%E7%B6%B1.pdf",
+        "location": "元気・交流200円バス実施要綱第2～4条"
+      }
+    ]
+  },
+  "akita:ogata": {
+    "status": "approved",
+    "checked": "2026-12-03",
+    "scope": "令和8年の広域バス案内「大潟村民バス乗車券」",
+    "paragraphs": [
+      {
+        "text": "大潟村では、広域マイタウンバスを片道100円で利用できる村民向け乗車券を、役場総務企画課で販売しています。乗車券は区間別で、200円区間用と400円区間用があります。購入には利用者本人の確認書類が必要で、家族の分もその人の確認書類を持参すれば購入できます。",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "南秋地域広域マイタウンバス | 大潟村役場",
+        "url": "https://www.vill.ogata.akita.jp/archive/contents-15",
+        "location": "令和8年の広域バス案内「大潟村民バス乗車券」"
+      }
+    ]
+  },
+  "akita:semboku": {
+    "status": "approved",
+    "checked": "2026-12-03",
+    "scope": "優遇制度の回数券の使い方・対象交通・失効時の書類",
+    "paragraphs": [
+      {
+        "text": "仙北市の回数券は一度に複数枚使え、足りない分は現金で支払います。市民バスのほか秋田内陸線の全線などで使えますが、普通タクシーでは使えません。免許を失効した方は、申請に運転経歴証明書が必要です。",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "免許返納者優遇制度 | 仙北市",
+        "url": "https://www.city.semboku.akita.jp/citizens/menkyohenno_yuguseido.html",
+        "location": "優遇制度の回数券の使い方・対象交通・失効時の書類"
+      }
+    ]
+  },
+  "akita:yokote": {
+    "status": "approved",
+    "checked": "2026-12-03",
+    "scope": "交通助成券の対象・郵送・使用枚数と自主返納回数券の必要書類",
+    "paragraphs": [
+      {
+        "text": "横手市の交通助成券は、自家用車を持たない4月1日時点で75歳以上の方が対象です。申請後に郵送され、1回の乗車で複数枚使えます。自主返納者向けの公共交通利用回数券を申請するときは、返納時の取消通知書を用意します。",
+        "sources": [
+          1,
+          2
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "日常生活への支援｜横手市公式サイト",
+        "url": "https://www.city.yokote.lg.jp/fukushi/1001153/1012688/1003102.html",
+        "location": "交通助成券の対象・郵送・使用枚数と自主返納回数券の必要書類"
+      },
+      {
+        "label": "運転免許証自主返納サポート制度｜横手市公式サイト",
+        "url": "https://www.city.yokote.lg.jp/kurashi/1001144/1001292/1003816.html",
+        "location": "交通助成券の対象・郵送・使用枚数と自主返納回数券の必要書類"
+      }
+    ]
+  },
+  "akita:yurihonjo": {
+    "status": "approved",
+    "checked": "2026-12-03",
+    "scope": "市コミュニティバス半額利用者証の期限と総合支所申請",
+    "paragraphs": [
+      {
+        "text": "由利本荘市で満65歳以上の自主返納者が使える市コミュニティバスの半額利用者証は、市の住民基本台帳に載っている期間に使えます。証明書類を持って本庁の生活環境課か総合支所の市民サービス課で申請でき、総合支所に申請した場合は利用者証が後日届きます。",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "65歳以上の運転免許証自主返納者を支援します｜由利本荘市公式ウェブサイト",
+        "url": "https://www.city.yurihonjo.lg.jp/1000006/1001994/1003976.html",
+        "location": "市コミュニティバス半額利用者証の期限と総合支所申請"
+      }
+    ]
+  },
+  "akita:yuzawa": {
+    "status": "approved",
+    "checked": "2026-12-03",
+    "scope": "乗合タクシーの定期・予約制と、令和8年の時刻表案内",
+    "paragraphs": [
+      {
+        "text": "湯沢市の乗合タクシーには定期運行と予約制の路線があります。定期運行の利用には事前登録が不要です。予約制の路線を使う市内在住の方は事前に登録し、帰省や観光で来た方は予約時にその旨を伝えます。路線と時刻は「ゆざわの時刻表」で確認できます。",
+        "sources": [
+          1,
+          2
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "乗合タクシー - 湯沢市ホームページ",
+        "url": "https://www.city-yuzawa.jp/soshiki/31/385.html",
+        "location": "乗合タクシーの定期・予約制と、令和8年の時刻表案内"
+      },
+      {
+        "label": "公共交通時刻表「ゆざわの時刻表」 - 湯沢市ホームページ",
+        "url": "https://www.city-yuzawa.jp/soshiki/31/3370.html",
+        "location": "乗合タクシーの定期・予約制と、令和8年の時刻表案内"
       }
     ]
   }
