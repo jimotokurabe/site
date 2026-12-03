@@ -1481,13 +1481,15 @@
           "fare": "無料。",
           "routes": "芦屋町巡回バス。北・南・東コースの時刻表と路線図を案内。",
           "apply": "利用登録・証明書等の必要手続は案内に記載なし。",
-          "notes": [],
+          "notes": [
+            "日曜、8月13～15日と12月29日～1月3日は運休。"
+          ],
           "sources": [
             {
               "url": "https://www.town.ashiya.lg.jp/soshiki/7/1268.html",
               "label": "芦屋町巡回バス - 芦屋町",
               "updated": "2022-04-01",
-              "checked": "2026-10-07"
+              "checked": "2026-12-04"
             }
           ],
           "current": "needs_confirmation"
@@ -1507,7 +1509,13 @@
               "url": "https://www.town.ashiya.lg.jp/soshiki/7/10701.html",
               "label": "運転免許証を返納した高齢者の方にバス共通乗車券などを交付します - 芦屋町",
               "updated": "2022-04-01",
-              "checked": "2026-10-07"
+              "checked": "2026-12-04"
+            },
+            {
+              "url": "https://www.pref.fukuoka.lg.jp/contents/koureishajiko-shien.html",
+              "label": "運転免許を返納等された高齢者に対する支援サービスの紹介 - 福岡県庁ホームページ",
+              "updated": "",
+              "checked": "2026-12-04"
             }
           ],
           "current": "needs_confirmation"
@@ -1527,7 +1535,13 @@
               "url": "https://www.town.ashiya.lg.jp/soshiki/7/10701.html",
               "label": "運転免許証を返納した高齢者の方にバス共通乗車券などを交付します - 芦屋町",
               "updated": "2022-04-01",
-              "checked": "2026-10-07"
+              "checked": "2026-12-04"
+            },
+            {
+              "url": "https://www.pref.fukuoka.lg.jp/contents/koureishajiko-shien.html",
+              "label": "運転免許を返納等された高齢者に対する支援サービスの紹介 - 福岡県庁ホームページ",
+              "updated": "",
+              "checked": "2026-12-04"
             }
           ],
           "current": "needs_confirmation"
@@ -1538,16 +1552,22 @@
           "url": "https://www.town.ashiya.lg.jp/soshiki/7/1268.html",
           "label": "芦屋町巡回バス - 芦屋町",
           "updated": "2022-04-01",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
         },
         {
           "url": "https://www.town.ashiya.lg.jp/soshiki/7/10701.html",
           "label": "運転免許証を返納した高齢者の方にバス共通乗車券などを交付します - 芦屋町",
           "updated": "2022-04-01",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
+        },
+        {
+          "url": "https://www.pref.fukuoka.lg.jp/contents/koureishajiko-shien.html",
+          "label": "運転免許を返納等された高齢者に対する支援サービスの紹介 - 福岡県庁ホームページ",
+          "updated": "",
+          "checked": "2026-12-04"
         }
       ],
-      "flag": "両案内は1年以上前です。巡回バスの居住・利用手続、支援券の現在の期限・差額・区間は環境住宅課地域振興・交通係（093-223-3539）へ確認してください。"
+      "flag": "町案内と福岡県の返納支援一覧を照合。巡回バスの居住・乗車手続と共通券の期限・差額・対象区間は環境住宅課（093-223-3539）へ確認。"
     },
     {
       "slug": "mizumaki",
@@ -1833,13 +1853,21 @@
           "fare": "乗車証で無料。",
           "routes": "築上町コミュニティバス。",
           "apply": "本庁3階総務課地域安全係で申請書を作成。取消通知書写しと返納免許写し又は公的顔写真付き身分証明書写し。乗車写真（役場撮影可）、印鑑、本人名義口座が分かるもの。",
-          "notes": [],
+          "notes": [
+            "役場窓口で乗車証の写真を撮影可能。町の手続き案内では郵送申請不可。"
+          ],
           "sources": [
             {
               "url": "https://www.town.chikujo.fukuoka.jp/s008/030/020/010/010/20170501112253.html",
               "label": "築上町高齢者運転免許自主返納支援制度｜福岡県築上町",
               "updated": "2023-10-05",
-              "checked": "2026-10-07"
+              "checked": "2026-12-04"
+            },
+            {
+              "url": "https://www.town.chikujo.fukuoka.jp/s008/030/020/010/010/nagare.pdf",
+              "label": "築上町運転免許自主返納事業の流れ",
+              "updated": "",
+              "checked": "2026-12-04"
             }
           ],
           "current": "needs_confirmation"
@@ -1859,7 +1887,7 @@
               "url": "https://www.town.chikujo.fukuoka.jp/s008/030/020/010/010/20170501112253.html",
               "label": "築上町高齢者運転免許自主返納支援制度｜福岡県築上町",
               "updated": "2023-10-05",
-              "checked": "2026-10-07"
+              "checked": "2026-12-04"
             }
           ],
           "current": "needs_confirmation"
@@ -1870,10 +1898,16 @@
           "url": "https://www.town.chikujo.fukuoka.jp/s008/030/020/010/010/20170501112253.html",
           "label": "築上町高齢者運転免許自主返納支援制度｜福岡県築上町",
           "updated": "2023-10-05",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
+        },
+        {
+          "url": "https://www.town.chikujo.fukuoka.jp/s008/030/020/010/010/nagare.pdf",
+          "label": "築上町運転免許自主返納事業の流れ",
+          "updated": "",
+          "checked": "2026-12-04"
         }
       ],
-      "flag": "案内は1年以上前です。現在の条件、とくに失効枠の年齢・申請期限は総務課地域安全係（0930-56-0300）へ確認してください。"
+      "flag": "町の返納案内に期限切れ失効時の必要書類も掲載。失効枠の年齢判定と申請期限、無料証の具体的な対象便は総務課地域安全係（0930-56-0300）へ確認。"
     },
     {
       "slug": "buzen",
@@ -1890,13 +1924,21 @@
           "fare": "通常140～230円区間を100円。",
           "routes": "コミュニティバス豊前・中津線の東本町（JR中津駅北口）～中津市民病院前。",
           "apply": "市役所1階交通政策室又は宇島駅前豊前観光まちづくり協会で年齢証明書提示し購入。車内販売なし。",
-          "notes": [],
+          "notes": [
+            "令和8年4月の市広報で高齢者チケットの販売を案内。"
+          ],
           "sources": [
             {
               "url": "https://www.city.buzen.lg.jp/koutuu/bus/65saiijyoukoureisha.html",
               "label": "豊前市公式ホームページ／65歳以上高齢者チケット",
               "updated": "",
-              "checked": "2026-10-07"
+              "checked": "2026-12-04"
+            },
+            {
+              "url": "https://www.city.buzen.lg.jp/koho/documents/2026-42.pdf",
+              "label": "広報ぶぜん令和8年4月号",
+              "updated": "2026-04-01",
+              "checked": "2026-12-04"
             }
           ],
           "current": "needs_confirmation"
@@ -1916,7 +1958,7 @@
               "url": "https://www.city.buzen.lg.jp/syougaigeneki/unntennmennkyojisyuhennnou.html",
               "label": "豊前市公式ホームページ／高齢者運転免許証自主返納支援事業",
               "updated": "",
-              "checked": "2026-10-07"
+              "checked": "2026-12-04"
             }
           ],
           "current": "needs_confirmation"
@@ -1927,16 +1969,22 @@
           "url": "https://www.city.buzen.lg.jp/syougaigeneki/unntennmennkyojisyuhennnou.html",
           "label": "豊前市公式ホームページ／高齢者運転免許証自主返納支援事業",
           "updated": "",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
         },
         {
           "url": "https://www.city.buzen.lg.jp/koutuu/bus/65saiijyoukoureisha.html",
           "label": "豊前市公式ホームページ／65歳以上高齢者チケット",
           "updated": "",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
+        },
+        {
+          "url": "https://www.city.buzen.lg.jp/koho/documents/2026-42.pdf",
+          "label": "広報ぶぜん令和8年4月号",
+          "updated": "2026-04-01",
+          "checked": "2026-12-04"
         }
       ],
-      "flag": "両案内の更新日は記載なしです。高齢者チケットは交通政策室（0979-33-7183）、返納券の現在の期限・区間等は長寿支援課長寿介護係（0979-82-8112）へ確認してください。"
+      "flag": "令和8年4月の市広報で高齢者チケット販売を確認。返納券の期限・区間・精算は長寿支援課長寿介護係（0979-82-8112）へ確認。"
     },
     {
       "slug": "yoshitomi",
@@ -3163,18 +3211,45 @@
     {
       "slug": "akamura",
       "name": "赤村",
-      "status": "notfound",
-      "summary": "返納支援として確認できた回数券は平成筑豊鉄道用。高齢者向けバス助成は今回確認できませんでした。",
-      "programs": [],
+      "status": "active",
+      "summary": "村内の60歳以上の方は、予約制の「おでかけバス」で村内の移動に使える無料送迎を利用できます。",
+      "programs": [
+        {
+          "name": "村内60歳以上のおでかけバス",
+          "kind": "discount",
+          "age_min": 60,
+          "eligibility": "村内の60歳以上の方。",
+          "benefit": "村内の移動に使える無料の予約制送迎。",
+          "fare": "0円。",
+          "routes": "赤村内。月曜から土曜の8時30分～17時。",
+          "apply": "利用する1時間前までに予約電話（080-9201-3000）へ氏名、日時、目的地を伝える。",
+          "notes": [],
+          "sources": [
+            {
+              "url": "https://www.akamura.net/kouhou/aka845.pdf",
+              "label": "広報あか・赤村社協だより令和8年9月",
+              "updated": "",
+              "checked": "2026-12-04"
+            }
+          ],
+          "current": "document_checked"
+        }
+      ],
       "sources": [
         {
           "url": "https://www.akamura.net/government/news_445/",
           "label": "免許自主返納支援・公開2022年9月2日",
           "updated": "",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
+        },
+        {
+          "url": "https://www.akamura.net/kouhou/aka845.pdf",
+          "label": "広報あか・赤村社協だより令和8年9月",
+          "updated": "",
+          "checked": "2026-12-04"
         }
       ],
-      "flag": "案内の更新日は記載なしで、公開日は1年以上前です。高齢者向けバス支援は総務課企画調整係（0947-62-3000、内線710・711）へ確認してください。"
+      "flag": "令和8年9月の社協だよりを掲載した村広報で確認。運行日は赤村社会福祉協議会（0947-62-3004）へ確認。"
     },
     {
       "slug": "soeda",

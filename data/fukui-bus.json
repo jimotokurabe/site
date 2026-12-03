@@ -14,16 +14,22 @@
           "age_min": 65,
           "eligibility": "福井市内住所、H28/4/1以降に有効期限内の全種類の免許を返納した満65歳以上。1人1回。",
           "benefit": "ICOCA2,000円分（デポジット500円含む）。",
-          "fare": "利用可能残高1,500円からIC対応バス運賃を支払。残高不足時精算は制度案内に記載なし。",
+          "fare": "利用可能残高1,500円からIC対応バスの運賃を支払う。乗車口と降車時の運賃箱で各1回タッチ。残高不足時の精算方法は未確認。",
           "routes": "京福バス・福鉄バス。地域コミュニティバス（京福バス）は利用不可。対象路線の現行確認が必要。",
-          "apply": "返納と同時に警察署/運転者教育センターで申請、又は取消通知書写しと申請書を市本館6階自転車利用推進課・連絡所へ。郵送・電子申請可。",
+          "apply": "返納と同時の窓口申請、市役所や対象連絡所での申請、郵送または電子申請。返納時に交付される取消通知書を用意。",
           "notes": [],
           "sources": [
             {
               "url": "https://www.city.fukui.lg.jp/kurasi/koutu/koutu-a/koureisyamennkyohennnou.html",
               "label": "福井市運転免許自主返納支援事業のご案内",
               "updated": "2026-06-01",
-              "checked": "2026-10-07"
+              "checked": "2026-12-04"
+            },
+            {
+              "url": "https://www.city.fukui.lg.jp/kurasi/koutu/public/p026598.html",
+              "label": "路線バスで交通系ICカード（ICOCA）を導入",
+              "updated": "2024-02-19",
+              "checked": "2026-12-04"
             }
           ],
           "current": "needs_confirmation"
@@ -34,16 +40,22 @@
           "url": "https://www.city.fukui.lg.jp/kurasi/koutu/koutu-a/koureisyamennkyohennnou.html",
           "label": "福井市運転免許自主返納支援事業のご案内",
           "updated": "2026-06-01",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
         },
         {
           "url": "https://www.city.fukui.lg.jp/fukusi/kfukusi/ikigai/p020159_d/fil/BOOK2025.pdf",
           "label": "高齢者の生活を支えるサービス（2025年版）",
           "updated": "",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
+        },
+        {
+          "url": "https://www.city.fukui.lg.jp/kurasi/koutu/public/p026598.html",
+          "label": "路線バスで交通系ICカード（ICOCA）を導入",
+          "updated": "2024-02-19",
+          "checked": "2026-12-04"
         }
       ],
-      "flag": "市案内の一部路線名は旧表記。ICOCA残高不足時支払・現行対応路線は自転車利用推進課0776-20-5387へ確認してください。高齢者生活サービス冊子2025年・更新日なし。"
+      "flag": "市案内に旧路線名があるため個別対応路線・残高不足時の精算は自転車利用推進課（0776-20-5387）へ確認。"
     },
     {
       "slug": "eiheiji",
@@ -65,14 +77,14 @@
             {
               "url": "https://www.town.eiheiji.lg.jp/900/905/p011763.html",
               "label": "永平寺町コミュニティバスの運行時間・コース | 永平寺町",
-              "updated": "2026-04-01",
-              "checked": "2026-10-07"
+              "updated": "2026-11-09",
+              "checked": "2026-12-04"
             },
             {
               "url": "https://www.pref.fukui.lg.jp/doc/kenan/koutuu/menkyohennoutirasi_d/fil/simachi080601.pdf",
               "label": "市町によるサービス（令和8年6月1日版）",
               "updated": "",
-              "checked": "2026-10-07"
+              "checked": "2026-12-04"
             }
           ],
           "current": "needs_confirmation"
@@ -82,23 +94,23 @@
         {
           "url": "https://www.town.eiheiji.lg.jp/900/905/p011763.html",
           "label": "永平寺町コミュニティバスの運行時間・コース | 永平寺町",
-          "updated": "2026-04-01",
-          "checked": "2026-10-07"
+          "updated": "2026-11-09",
+          "checked": "2026-12-04"
         },
         {
           "url": "https://www.town.eiheiji.lg.jp/950/p010547.html",
           "label": "高齢者運転免許証自主返納を支援 | 永平寺町",
           "updated": "2024-07-01",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
         },
         {
           "url": "https://www.pref.fukui.lg.jp/doc/kenan/koutuu/menkyohennoutirasi_d/fil/simachi080601.pdf",
           "label": "市町によるサービス（令和8年6月1日版）",
           "updated": "",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
         }
       ],
-      "flag": "返納案内2024/7/1、県一覧はR8/6/1。無料パス券の申請・本人確認手順は総合政策課公共交通対策室0776-61-3942へ確認してください。"
+      "flag": "町の令和8年11月の運行案内と県一覧を照合。無料パス券の交付申請・本人確認は総合政策課公共交通対策室（0776-61-3942）へ確認。"
     },
     {
       "slug": "awara",
@@ -134,7 +146,7 @@
           "age_min": 65,
           "eligibility": "満65歳以上の坂井市民。運転免許を自主返納した方。返納日から1年以内申請。",
           "benefit": "コミュニティバス無料乗車券（無期限）。他にICOCA5,000円分（市案内は500円の補償料を含むと記載）・行政ポイントも併せて支給。",
-          "fare": "無料乗車券で無料。提示等の詳しい乗車手順は制度ページに記載なし。",
+          "fare": "木部ルートでは運転手に無料乗車券を提示。竹田乗合タクシー線での提示手順は未確認。",
           "routes": "コミュニティバス木部ルート及び竹田乗合タクシー線。",
           "apply": "市内警察署又は運転者教育センターの返納時ワンストップ窓口で申請。",
           "notes": [],
@@ -143,7 +155,13 @@
               "url": "https://www.city.fukui-sakai.lg.jp/anzen/untenmenkyo/2023hennou.html",
               "label": "福井県坂井市／運転免許自主返納支援事業について",
               "updated": "2024-10-04",
-              "checked": "2026-10-07"
+              "checked": "2026-12-04"
+            },
+            {
+              "url": "https://www.city.fukui-sakai.lg.jp/kokyokotsu/komibasu_haishi_7gatsu.html",
+              "label": "福井県坂井市／坂井市コミュニティバス「木部ルート」",
+              "updated": "2026-04-15",
+              "checked": "2026-12-04"
             }
           ],
           "current": "needs_confirmation"
@@ -154,7 +172,7 @@
           "age_min": 65,
           "eligibility": "満65歳以上の坂井市民。免許を失効させて運転者教育センターで経歴証明を取得した方。失効日から1年以内申請。",
           "benefit": "コミュニティバス無料乗車券（無期限）。他にICOCA5,000円分（市案内は500円の補償料を含むと記載）・行政ポイントも併せて支給。",
-          "fare": "無料乗車券で無料。提示等の詳しい乗車手順は制度ページに記載なし。",
+          "fare": "木部ルートでは運転手に無料乗車券を提示。竹田乗合タクシー線での提示手順は未確認。",
           "routes": "コミュニティバス木部ルート及び竹田乗合タクシー線。",
           "apply": "経歴証明写しを市役所3階危機管理対策課又は三国/丸岡/春江支所へ。",
           "notes": [],
@@ -163,7 +181,13 @@
               "url": "https://www.city.fukui-sakai.lg.jp/anzen/untenmenkyo/2023hennou.html",
               "label": "福井県坂井市／運転免許自主返納支援事業について",
               "updated": "2024-10-04",
-              "checked": "2026-10-07"
+              "checked": "2026-12-04"
+            },
+            {
+              "url": "https://www.city.fukui-sakai.lg.jp/kokyokotsu/komibasu_haishi_7gatsu.html",
+              "label": "福井県坂井市／坂井市コミュニティバス「木部ルート」",
+              "updated": "2026-04-15",
+              "checked": "2026-12-04"
             }
           ],
           "current": "needs_confirmation"
@@ -174,16 +198,22 @@
           "url": "https://www.city.fukui-sakai.lg.jp/anzen/untenmenkyo/2023hennou.html",
           "label": "福井県坂井市／運転免許自主返納支援事業について",
           "updated": "2024-10-04",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
         },
         {
           "url": "https://www.pref.fukui.lg.jp/doc/kenan/koutuu/menkyohennoutirasi_d/fil/simachi080601.pdf",
           "label": "市町によるサービス（令和8年6月1日版）",
           "updated": "",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
+        },
+        {
+          "url": "https://www.city.fukui-sakai.lg.jp/kokyokotsu/komibasu_haishi_7gatsu.html",
+          "label": "福井県坂井市／坂井市コミュニティバス「木部ルート」",
+          "updated": "2026-04-15",
+          "checked": "2026-12-04"
         }
       ],
-      "flag": "市案内2024/10/4、県一覧R8/6/1。現行対象ルート・無料券の提示手順は危機管理対策課0776-50-3525へ確認してください。"
+      "flag": "市の返納支援案内、木部ルートの2026年4月更新、県一覧を照合。竹田乗合タクシー線の現行取扱いは危機管理対策課（0776-50-3525）へ確認。"
     },
     {
       "slug": "ono",
@@ -272,7 +302,7 @@
           "age_min": 65,
           "eligibility": "勝山市住民票に記載される満65歳以上。有効期間内の全免許を正式自主返納した方。申請1人1回。",
           "benefit": "写真付き無料乗車券。住民票から削除されるまで有効。希望者に広域路線用補助券も交付。",
-          "fare": "無料券提示で無料。勝山大野広域路線は補助券も提出。",
+          "fare": "コミュニティバスは写真付き無料乗車券を提示。勝山大野広域路線バスは、無料乗車券の提示に加えて補助券を提出。",
           "routes": "市コミュニティバスと勝山大野広域路線バス。具体的な無料区間・直通便適用は要確認。",
           "apply": "返納時警察署/免許センターで同時申請、又は申請書・取消通知書・顔写真4×3cmを未来創造課へ。",
           "notes": [],
@@ -281,13 +311,13 @@
               "url": "https://www.city.katsuyama.fukui.jp/site/shinsei-navi/563.html",
               "label": "高齢者運転免許証自主返納支援事業 - 恐竜のまち 勝山市公式ホームページ",
               "updated": "2025-03-28",
-              "checked": "2026-10-07"
+              "checked": "2026-12-04"
             },
             {
               "url": "https://www1.g-reiki.net/city.katsuyama/reiki_honbun/i207RG00000715.html",
               "label": "運転免許証自主返納等支援事業実施要綱",
               "updated": "",
-              "checked": "2026-10-07"
+              "checked": "2026-12-04"
             },
             {
               "url": "https://www.pref.fukui.lg.jp/doc/kenan/koutuu/menkyohennoutirasi_d/fil/simachi080601.pdf",
@@ -304,7 +334,7 @@
           "age_min": 65,
           "eligibility": "勝山市住民票に記載される満65歳以上。免許失効し経歴証明を取得した方（例規）。市の申請案内は返納のみのため受付要確認。申請1人1回。",
           "benefit": "写真付き無料乗車券。住民票から削除されるまで有効。希望者に広域路線用補助券も交付。",
-          "fare": "無料券提示で無料。勝山大野広域路線は補助券も提出。",
+          "fare": "コミュニティバスは写真付き無料乗車券を提示。勝山大野広域路線バスは、無料乗車券の提示に加えて補助券を提出。",
           "routes": "市コミュニティバスと勝山大野広域路線バス。具体的な無料区間・直通便適用は要確認。",
           "apply": "申請書・経歴証明書写し・顔写真を市へ。写真寸法等は未来創造課へ確認。",
           "notes": [],
@@ -313,13 +343,13 @@
               "url": "https://www.city.katsuyama.fukui.jp/site/shinsei-navi/563.html",
               "label": "高齢者運転免許証自主返納支援事業 - 恐竜のまち 勝山市公式ホームページ",
               "updated": "2025-03-28",
-              "checked": "2026-10-07"
+              "checked": "2026-12-04"
             },
             {
               "url": "https://www1.g-reiki.net/city.katsuyama/reiki_honbun/i207RG00000715.html",
               "label": "運転免許証自主返納等支援事業実施要綱",
               "updated": "",
-              "checked": "2026-10-07"
+              "checked": "2026-12-04"
             },
             {
               "url": "https://www.pref.fukui.lg.jp/doc/kenan/koutuu/menkyohennoutirasi_d/fil/simachi080601.pdf",
@@ -336,19 +366,19 @@
           "url": "https://www.city.katsuyama.fukui.jp/site/shinsei-navi/563.html",
           "label": "高齢者運転免許証自主返納支援事業 - 恐竜のまち 勝山市公式ホームページ",
           "updated": "2025-03-28",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
         },
         {
           "url": "https://www1.g-reiki.net/city.katsuyama/reiki_honbun/i207RG00000715.html",
           "label": "運転免許証自主返納等支援事業実施要綱",
           "updated": "",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
         },
         {
           "url": "https://www.city.katsuyama.fukui.jp/site/koukyou-koutsu/704.html",
           "label": "勝山市コミュニティバス 時刻表・バス停留所・運賃等（令和8年5月7日～） - 恐竜のまち 勝山市公式ホームページ",
           "updated": "2026-05-07",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
         },
         {
           "url": "https://www.pref.fukui.lg.jp/doc/kenan/koutuu/menkyohennoutirasi_d/fil/simachi080601.pdf",
@@ -357,7 +387,7 @@
           "checked": "2026-10-07"
         }
       ],
-      "flag": "市案内2025/3/28、例規更新日なし・R5施行。失効者の現在の受付、写真寸法、恐竜博物館直通便等の対象区間は未来創造課0779-88-8114へ確認してください。"
+      "flag": "令和8年5月の運行案内と市要綱を照合。失効後の受付・写真寸法・直通便などの個別適用区間は未来創造課（0779-88-8114）へ確認。"
     },
     {
       "slug": "sabae",
@@ -500,20 +530,26 @@
           "benefit": "片道1,000円運賃の8割を補助するパス、交付から3年間。",
           "fare": "対象運賃1,000円の自己負担200円。パス提示等の精算手順は記載なし。",
           "routes": "町民協働バスマイバス。現行対象便は要確認。",
-          "apply": "申請書に返納を示す書類写しを添え町へ提出。",
+          "apply": "町の申請書に取消通知書の写しまたは運転経歴証明書の写しを添付。失効のみの場合の現行手続きは総務財政課へ確認。",
           "notes": [],
           "sources": [
             {
               "url": "https://www.town.ikeda.fukui.jp/kurashi/anzen/1383/p002811.html",
               "label": "池田町高齢者交通安全支援制度 | 福井県池田町",
               "updated": "2023-08-16",
-              "checked": "2026-10-07"
+              "checked": "2026-12-04"
             },
             {
               "url": "https://www.town.ikeda.fukui.jp/kurashi/anzen/1375/p002468.html",
               "label": "町民協働バス「マイバス」 | 福井県池田町",
               "updated": "2022-04-01",
-              "checked": "2026-10-07"
+              "checked": "2026-12-04"
+            },
+            {
+              "url": "https://www.town.ikeda.fukui.jp/contents/reiki/reiki_honbun/i221RG00000522.html",
+              "label": "池田町運転免許自主返納バックアップ事業補助券交付要綱",
+              "updated": "2022-02-07",
+              "checked": "2026-12-04"
             }
           ],
           "current": "needs_confirmation"
@@ -526,20 +562,26 @@
           "benefit": "片道1,000円運賃の8割を補助するパス、交付から3年間。",
           "fare": "対象運賃1,000円の自己負担200円。パス提示等の精算手順は記載なし。",
           "routes": "町民協働バスマイバス。現行対象便は要確認。",
-          "apply": "申請書を町へ提出。失効者の添付書類は総務財政課へ確認。",
+          "apply": "町の申請書に取消通知書の写しまたは運転経歴証明書の写しを添付。失効のみの場合の現行手続きは総務財政課へ確認。",
           "notes": [],
           "sources": [
             {
               "url": "https://www.town.ikeda.fukui.jp/kurashi/anzen/1383/p002811.html",
               "label": "池田町高齢者交通安全支援制度 | 福井県池田町",
               "updated": "2023-08-16",
-              "checked": "2026-10-07"
+              "checked": "2026-12-04"
             },
             {
               "url": "https://www.town.ikeda.fukui.jp/kurashi/anzen/1375/p002468.html",
               "label": "町民協働バス「マイバス」 | 福井県池田町",
               "updated": "2022-04-01",
-              "checked": "2026-10-07"
+              "checked": "2026-12-04"
+            },
+            {
+              "url": "https://www.town.ikeda.fukui.jp/contents/reiki/reiki_honbun/i221RG00000522.html",
+              "label": "池田町運転免許自主返納バックアップ事業補助券交付要綱",
+              "updated": "2022-02-07",
+              "checked": "2026-12-04"
             }
           ],
           "current": "needs_confirmation"
@@ -550,16 +592,22 @@
           "url": "https://www.town.ikeda.fukui.jp/kurashi/anzen/1383/p002811.html",
           "label": "池田町高齢者交通安全支援制度 | 福井県池田町",
           "updated": "2023-08-16",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
         },
         {
           "url": "https://www.town.ikeda.fukui.jp/kurashi/anzen/1375/p002468.html",
           "label": "町民協働バス「マイバス」 | 福井県池田町",
           "updated": "2022-04-01",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
+        },
+        {
+          "url": "https://www.town.ikeda.fukui.jp/contents/reiki/reiki_honbun/i221RG00000522.html",
+          "label": "池田町運転免許自主返納バックアップ事業補助券交付要綱",
+          "updated": "2022-02-07",
+          "checked": "2026-12-04"
         }
       ],
-      "flag": "案内2023/8/16。失効者の年齢判定・必要書類、パス提示手順と現在の対象便は総務財政課0778-44-8003へ確認してください。"
+      "flag": "町案内・要綱を照合。失効のみの場合の年齢判定日と受付手順、パスの提示方法・対象便は総務財政課（0778-44-8003）へ確認。"
     },
     {
       "slug": "minamiechizen",
@@ -575,20 +623,26 @@
           "benefit": "住民利用バス乗車料無料、無期限。",
           "fare": "無料。証明の提示等の詳細は返納ページに記載なし。",
           "routes": "南越前町らくらくおでかけバス。予約利用。",
-          "apply": "取消通知書写しと申請書を総務課防災安全室/今庄・河野事務所、又は返納した越前警察署へ。",
+          "apply": "町の返納支援窓口で無料乗車券を申請。らくらくおでかけバスは事前に会員登録し、利用時に予約。",
           "notes": [],
           "sources": [
             {
               "url": "https://www.town.minamiechizen.lg.jp/bousai/203/p001254.html",
               "label": "運転免許自主返納者を支援しています | 南越前町ホームページ",
               "updated": "2023-11-28",
-              "checked": "2026-10-07"
+              "checked": "2026-12-04"
             },
             {
               "url": "https://www.town.minamiechizen.lg.jp/kurasi/101/119/p004140.html",
               "label": "「南越前町らくらくおでかけバス」運行の継続について | 南越前町ホームページ",
               "updated": "2026-05-01",
-              "checked": "2026-10-07"
+              "checked": "2026-12-04"
+            },
+            {
+              "url": "https://www.pref.fukui.lg.jp/doc/kenan/koutuu/menkyohennoutirasi_d/fil/simachi080601.pdf",
+              "label": "福井県・令和8年6月の自治体の自主返納支援一覧",
+              "updated": "2026-06-01",
+              "checked": "2026-12-04"
             }
           ],
           "current": "needs_confirmation"
@@ -602,13 +656,21 @@
           "fare": "利用券を運賃に充当。1枚額・年度券の期限・不足額精算は記載なし。",
           "routes": "バスは福井鉄道王子保・河野海岸線のみ。指定タクシーも別途対象。",
           "apply": "申請書・取消通知書写しを防災安全室/各事務所又は返納した越前警察署へ。",
-          "notes": [],
+          "notes": [
+            "福井県の令和8年6月一覧では、新規申請者に10年間、平成29年度までの支援決定者に9年間交付。"
+          ],
           "sources": [
             {
               "url": "https://www.town.minamiechizen.lg.jp/bousai/203/p001254.html",
               "label": "運転免許自主返納者を支援しています | 南越前町ホームページ",
               "updated": "2023-11-28",
-              "checked": "2026-10-07"
+              "checked": "2026-12-04"
+            },
+            {
+              "url": "https://www.pref.fukui.lg.jp/doc/kenan/koutuu/menkyohennoutirasi_d/fil/simachi080601.pdf",
+              "label": "福井県・令和8年6月の自治体の自主返納支援一覧",
+              "updated": "2026-06-01",
+              "checked": "2026-12-04"
             }
           ],
           "current": "needs_confirmation"
@@ -619,16 +681,22 @@
           "url": "https://www.town.minamiechizen.lg.jp/bousai/203/p001254.html",
           "label": "運転免許自主返納者を支援しています | 南越前町ホームページ",
           "updated": "2023-11-28",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
         },
         {
           "url": "https://www.town.minamiechizen.lg.jp/kurasi/101/119/p004140.html",
           "label": "「南越前町らくらくおでかけバス」運行の継続について | 南越前町ホームページ",
           "updated": "2026-05-01",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
+        },
+        {
+          "url": "https://www.pref.fukui.lg.jp/doc/kenan/koutuu/menkyohennoutirasi_d/fil/simachi080601.pdf",
+          "label": "福井県・令和8年6月の自治体の自主返納支援一覧",
+          "updated": "2026-06-01",
+          "checked": "2026-12-04"
         }
       ],
-      "flag": "返納案内2023/11/28。年利用券の現在の枚数・期限・不足額精算は防災安全室0778-47-8016へ確認してください。"
+      "flag": "令和8年5月の運行案内で返納支援の無料乗車券を照合。年利用券の1枚額、券面期限・不足額精算は防災安全室（0778-47-8016）へ確認。"
     },
     {
       "slug": "echizen-cho",
@@ -651,7 +719,13 @@
               "url": "https://www.town.echizen.fukui.jp/kurashi/04/04/p006505.html",
               "label": "制度について｜越前町公式ホームページ",
               "updated": "2022-04-05",
-              "checked": "2026-10-07"
+              "checked": "2026-12-04"
+            },
+            {
+              "url": "https://www.town.echizen.fukui.jp/kurashi/04/04/p006504.html",
+              "label": "運賃について｜越前町公式ホームページ",
+              "updated": "2022-04-05",
+              "checked": "2026-12-04"
             }
           ],
           "current": "needs_confirmation"
@@ -671,7 +745,13 @@
               "url": "https://www.town.echizen.fukui.jp/kurashi/04/04/p006505.html",
               "label": "制度について｜越前町公式ホームページ",
               "updated": "2022-04-05",
-              "checked": "2026-10-07"
+              "checked": "2026-12-04"
+            },
+            {
+              "url": "https://www.town.echizen.fukui.jp/kurashi/04/04/p006504.html",
+              "label": "運賃について｜越前町公式ホームページ",
+              "updated": "2022-04-05",
+              "checked": "2026-12-04"
             }
           ],
           "current": "needs_confirmation"
@@ -681,7 +761,7 @@
           "kind": "henno",
           "age_min": 65,
           "eligibility": "全免許を自主返納する満65歳以上の越前町民。",
-          "benefit": "無料定期。町制度案内は返納日から10年・3年ごと自動更新、県R8一覧は無期限と異なる。",
+          "benefit": "無料定期乗車券を交付。町制度案内は返納日から10年、町要綱は支援決定日から10年、県一覧は無期限としており、現在の交付期間は未確認。",
           "fare": "無料定期で無料。提示手順は記載なし。",
           "routes": "町コミュニティバス。",
           "apply": "申請書・取消通知書写しを企画振興課へ。",
@@ -691,19 +771,25 @@
               "url": "https://www.town.echizen.fukui.jp/kurashi/04/04/p001245.html",
               "label": "運転免許自主返納者に対する支援について｜越前町公式ホームページ",
               "updated": "2024-04-01",
-              "checked": "2026-10-07"
+              "checked": "2026-12-04"
             },
             {
               "url": "https://www.town.echizen.fukui.jp/kurashi/04/04/p006505.html",
               "label": "制度について｜越前町公式ホームページ",
               "updated": "2022-04-05",
-              "checked": "2026-10-07"
+              "checked": "2026-12-04"
             },
             {
               "url": "https://www.pref.fukui.lg.jp/doc/kenan/koutuu/menkyohennoutirasi_d/fil/simachi080601.pdf",
               "label": "市町によるサービス（令和8年6月1日版）",
               "updated": "",
-              "checked": "2026-10-07"
+              "checked": "2026-12-04"
+            },
+            {
+              "url": "https://www.town.echizen.fukui.jp/kurashi/04/04/p006509_d/fil/unntennmennkyozisyuhennno.pdf",
+              "label": "越前町運転免許自主返納支援事業実施要綱",
+              "updated": "",
+              "checked": "2026-12-04"
             }
           ],
           "current": "needs_confirmation"
@@ -714,22 +800,34 @@
           "url": "https://www.town.echizen.fukui.jp/kurashi/04/04/p006505.html",
           "label": "制度について｜越前町公式ホームページ",
           "updated": "2022-04-05",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
         },
         {
           "url": "https://www.town.echizen.fukui.jp/kurashi/04/04/p001245.html",
           "label": "運転免許自主返納者に対する支援について｜越前町公式ホームページ",
           "updated": "2024-04-01",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
         },
         {
           "url": "https://www.pref.fukui.lg.jp/doc/kenan/koutuu/menkyohennoutirasi_d/fil/simachi080601.pdf",
           "label": "市町によるサービス（令和8年6月1日版）",
           "updated": "",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
+        },
+        {
+          "url": "https://www.town.echizen.fukui.jp/kurashi/04/04/p006509_d/fil/unntennmennkyozisyuhennno.pdf",
+          "label": "越前町運転免許自主返納支援事業実施要綱",
+          "updated": "",
+          "checked": "2026-12-04"
+        },
+        {
+          "url": "https://www.town.echizen.fukui.jp/kurashi/04/04/p006504.html",
+          "label": "運賃について｜越前町公式ホームページ",
+          "updated": "2022-04-05",
+          "checked": "2026-12-04"
         }
       ],
-      "flag": "制度案内2022/4/5、返納案内2024/4/1。返納無料期限が町案内10年（3年ごと更新）と県R8無期限で異なります。現行期限、70歳カードの居住条件・自動送付を企画振興課0778-34-8702へ確認してください。"
+      "flag": "返納無料定期の期間・起算日と高齢者カードの現行送付条件は、企画振興課（0778-34-8702）へ確認。"
     },
     {
       "slug": "tsuruga",
@@ -850,26 +948,26 @@
           "benefit": "普通定期1月4,400円に対しシルバーパス1月3,520円。例規は3/6月券も規定。",
           "fare": "購入定期で利用、1月3,520円。",
           "routes": "美浜町コミュニティバス・チョイソコ/美浜ブルーライン。現行各便の定期適用範囲は要確認。",
-          "apply": "生年月日のわかる書類を持参し役場/美浜自動車/オオギ観光タクシー/佐田出張所で購入。",
+          "apply": "シルバーパス購入時に生年月日が分かる書類を持参。販売所は町のコミュニティバス利用案内を確認。",
           "notes": [],
           "sources": [
             {
               "url": "https://www.town.fukui-mihama.lg.jp/soshiki/9/9932.html",
               "label": "美浜町コミュニティバス「チョイソコみはま」、「美浜ブルーライン」について - 福井県美浜町",
               "updated": "2026-08-24",
-              "checked": "2026-10-07"
+              "checked": "2026-12-04"
             },
             {
               "url": "https://www.town.fukui-mihama.lg.jp/uploaded/attachment/7413.pdf",
               "label": "美浜町コミュニティバスご利用ガイド（2025年4月）",
               "updated": "",
-              "checked": "2026-10-07"
+              "checked": "2026-12-04"
             },
             {
               "url": "https://www1.g-reiki.net/mihama/reiki_honbun/i232RG00000342.html",
               "label": "美浜町コミュニティバスの運行に関する条例施行規則",
               "updated": "",
-              "checked": "2026-10-07"
+              "checked": "2026-12-04"
             }
           ],
           "current": "needs_confirmation"
@@ -889,13 +987,13 @@
               "url": "https://www.town.fukui-mihama.lg.jp/soshiki/9/7327.html",
               "label": "美浜町ドライバー等卒業支援サービス事業 - 福井県美浜町",
               "updated": "2024-01-17",
-              "checked": "2026-10-07"
+              "checked": "2026-12-04"
             },
             {
               "url": "https://www.pref.fukui.lg.jp/doc/kenan/koutuu/menkyohennoutirasi_d/fil/simachi080601.pdf",
-              "label": "市町によるサービス（令和8年6月1日版）",
-              "updated": "",
-              "checked": "2026-10-07"
+              "label": "福井県・令和8年6月の自治体の自主返納支援一覧",
+              "updated": "2026-06-01",
+              "checked": "2026-12-04"
             }
           ],
           "current": "needs_confirmation"
@@ -909,19 +1007,21 @@
           "fare": "利用券を運賃に充当。枚数・不足額精算は記載なし。",
           "routes": "バス及びタクシー。対象バス事業者/区間の記載なし、住民環境課へ確認。",
           "apply": "返納後、取消通知書写し・本人確認書類を町住民環境課へ。",
-          "notes": [],
+          "notes": [
+            "福井県の令和8年6月一覧ではバス・タクシー利用券は無期限。町案内には期限の明記なし。"
+          ],
           "sources": [
             {
               "url": "https://www.town.fukui-mihama.lg.jp/soshiki/9/7327.html",
               "label": "美浜町ドライバー等卒業支援サービス事業 - 福井県美浜町",
               "updated": "2024-01-17",
-              "checked": "2026-10-07"
+              "checked": "2026-12-04"
             },
             {
               "url": "https://www.pref.fukui.lg.jp/doc/kenan/koutuu/menkyohennoutirasi_d/fil/simachi080601.pdf",
-              "label": "市町によるサービス（令和8年6月1日版）",
-              "updated": "",
-              "checked": "2026-10-07"
+              "label": "福井県・令和8年6月の自治体の自主返納支援一覧",
+              "updated": "2026-06-01",
+              "checked": "2026-12-04"
             }
           ],
           "current": "needs_confirmation"
@@ -935,19 +1035,21 @@
           "fare": "利用券を運賃に充当。枚数・不足額精算は記載なし。",
           "routes": "バス及びタクシー。対象バス事業者/区間の記載なし、住民環境課へ確認。",
           "apply": "配偶者の必要書類は住民環境課へ確認。",
-          "notes": [],
+          "notes": [
+            "福井県の令和8年6月一覧ではバス・タクシー利用券は無期限。町案内には期限の明記なし。"
+          ],
           "sources": [
             {
               "url": "https://www.town.fukui-mihama.lg.jp/soshiki/9/7327.html",
               "label": "美浜町ドライバー等卒業支援サービス事業 - 福井県美浜町",
               "updated": "2024-01-17",
-              "checked": "2026-10-07"
+              "checked": "2026-12-04"
             },
             {
               "url": "https://www.pref.fukui.lg.jp/doc/kenan/koutuu/menkyohennoutirasi_d/fil/simachi080601.pdf",
-              "label": "市町によるサービス（令和8年6月1日版）",
-              "updated": "",
-              "checked": "2026-10-07"
+              "label": "福井県・令和8年6月の自治体の自主返納支援一覧",
+              "updated": "2026-06-01",
+              "checked": "2026-12-04"
             }
           ],
           "current": "needs_confirmation"
@@ -958,34 +1060,34 @@
           "url": "https://www.town.fukui-mihama.lg.jp/soshiki/9/9932.html",
           "label": "美浜町コミュニティバス「チョイソコみはま」、「美浜ブルーライン」について - 福井県美浜町",
           "updated": "2026-08-24",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
         },
         {
           "url": "https://www.town.fukui-mihama.lg.jp/uploaded/attachment/7413.pdf",
           "label": "美浜町コミュニティバスご利用ガイド（2025年4月）",
           "updated": "",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
         },
         {
           "url": "https://www1.g-reiki.net/mihama/reiki_honbun/i232RG00000342.html",
           "label": "美浜町コミュニティバスの運行に関する条例施行規則",
           "updated": "",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
         },
         {
           "url": "https://www.town.fukui-mihama.lg.jp/soshiki/9/7327.html",
           "label": "美浜町ドライバー等卒業支援サービス事業 - 福井県美浜町",
           "updated": "2024-01-17",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
         },
         {
           "url": "https://www.pref.fukui.lg.jp/doc/kenan/koutuu/menkyohennoutirasi_d/fil/simachi080601.pdf",
-          "label": "市町によるサービス（令和8年6月1日版）",
-          "updated": "",
-          "checked": "2026-10-07"
+          "label": "福井県・令和8年6月の自治体の自主返納支援一覧",
+          "updated": "2026-06-01",
+          "checked": "2026-12-04"
         }
       ],
-      "flag": "返納案内2024/1/17、ガイド2025/4・例規更新日なし。返納券の使える具体的バス・枚数精算、無免許配偶者の居住条件と申請詳細は住民環境課0770-32-6703へ確認してください。シルバーパスは町企画政策課へ現行対象便を確認。"
+      "flag": "2026年8月運行案内にシルバーパスを掲載。返納券の対象便・精算方法、無免許配偶者の居住要件は住民環境課（0770-32-6703）へ確認。"
     },
     {
       "slug": "obama",
@@ -1097,19 +1199,21 @@
           "fare": "乗車ごと高齢者割引カードを運転手へ提示し150円。",
           "routes": "町内一円を運行するオンデマンド赤ふんバス。",
           "apply": "生年月日確認書類を総合政策課へ。利用登録と電話/インターネット予約も必要。",
-          "notes": [],
+          "notes": [
+            "高齢者割引カードの有効期限なし。町総合政策課で随時受付。"
+          ],
           "sources": [
             {
               "url": "https://www.town.takahama.fukui.jp/page/sougouseisaku/p008131.html",
               "label": "赤ふんバス高齢者割引制度について｜高浜町公式ホームページ",
               "updated": "2026-09-28",
-              "checked": "2026-10-07"
+              "checked": "2026-12-04"
             },
             {
               "url": "https://www.town.takahama.fukui.jp/page/sougouseisaku/p007860.html",
               "label": "赤ふんバスについて｜高浜町公式ホームページ",
               "updated": "2024-12-16",
-              "checked": "2026-10-07"
+              "checked": "2026-12-04"
             }
           ],
           "current": "needs_confirmation"
@@ -1118,7 +1222,7 @@
           "name": "自主返納赤ふんバス回数券",
           "kind": "henno",
           "age_min": 65,
-          "eligibility": "満65歳以上で免許自主返納。居住条件は返納チラシに記載なし。赤ふん又は京都交通回数券を選択。",
+          "eligibility": "高浜町に住む満65歳以上で免許を自主返納した方。赤ふんバスまたは京都交通バスの回数券を選択。",
           "benefit": "18,000円分。赤ふん券の期限は記載なし。",
           "fare": "回数券を運賃に充当。券額・不足額精算は記載なし。",
           "routes": "赤ふんバス。原則町内登録、町外は紹介利用。",
@@ -1129,13 +1233,19 @@
               "url": "https://www.town.takahama.fukui.jp/page/bousai/p003124_d/fil/mennkyohennnou.pdf",
               "label": "高浜町運転免許自主返納支援事業案内",
               "updated": "",
-              "checked": "2026-10-07"
+              "checked": "2026-12-04"
             },
             {
               "url": "https://www.town.takahama.fukui.jp/page/sougouseisaku/p007860.html",
               "label": "赤ふんバスについて｜高浜町公式ホームページ",
               "updated": "2024-12-16",
-              "checked": "2026-10-07"
+              "checked": "2026-12-04"
+            },
+            {
+              "url": "https://www.town.takahama.fukui.jp/page/bousai/p003124.html",
+              "label": "運転免許自主返納の支援について｜高浜町公式ホームページ",
+              "updated": "",
+              "checked": "2026-12-04"
             }
           ],
           "current": "needs_confirmation"
@@ -1144,7 +1254,7 @@
           "name": "自主返納京都交通回数券",
           "kind": "henno",
           "age_min": 65,
-          "eligibility": "満65歳以上で免許自主返納。居住条件は返納チラシに記載なし。赤ふん又は京都交通回数券を選択。",
+          "eligibility": "高浜町に住む満65歳以上で免許を自主返納した方。赤ふんバスまたは京都交通バスの回数券を選択。",
           "benefit": "18,000円分。京都交通券の使用期限は半年。",
           "fare": "回数券を運賃に充当。券額・不足額精算は記載なし。",
           "routes": "京都交通バス（対象路線は記載なし）。",
@@ -1155,13 +1265,19 @@
               "url": "https://www.town.takahama.fukui.jp/page/bousai/p003124_d/fil/mennkyohennnou.pdf",
               "label": "高浜町運転免許自主返納支援事業案内",
               "updated": "",
-              "checked": "2026-10-07"
+              "checked": "2026-12-04"
             },
             {
               "url": "https://www.town.takahama.fukui.jp/page/sougouseisaku/p007860.html",
               "label": "赤ふんバスについて｜高浜町公式ホームページ",
               "updated": "2024-12-16",
-              "checked": "2026-10-07"
+              "checked": "2026-12-04"
+            },
+            {
+              "url": "https://www.town.takahama.fukui.jp/page/bousai/p003124.html",
+              "label": "運転免許自主返納の支援について｜高浜町公式ホームページ",
+              "updated": "",
+              "checked": "2026-12-04"
             }
           ],
           "current": "needs_confirmation"
@@ -1181,19 +1297,25 @@
               "url": "https://www.town.takahama.fukui.jp/page/bousai/p003124_d/fil/mennkyohennnou.pdf",
               "label": "高浜町運転免許自主返納支援事業案内",
               "updated": "",
-              "checked": "2026-10-07"
+              "checked": "2026-12-04"
             },
             {
               "url": "https://www.town.takahama.fukui.jp/page/sougouseisaku/p007860.html",
               "label": "赤ふんバスについて｜高浜町公式ホームページ",
               "updated": "2024-12-16",
-              "checked": "2026-10-07"
+              "checked": "2026-12-04"
             },
             {
               "url": "https://www.pref.fukui.lg.jp/doc/kenan/koutuu/menkyohennoutirasi_d/fil/simachi080601.pdf",
               "label": "市町によるサービス（令和8年6月1日版）",
               "updated": "",
-              "checked": "2026-10-07"
+              "checked": "2026-12-04"
+            },
+            {
+              "url": "https://www.town.takahama.fukui.jp/page/bousai/p003124.html",
+              "label": "運転免許自主返納の支援について｜高浜町公式ホームページ",
+              "updated": "",
+              "checked": "2026-12-04"
             }
           ],
           "current": "needs_confirmation"
@@ -1204,28 +1326,34 @@
           "url": "https://www.town.takahama.fukui.jp/page/sougouseisaku/p008131.html",
           "label": "赤ふんバス高齢者割引制度について｜高浜町公式ホームページ",
           "updated": "2026-09-28",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
         },
         {
           "url": "https://www.town.takahama.fukui.jp/page/sougouseisaku/p007860.html",
           "label": "赤ふんバスについて｜高浜町公式ホームページ",
           "updated": "2024-12-16",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
         },
         {
           "url": "https://www.town.takahama.fukui.jp/page/bousai/p003124_d/fil/mennkyohennnou.pdf",
           "label": "高浜町運転免許自主返納支援事業案内",
           "updated": "",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
         },
         {
           "url": "https://www.pref.fukui.lg.jp/doc/kenan/koutuu/menkyohennoutirasi_d/fil/simachi080601.pdf",
           "label": "市町によるサービス（令和8年6月1日版）",
           "updated": "",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
+        },
+        {
+          "url": "https://www.town.takahama.fukui.jp/page/bousai/p003124.html",
+          "label": "運転免許自主返納の支援について｜高浜町公式ホームページ",
+          "updated": "",
+          "checked": "2026-12-04"
         }
       ],
-      "flag": "赤ふん利用案内2024/12/16、返納チラシ更新日なし。返納回数券の枚数/不足額精算、赤ふん券期限・京都交通の対象路線は防災安全課0770-72-7701へ確認してください。"
+      "flag": "高齢者カードは町の2026年9月28日更新を確認。返納回数券の枚数、赤ふん券の期限、京都交通の対象区間・精算は防災安全課（0770-72-7701）へ確認。"
     },
     {
       "slug": "oi",
@@ -1248,13 +1376,13 @@
               "url": "https://www.town.ohi.fukui.jp/mobile/1201/lifeevent07/p11903.html",
               "label": "在宅高齢者支援サービス（外出支援） - おおい町公式携帯サイト",
               "updated": "",
-              "checked": "2026-10-07"
+              "checked": "2026-12-04"
             },
             {
               "url": "https://www.pref.fukui.lg.jp/doc/kenan/koutuu/menkyohennoutirasi_d/fil/simachi080601.pdf",
-              "label": "市町によるサービス（令和8年6月1日版）",
-              "updated": "",
-              "checked": "2026-10-07"
+              "label": "福井県・令和8年6月の自治体の自主返納支援一覧",
+              "updated": "2026-06-01",
+              "checked": "2026-12-04"
             }
           ],
           "current": "needs_confirmation"
@@ -1274,7 +1402,7 @@
               "url": "https://www.town.ohi.fukui.jp/1001/1208/53/p21038.html",
               "label": "おおい町デマンドバス「うみりんスマイル号」の運行について | おおい町公式ホームページ",
               "updated": "2023-01-01",
-              "checked": "2026-10-07"
+              "checked": "2026-12-04"
             }
           ],
           "current": "needs_confirmation"
@@ -1284,29 +1412,35 @@
           "kind": "henno",
           "age_min": 70,
           "eligibility": "おおい町住民基本台帳に記録される満70歳以上。有効期間内のすべての運転免許を正式自主返納した方。転出・死亡等で支援取消。",
-          "benefit": "乗車1回300円を助成。一般高齢者200円助成と合わせ実質無料。支援決定から5年間。",
+          "benefit": "支援決定日から5年間、デマンドバスの運賃を1回300円助成。",
           "fare": "高齢者運賃300円分を助成して実質無料。割引証の提示方法等は案内に記載なし。",
           "routes": "おおい町デマンドバスうみりんスマイル号。大飯又は名田庄地域内、相互乗入不可。",
-          "apply": "申請書に取消通知書又は経歴証明書写しを添えて町へ。決定通知と割引証を交付。",
+          "apply": "町へ申請書と取消通知書または運転経歴証明書の写しを提出。支援決定後にデマンドバス割引証を受領。",
           "notes": [],
           "sources": [
             {
               "url": "https://www.town.ohi.fukui.jp/object/object01/8018/p21584.html",
               "label": "高齢者運転免許自主返納等支援事業について | おおい町公式ホームページ",
               "updated": "2021-09-24",
-              "checked": "2026-10-07"
+              "checked": "2026-12-04"
             },
             {
               "url": "https://www.town.ohi.fukui.jp/object/object01/8018/p21584_d/fil/6.pdf",
               "label": "おおい町高齢者運転免許自主返納等支援事業実施要綱（R8/6/19改正）",
               "updated": "",
-              "checked": "2026-10-07"
+              "checked": "2026-12-04"
             },
             {
               "url": "https://www.town.ohi.fukui.jp/1001/1208/53/p21038.html",
               "label": "おおい町デマンドバス「うみりんスマイル号」の運行について | おおい町公式ホームページ",
               "updated": "2023-01-01",
-              "checked": "2026-10-07"
+              "checked": "2026-12-04"
+            },
+            {
+              "url": "https://www.pref.fukui.lg.jp/doc/kenan/koutuu/menkyohennoutirasi_d/fil/simachi080601.pdf",
+              "label": "福井県・令和8年6月の自治体の自主返納支援一覧",
+              "updated": "2026-06-01",
+              "checked": "2026-12-04"
             }
           ],
           "current": "needs_confirmation"
@@ -1316,29 +1450,35 @@
           "kind": "discount",
           "age_min": 70,
           "eligibility": "おおい町住民基本台帳に記録される満70歳以上。運転免許を失効した方。経歴証明書が必要。転出・死亡等で支援取消。",
-          "benefit": "乗車1回300円を助成。一般高齢者200円助成と合わせ実質無料。支援決定から5年間。",
+          "benefit": "支援決定日から5年間、デマンドバスの運賃を1回300円助成。",
           "fare": "高齢者運賃300円分を助成して実質無料。割引証の提示方法等は案内に記載なし。",
           "routes": "おおい町デマンドバスうみりんスマイル号。大飯又は名田庄地域内、相互乗入不可。",
-          "apply": "申請書に経歴証明書写しを添えて町へ。決定通知と割引証を交付。窓口詳細は防災安全課へ。",
+          "apply": "町へ申請書と取消通知書または運転経歴証明書の写しを提出。支援決定後にデマンドバス割引証を受領。",
           "notes": [],
           "sources": [
             {
               "url": "https://www.town.ohi.fukui.jp/object/object01/8018/p21584.html",
               "label": "高齢者運転免許自主返納等支援事業について | おおい町公式ホームページ",
               "updated": "2021-09-24",
-              "checked": "2026-10-07"
+              "checked": "2026-12-04"
             },
             {
               "url": "https://www.town.ohi.fukui.jp/object/object01/8018/p21584_d/fil/6.pdf",
               "label": "おおい町高齢者運転免許自主返納等支援事業実施要綱（R8/6/19改正）",
               "updated": "",
-              "checked": "2026-10-07"
+              "checked": "2026-12-04"
             },
             {
               "url": "https://www.town.ohi.fukui.jp/1001/1208/53/p21038.html",
               "label": "おおい町デマンドバス「うみりんスマイル号」の運行について | おおい町公式ホームページ",
               "updated": "2023-01-01",
-              "checked": "2026-10-07"
+              "checked": "2026-12-04"
+            },
+            {
+              "url": "https://www.pref.fukui.lg.jp/doc/kenan/koutuu/menkyohennoutirasi_d/fil/simachi080601.pdf",
+              "label": "福井県・令和8年6月の自治体の自主返納支援一覧",
+              "updated": "2026-06-01",
+              "checked": "2026-12-04"
             }
           ],
           "current": "needs_confirmation"
@@ -1349,34 +1489,34 @@
           "url": "https://www.town.ohi.fukui.jp/mobile/1201/lifeevent07/p11903.html",
           "label": "在宅高齢者支援サービス（外出支援） - おおい町公式携帯サイト",
           "updated": "",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
         },
         {
           "url": "https://www.town.ohi.fukui.jp/1001/1208/53/p21038.html",
           "label": "おおい町デマンドバス「うみりんスマイル号」の運行について | おおい町公式ホームページ",
           "updated": "2023-01-01",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
         },
         {
           "url": "https://www.town.ohi.fukui.jp/object/object01/8018/p21584.html",
           "label": "高齢者運転免許自主返納等支援事業について | おおい町公式ホームページ",
           "updated": "2021-09-24",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
         },
         {
           "url": "https://www.town.ohi.fukui.jp/object/object01/8018/p21584_d/fil/6.pdf",
           "label": "おおい町高齢者運転免許自主返納等支援事業実施要綱（R8/6/19改正）",
           "updated": "",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
         },
         {
           "url": "https://www.pref.fukui.lg.jp/doc/kenan/koutuu/menkyohennoutirasi_d/fil/simachi080601.pdf",
-          "label": "市町によるサービス（令和8年6月1日版）",
-          "updated": "",
-          "checked": "2026-10-07"
+          "label": "福井県・令和8年6月の自治体の自主返納支援一覧",
+          "updated": "2026-06-01",
+          "checked": "2026-12-04"
         }
       ],
-      "flag": "外出支援の携帯版は更新日なし、デマンド案内2023年・返納案内2021年。要綱はR8/6/19改正。路線バス無料の申請・対象路線、デマンド割引証提示方法の現行詳細は地域包括支援センター0770-77-2770又は防災安全課0770-77-4054へ確認してください。"
+      "flag": "町の要綱は令和8年6月19日改正。路線バス無料の対象路線・申請と割引証の提示手順は地域包括支援センター（0770-77-2770）または防災安全課（0770-77-4054）へ確認。"
     },
     {
       "slug": "wakasa",
