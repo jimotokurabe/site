@@ -22,7 +22,7 @@ def apply_benefit_integration(soup, pref_id=None, city_slug=None, *, estimate_av
         return
     intro = soup.select_one('.intro')
     records = {key: soup.select_one('#' + key) for key in ITEMS}
-    if intro is None or any(record is None for record in records.values()):
+    if intro is None:
         raise ValueError('Benefit integration requires the compact intro and four records')
     choices = intro.select('a.compact-highlight[href], .overview > li > a[href]')
     order = []
@@ -38,11 +38,11 @@ def apply_benefit_integration(soup, pref_id=None, city_slug=None, *, estimate_av
         if choice.find_parent(class_='overview'):
             choice['class'].append('is-unknown')
         choice['aria-controls'] = key
-    if set(order) != set(ITEMS):
-        raise ValueError('Benefit integration requires exactly four compact entrances')
+    if any(records[key] is None for key in order):
+        raise ValueError('Benefit integration requires a record for each entrance')
 
     soup.body['class'] = soup.body.get('class', []) + ['integrated-city']
-    soup.head.append(soup.new_tag('link', rel='stylesheet', href='../assets/benefit-integration.css?v=family-memo-20261031'))
+    soup.head.append(soup.new_tag('link', rel='stylesheet', href='../assets/benefit-integration.css?v=city-list-20261204'))
     browser = soup.new_tag('section', id='benefit-browser', attrs={
         'class': 'benefit-browser', 'aria-label': '支援を選んで条件を確認',
     })
@@ -96,7 +96,7 @@ def apply_benefit_integration(soup, pref_id=None, city_slug=None, *, estimate_av
     # Nest it with the same benefit so native and enhanced deep links agree.
     for alias in ('statewide', 'sw-h'):
         node = soup.select_one('#' + alias)
-        if node and not node.find_parent(class_='integrated-panel') and not node.get_text(strip=True):
+        if node and 'benefit' in order and not node.find_parent(class_='integrated-panel') and not node.get_text(strip=True):
             soup.select_one('#record-benefit').insert(0, node.extract())
 
     procedure = soup.select_one('#procedure')
@@ -135,4 +135,4 @@ def apply_benefit_integration(soup, pref_id=None, city_slug=None, *, estimate_av
         '<button type="button" id="selection-copy">メモをコピー</button>'
         '<p id="selection-copy-status" role="status"></p></dialog>'
         '<p class="integration-toast" role="status" hidden></p>'))
-    soup.body.append(soup.new_tag('script', src='../assets/benefit-integration.js?v=shared-conditions-20261031'))
+    soup.body.append(soup.new_tag('script', src='../assets/benefit-integration.js?v=city-list-20261204'))

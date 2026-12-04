@@ -92,12 +92,12 @@ class CompactRetentionTests(unittest.TestCase):
         self.assertNotIn('https://example.jp/pref', hrefs)
         self.assertNotIn('県共通の持ち物一覧', text)
 
-    def test_four_illustrated_entrances_and_ended_caution_survive(self):
+    def test_illustrated_entrances_and_ended_caution_survive(self):
         soup = sample_page()
         apply_compact_city(soup, 'test', 'sample', adopted(shared=True))
-        self.assertEqual(len(soup.select('.intro svg')), 4)
+        self.assertEqual(len(soup.select('.intro svg')), 3)
         self.assertEqual({a['href'] for a in soup.select('.intro a')},
-                         {'#benefit', '#support', '#taxi', '#rides'})
+                         {'#benefit', '#support', '#taxi'})
         self.assertIn('受付は2023年12月28日で終了しました。', soup.select_one('#benefit').get_text())
         self.assertIn('代理申請では本人確認書類も必要です。', soup.select_one('#benefit').get_text())
         self.assertEqual(soup.select_one('.compact-highlight strong').get_text(), '県共通の返納支援')
@@ -108,7 +108,8 @@ class CompactRetentionTests(unittest.TestCase):
                 soup = sample_page()
                 apply_compact_city(soup, 'test', 'sample', adopted(state))
                 self.assertFalse(soup.select('.compact-highlight'))
-                self.assertEqual(len(soup.select('.intro svg')), 4)
+                self.assertEqual(len(soup.select('.intro svg')), 1 if state == 'notfound' else 3)
+                self.assertIsNotNone(soup.select_one('#unlisted-support #rides'))
                 self.assertIn('掲載状況', soup.select_one('.intro h2').get_text())
 
 

@@ -46,7 +46,7 @@ function assertNodeIncluded(h,record) {
   }
 }
 (async()=>{
-  for(const file of ['hyogo-menkyo-henno/kobe.html','kanagawa-menkyo-henno/yokohama.html','hokkaido-menkyo-henno/sapporo.html','okinawa-menkyo-henno/ogimi.html']) {
+  for(const file of ['hyogo-menkyo-henno/kobe.html','kanagawa-menkyo-henno/yokohama.html','aichi-menkyo-henno/nagoya.html']) {
     const h=await page(file,{saved:['support','invalid','support']});
     const d=h.w.document;
     assert.equal(h.events('family_memo_view').length,0,'no impression before visibility');
@@ -79,6 +79,14 @@ function assertNodeIncluded(h,record) {
     assert.ok(restored.w.document.querySelector('[data-selected-summary]').textContent.includes('2項目'));
     restored.dom.window.close();
   }
+  const village=await page('okinawa-menkyo-henno/ogimi.html');
+  const v=village.w.document;
+  assert.ok(v.querySelector('#unlisted-support #support a[href^="https:"]'));
+  assert.equal(v.querySelector('[data-pick=support]'), null);
+  await village.click('[data-add-family=rides]');
+  await village.click('[data-share-city]');
+  assertRecordIncluded(village,'rides');
+  village.dom.window.close();
   for(const [file,kind] of [['aichi-menkyo-henno/kitanagoya.html','support'],['kanagawa-menkyo-henno/kamakura.html','taxi']]) {
     const h=await page(file),d=h.w.document;
     assert.ok(d.querySelector('#'+kind+' .cross a[href="#return-record"]'));

@@ -107,13 +107,19 @@ class BenefitIntegrationTests(unittest.TestCase):
         self.assertEqual(len(soup.select('[data-share-benefit]')), 4)
         self.assertEqual(len(soup.select('.family-entry')), 1)
 
-    def test_missing_record_or_entrance_fails_explicitly(self):
-        for selector in ('#taxi', '.overview li:last-child'):
-            with self.subTest(selector=selector):
-                soup = page()
-                soup.select_one(selector).decompose()
-                with self.assertRaises(ValueError):
-                    apply_benefit_integration(soup)
+    def test_missing_record_for_entrance_fails_explicitly(self):
+        soup = page()
+        soup.select_one('#taxi').decompose()
+        with self.assertRaises(ValueError):
+            apply_benefit_integration(soup)
+
+    def test_unlisted_category_keeps_anchor_without_a_panel(self):
+        soup = page()
+        soup.select_one('.overview li:last-child').decompose()
+        apply_benefit_integration(soup)
+        self.assertIsNotNone(soup.select_one('#rides'))
+        self.assertIsNone(soup.select_one('[data-pick="rides"]'))
+        self.assertNotIn('integrated-panel', soup.select_one('#rides').get('class', []))
 
     def test_empty_legacy_alias_outside_record_is_nested_with_benefit(self):
         soup = page()
