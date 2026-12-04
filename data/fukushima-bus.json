@@ -684,7 +684,13 @@
           "url": "https://www.town.asakawa.fukushima.jp/safety/002373.html",
           "label": "自治体・福祉又は返納支援",
           "updated": "",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
+        },
+        {
+          "url": "https://www.town.asakawa.fukushima.jp/reiki/reiki_honbun/c571RG00000714.html",
+          "label": "浅川町タクシー利用料金助成事業実施要綱",
+          "updated": "",
+          "checked": "2026-12-04"
         }
       ],
       "flag": "バスへの助成の有無は自治体の交通又は高齢福祉担当へ確認してください。古い又は日付のない案内は現在の窓口案内もご確認ください。"
@@ -700,16 +706,22 @@
           "url": "https://www.town.furudono.fukushima.jp/chouseijyouhou/hojyo",
           "label": "町・補助事業一覧",
           "updated": "",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
         },
         {
           "url": "https://www.furushakyo.jp/activity",
           "label": "町社会福祉協議会・福祉バス",
           "updated": "",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
+        },
+        {
+          "url": "https://www.town.furudono.fukushima.jp/kurashi/kenkou-fukushi/hekichiiryoubus",
+          "label": "へき地医療バス | 健康・福祉 | くらし | 古殿町",
+          "updated": "",
+          "checked": "2026-12-04"
         }
       ],
-      "flag": "福祉バスの料金・対象条件・現在の運行と申込方法は町社会福祉協議会又は健康福祉課へ確認してください。"
+      "flag": "社協の福祉バスと町のへき地医療バスの案内を確認。料金・申込と運行の関係は社協または町健康管理センター（0247-53-4038）へ確認。"
     },
     {
       "slug": "miharu",
@@ -1593,13 +1605,15 @@
           "fare": "1乗車無料。",
           "routes": "町生活福祉バス法正尻・七ツ森・赤枝コース。上り1便は小中学生専用の学童便で高齢者は乗車不可。",
           "apply": "高齢者の無料利用に必要な年齢確認書類・事前手続きは行政経営課0242-74-1211へ確認。",
-          "notes": [],
+          "notes": [
+            "3コースの上り1便は小中学生専用です。"
+          ],
           "sources": [
             {
               "url": "https://www.town.bandai.fukushima.jp/site/kurashi-kankyo/11_bus.html",
               "label": "町・生活福祉バス",
               "updated": "2026-01-09",
-              "checked": "2026-10-07"
+              "checked": "2026-12-04"
             }
           ],
           "current": "needs_confirmation"
@@ -1610,13 +1624,13 @@
           "url": "https://www.town.bandai.fukushima.jp/site/kurashi-kankyo/11_bus.html",
           "label": "町・生活福祉バス",
           "updated": "2026-01-09",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
         },
         {
           "url": "https://www.town.bandai.fukushima.jp/site/kurashi-kankyo/bandai-koukyo-koutuuondemand.html",
           "label": "町・オンデマンド乗合タクシー",
           "updated": "2026-04-30",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
         }
       ],
       "flag": "生活福祉バスの居住地条件と年齢確認方法は行政経営課へ確認してください。オンデマンド交通は町の現行本文がタクシーと明記しています。"
@@ -1669,10 +1683,10 @@
           "url": "https://www.town.aizubange.fukushima.jp/soshiki/26/15047.html",
           "label": "町・自主返納支援",
           "updated": "2023-06-21",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
         }
       ],
-      "flag": "2023年の町案内と県令和8年一覧はタクシー助成です。バス向け制度の有無は町の交通担当へ確認してください。"
+      "flag": "町案内で町内の指定タクシー会社2社を確認。バス助成は総務課危機管理班（0242-84-1533）へ確認。"
     },
     {
       "slug": "yugawa",
@@ -1973,13 +1987,19 @@
           "url": "https://www.town.aizumisato.fukushima.jp/soshiki/1008/7/5/517.html",
           "label": "町・返納制度",
           "updated": "2024-01-29",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
         },
         {
           "url": "https://www.town.aizumisato.fukushima.jp/soshiki/1002/8/7/884.html",
           "label": "町・高齢者福祉",
           "updated": "2026-08-20",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
+        },
+        {
+          "url": "https://www.town.aizumisato.fukushima.jp/soshiki/1006/7/12/1/431.html",
+          "label": "デマンド交通（美里あいあいタクシー）をご利用ください／会津美里町",
+          "updated": "2026-04-02",
+          "checked": "2026-12-04"
         }
       ],
       "flag": "返納の案内は2024年更新です。高齢者向けバス制度の有無は総務課0242-55-1119へ確認してください。"
@@ -2198,16 +2218,22 @@
           "url": "https://www.town.fukushima-futaba.lg.jp/10966.htm",
           "label": "町・路線バス",
           "updated": "2026-03-30",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
         },
         {
           "url": "https://www.town.fukushima-futaba.lg.jp/2552.htm",
           "label": "町・健康福祉課",
           "updated": "",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
+        },
+        {
+          "url": "https://www.town.fukushima-futaba.lg.jp/3987.htm",
+          "label": "各種割引・減免| 双葉町公式ホームページ",
+          "updated": "",
+          "checked": "2026-12-04"
         }
       ],
-      "flag": "制度の有無は健康福祉課0240-33-0131へ確認してください。"
+      "flag": "町路線バス案内の一般運賃と障がい者向け割引案内を確認。高齢者・返納者向けの制度は健康福祉課（0240-33-0131）へ確認。"
     },
     {
       "slug": "namie",

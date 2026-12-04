@@ -42,6 +42,6 @@ const normalize=text=>text.normalize('NFKC').toLowerCase().replace(/[ァ-ヶ]/g,
   assert.ok(!JSON.stringify(events).includes('PRIVATE_'),pid+' no query/input telemetry');
   pages++;records+=counts.return+counts.bus+counts.taxi;dom.window.close();
  }
- assert.equal(pages,47);assert.equal(records,6044); // 狭山市・宗像市の2件と今回の射水市4択支援を含む。
- console.log('PASS: 47 generated prefectures / 6,044 records; local labels, all categories, multiple names, region AND, empty/reset, correct detail paths, unique IDs and tracking without input');
+ assert.equal(pages,47);assert.equal(records,6045); // 遠賀町の70歳以上向けコミュニティバス運賃を含む。
+ console.log('PASS: 47 generated prefectures / 6,045 records; local labels, all categories, multiple names, region AND, empty/reset, correct detail paths, unique IDs and tracking without input');
 })().catch(error=>{console.error(error);process.exit(1)});

@@ -545,25 +545,27 @@
           "fare": "1乗車につき100円助成。券を乗車時に提出し残りの運賃は本人負担。",
           "routes": "町コミュニティバス「マリンクス」。",
           "apply": "オンライン又は郵送申請。やむを得ない場合は同居家族等の代理可。有効期限は交付年度末（令和8年度は令和9年3月31日）。",
-          "notes": [],
+          "notes": [
+            "助成券の有効期限は交付年度末。4月の混合券はタクシー6枚とマリンクス30枚。"
+          ],
           "sources": [
             {
               "url": "https://www.town.shingu.fukuoka.jp/iryo_kenko_fukushi/korei_kaigo/2/8157.html",
               "label": "令和8年度新宮町高齢者移動支援事業／新宮町",
               "updated": "2026-07-14",
-              "checked": "2026-10-07"
+              "checked": "2026-12-04"
             },
             {
               "url": "https://www.town.shingu.fukuoka.jp/section/reiki_int/reiki_honbun/q031RG00001198.html",
               "label": "高齢者移動支援助成券規則（令和8年4月1日施行）",
               "updated": "",
-              "checked": "2026-10-07"
+              "checked": "2026-12-04"
             },
             {
               "url": "https://www.town.shingu.fukuoka.jp/material/files/group/6/20260127-2.pdf",
               "label": "高齢者移動支援・令和8年1月30日Q&A",
               "updated": "",
-              "checked": "2026-10-07"
+              "checked": "2026-12-04"
             }
           ],
           "current": "document_checked"
@@ -583,7 +585,13 @@
               "url": "https://www.town.shingu.fukuoka.jp/soshiki/chiiki_kyodo/1/1_1/1840.html",
               "label": "運転免許証を自主返納した満70歳以上の人を支援します／新宮町",
               "updated": "2025-09-11",
-              "checked": "2026-10-07"
+              "checked": "2026-12-04"
+            },
+            {
+              "url": "https://www.pref.fukuoka.lg.jp/uploaded/attachment/279199.pdf",
+              "label": "福岡県の運転免許自主返納支援一覧（令和8年4月）",
+              "updated": "",
+              "checked": "2026-12-04"
             }
           ],
           "current": "needs_confirmation"
@@ -594,25 +602,31 @@
           "url": "https://www.town.shingu.fukuoka.jp/iryo_kenko_fukushi/korei_kaigo/2/8157.html",
           "label": "令和8年度新宮町高齢者移動支援事業／新宮町",
           "updated": "2026-07-14",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
         },
         {
           "url": "https://www.town.shingu.fukuoka.jp/section/reiki_int/reiki_honbun/q031RG00001198.html",
           "label": "高齢者移動支援助成券規則（令和8年4月1日施行）",
           "updated": "",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
         },
         {
           "url": "https://www.town.shingu.fukuoka.jp/material/files/group/6/20260127-2.pdf",
           "label": "高齢者移動支援・令和8年1月30日Q&A",
           "updated": "",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
         },
         {
           "url": "https://www.town.shingu.fukuoka.jp/soshiki/chiiki_kyodo/1/1_1/1840.html",
           "label": "運転免許証を自主返納した満70歳以上の人を支援します／新宮町",
           "updated": "2025-09-11",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
+        },
+        {
+          "url": "https://www.pref.fukuoka.lg.jp/uploaded/attachment/279199.pdf",
+          "label": "福岡県の運転免許自主返納支援一覧（令和8年4月）",
+          "updated": "",
+          "checked": "2026-12-04"
         }
       ],
       "flag": "通常枠は令和8年度案内と改正規則で確認。Q&A・規則の更新日は記載なし、返納案内は1年以上前です。通常枠は健康福祉課（092-710-8286）、返納枠の現在の条件・運賃は地域協働課（092-963-1734）へ確認してください。"
@@ -776,13 +790,19 @@
               "url": "https://www.town.sasaguri.fukuoka.jp/soshiki/somu/3/5855.html",
               "label": "高齢者運転免許証自主返納支援事業について／篠栗町",
               "updated": "",
-              "checked": "2026-10-31"
+              "checked": "2026-12-04"
             },
             {
               "url": "https://www.jrkyushu.co.jp/sugoca/use/index.html",
               "label": "JR九州・SUGOCAの利用案内",
               "updated": "",
-              "checked": "2026-10-31"
+              "checked": "2026-12-04"
+            },
+            {
+              "url": "https://www.pref.fukuoka.lg.jp/uploaded/attachment/279199.pdf",
+              "label": "福岡県の運転免許自主返納支援一覧（令和8年4月）",
+              "updated": "",
+              "checked": "2026-12-04"
             }
           ],
           "current": "needs_confirmation",
@@ -794,13 +814,25 @@
           "url": "https://www.town.sasaguri.fukuoka.jp/soshiki/somu/3/5855.html",
           "label": "高齢者運転免許証自主返納支援事業について／篠栗町",
           "updated": "",
-          "checked": "2026-10-31"
+          "checked": "2026-12-04"
         },
         {
           "url": "https://www.jrkyushu.co.jp/sugoca/use/index.html",
           "label": "JR九州・SUGOCAの利用案内",
           "updated": "",
-          "checked": "2026-10-31"
+          "checked": "2026-12-04"
+        },
+        {
+          "url": "https://www.pref.fukuoka.lg.jp/uploaded/attachment/279199.pdf",
+          "label": "福岡県の運転免許自主返納支援一覧（令和8年4月）",
+          "updated": "",
+          "checked": "2026-12-04"
+        },
+        {
+          "url": "https://www.town.sasaguri.fukuoka.jp/soshiki/kenko/1_3/1468.html",
+          "label": "オアシス篠栗巡回バス／篠栗町",
+          "updated": "",
+          "checked": "2026-12-04"
         }
       ],
       "flag": "町・JR九州の案内は更新日の表示がありません。SUGOCA5千円分の預り金と運賃利用可能額、現行受付は総務課消防防災係（092-947-1113）へ確認してください。"
@@ -826,7 +858,13 @@
               "url": "https://www.town.shime.lg.jp/soshiki/8/shimematikoureishajishuhennousien20250401.html",
               "label": "高齢者運転免許証自主返納支援を行っています - 志免町ホームページ",
               "updated": "2025-04-01",
-              "checked": "2026-10-07"
+              "checked": "2026-12-04"
+            },
+            {
+              "url": "https://www.pref.fukuoka.lg.jp/uploaded/attachment/279199.pdf",
+              "label": "福岡県の運転免許自主返納支援一覧（令和8年4月）",
+              "updated": "",
+              "checked": "2026-12-04"
             }
           ],
           "current": "needs_confirmation"
@@ -837,7 +875,13 @@
           "url": "https://www.town.shime.lg.jp/soshiki/8/shimematikoureishajishuhennousien20250401.html",
           "label": "高齢者運転免許証自主返納支援を行っています - 志免町ホームページ",
           "updated": "2025-04-01",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
+        },
+        {
+          "url": "https://www.pref.fukuoka.lg.jp/uploaded/attachment/279199.pdf",
+          "label": "福岡県の運転免許自主返納支援一覧（令和8年4月）",
+          "updated": "",
+          "checked": "2026-12-04"
         }
       ],
       "flag": "支援案内は1年以上前です。現在の支援条件、対象路線と運賃は生活安全課安全安心係（092-935-1181）へ確認してください。"
@@ -863,7 +907,7 @@
               "url": "https://www.town.sue.fukuoka.jp/soshiki/chiikikomyunityka_1/kokyokotu/komibas/qa.html",
               "label": "コミュニティバスQ&A／須恵町",
               "updated": "2026-04-28",
-              "checked": "2026-10-07"
+              "checked": "2026-12-04"
             }
           ],
           "current": "needs_confirmation"
@@ -876,14 +920,20 @@
           "benefit": "対象年齢内で毎年度、nimoca2万円分を2枚（計4万円）。各枚は利用19,500円＋預り金500円で、利用額合計39,000円。",
           "fare": "西鉄バスIC乗車カードで運賃を支払い。具体的対象路線の運賃は本文記載なし。",
           "routes": "西鉄バスIC乗車カード。具体的対象路線は支援本文に記載なし。",
-          "apply": "初回は返納日から6か月以内、以後毎年度申請。地域コミュニティ課へ申請書兼受領書・取消通知書・返納免許。代理は委任状と代理の顔写真付きID、初回は本人穴あき免許と取消通知書も必要。本人顔写真付きIDは不要。審査後郵送。",
+          "apply": "返納日から6か月以内に地域コミュニティ課窓口で申請。対象年齢内は毎年度申請。審査後に郵送。",
           "notes": [],
           "sources": [
             {
               "url": "https://www.town.sue.fukuoka.jp/soshiki/chiikikomyunityka_1/6543.html",
               "label": "高齢者運転免許証自主返納の支援について／須恵町",
               "updated": "2026-10-05",
-              "checked": "2026-10-07"
+              "checked": "2026-12-04"
+            },
+            {
+              "url": "https://www.pref.fukuoka.lg.jp/uploaded/attachment/279199.pdf",
+              "label": "福岡県の運転免許自主返納支援一覧（令和8年4月）",
+              "updated": "",
+              "checked": "2026-12-04"
             }
           ],
           "current": "needs_confirmation"
@@ -894,16 +944,22 @@
           "url": "https://www.town.sue.fukuoka.jp/soshiki/chiikikomyunityka_1/kokyokotu/komibas/qa.html",
           "label": "コミュニティバスQ&A／須恵町",
           "updated": "2026-04-28",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
         },
         {
           "url": "https://www.town.sue.fukuoka.jp/soshiki/chiikikomyunityka_1/6543.html",
           "label": "高齢者運転免許証自主返納の支援について／須恵町",
           "updated": "2026-10-05",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
+        },
+        {
+          "url": "https://www.pref.fukuoka.lg.jp/uploaded/attachment/279199.pdf",
+          "label": "福岡県の運転免許自主返納支援一覧（令和8年4月）",
+          "updated": "",
+          "checked": "2026-12-04"
         }
       ],
-      "flag": "無料枠の減免証交付は公共交通係（092-932-1151、内線312）へ、返納枠の具体的対象路線・運賃は生活安全係（同、内線314）へ確認してください。"
+      "flag": "2026年10月更新の返納案内と現行バスQ&Aを確認。IC利用路線・毎年度の受付は生活安全係（092-932-1151、内線314）へ確認。"
     },
     {
       "slug": "umi",
@@ -1297,13 +1353,25 @@
           "url": "https://vill.toho-info.com/60000/cat/post-726.html",
           "label": "高齢者運転免許証自主返納支援事業 | 東峰村役場ホームぺージ",
           "updated": "2024-04-01",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
         },
         {
           "url": "https://vill.toho-info.com/10000/11000/cat/791.html",
           "label": "乗合タクシー杷木便の通過時刻について〜令和8年4月1日より改訂〜 | 東峰村役場ホームぺージ",
           "updated": "2026-04-01",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
+        },
+        {
+          "url": "https://www.pref.fukuoka.lg.jp/uploaded/attachment/279199.pdf",
+          "label": "福岡県の運転免許自主返納支援一覧（令和8年4月）",
+          "updated": "",
+          "checked": "2026-12-04"
+        },
+        {
+          "url": "https://vill.toho-info.com/2025/09/25/553dd2abaf49265f2516ca5098dce7f4.pdf",
+          "label": "東峰村高齢者運転免許証自主返納支援事業実施要綱",
+          "updated": "",
+          "checked": "2026-12-04"
         }
       ],
       "flag": "返納案内は1年以上前、交通案内は更新日記載なしです。バス向けの独自支援は総務企画課（0946-72-2311）、交通はふるさと推進課（0946-72-2312）へ確認してください。"
@@ -1484,19 +1552,27 @@
           "fare": "コミュニティバス大人180円。異なる表示料金の券は不足額を現金払い。ICの預り金内訳は支援案内未記載。",
           "routes": "岡垣コミュニティバスふれあい。交通系ICカードの具体的対象路線は支援案内に記載なし。",
           "apply": "長寿あんしん課へ取消通知書と取消後免許又は身分証明書。",
-          "notes": [],
+          "notes": [
+            "町の運行案内では、中央公民館前の指定の乗り継ぎに乗継券を発行。"
+          ],
           "sources": [
             {
               "url": "https://www.town.okagaki.lg.jp/s012/020/030/180/20160603131716.html",
               "label": "高齢者の運転免許自主返納を支援します - 岡垣町",
               "updated": "2023-12-05",
-              "checked": "2026-10-07"
+              "checked": "2026-12-04"
             },
             {
               "url": "https://www.town.okagaki.lg.jp/s029/010/050/070/20150710093311.html",
               "label": "岡垣コミュニティバスふれあい - 岡垣町",
               "updated": "2026-03-11",
-              "checked": "2026-10-07"
+              "checked": "2026-12-04"
+            },
+            {
+              "url": "https://www.pref.fukuoka.lg.jp/uploaded/attachment/279199.pdf",
+              "label": "福岡県の運転免許自主返納支援一覧（令和8年4月）",
+              "updated": "",
+              "checked": "2026-12-04"
             }
           ],
           "current": "needs_confirmation"
@@ -1510,19 +1586,27 @@
           "fare": "コミュニティバス大人180円。異なる表示料金の券は不足額を現金払い。ICの預り金内訳は支援案内未記載。",
           "routes": "岡垣コミュニティバスふれあい。交通系ICカードの具体的対象路線は支援案内に記載なし。",
           "apply": "長寿あんしん課へ取消通知書と取消後免許又は身分証明書。認知症診断が分かる書類の写しも必要。",
-          "notes": [],
+          "notes": [
+            "町の運行案内では、中央公民館前の指定の乗り継ぎに乗継券を発行。"
+          ],
           "sources": [
             {
               "url": "https://www.town.okagaki.lg.jp/s012/020/030/180/20160603131716.html",
               "label": "高齢者の運転免許自主返納を支援します - 岡垣町",
               "updated": "2023-12-05",
-              "checked": "2026-10-07"
+              "checked": "2026-12-04"
             },
             {
               "url": "https://www.town.okagaki.lg.jp/s029/010/050/070/20150710093311.html",
               "label": "岡垣コミュニティバスふれあい - 岡垣町",
               "updated": "2026-03-11",
-              "checked": "2026-10-07"
+              "checked": "2026-12-04"
+            },
+            {
+              "url": "https://www.pref.fukuoka.lg.jp/uploaded/attachment/279199.pdf",
+              "label": "福岡県の運転免許自主返納支援一覧（令和8年4月）",
+              "updated": "",
+              "checked": "2026-12-04"
             }
           ],
           "current": "needs_confirmation"
@@ -1533,13 +1617,19 @@
           "url": "https://www.town.okagaki.lg.jp/s012/020/030/180/20160603131716.html",
           "label": "高齢者の運転免許自主返納を支援します - 岡垣町",
           "updated": "2023-12-05",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
         },
         {
           "url": "https://www.town.okagaki.lg.jp/s029/010/050/070/20150710093311.html",
           "label": "岡垣コミュニティバスふれあい - 岡垣町",
           "updated": "2026-03-11",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
+        },
+        {
+          "url": "https://www.pref.fukuoka.lg.jp/uploaded/attachment/279199.pdf",
+          "label": "福岡県の運転免許自主返納支援一覧（令和8年4月）",
+          "updated": "",
+          "checked": "2026-12-04"
         }
       ],
       "flag": "返納支援案内は1年以上前です。現在の条件とIC対象路線・内訳は長寿あんしん課長寿支援係（093-282-1211）へ確認してください。"
@@ -1672,15 +1762,35 @@
     {
       "slug": "onga",
       "name": "遠賀町",
-      "status": "henno",
-      "summary": "65歳以上の町内正式返納者へコミュニティバス50枚又はデマンドバス無料券30枚を択一交付。",
+      "status": "active",
+      "summary": "70歳以上はコミュニティバス1乗車100円。65歳以上の返納者には別に回数乗車券の交付。",
       "programs": [
+        {
+          "name": "コミュニティバス70歳以上運賃",
+          "kind": "discount",
+          "age_min": 70,
+          "eligibility": "70歳以上。乗車時の証明書提示の詳細は料金表に記載なし。",
+          "benefit": "一般200円に対し70歳以上は1乗車100円。通勤定期券は70歳以上半額。",
+          "fare": "1乗車100円。",
+          "routes": "遠賀町コミュニティバス。",
+          "apply": "定期券は役場都市計画課またはおんがみらいテラスで購入。",
+          "notes": [],
+          "sources": [
+            {
+              "url": "https://www.town.onga.lg.jp/soshiki/12/60552.html",
+              "label": "遠賀町コミュニティバス料金 - 遠賀町公式ホームページ",
+              "updated": "2025-06-13",
+              "checked": "2026-12-04"
+            }
+          ],
+          "current": "document_checked"
+        },
         {
           "name": "正式返納後のバス乗車券",
           "kind": "henno",
           "age_min": 65,
           "eligibility": "町内在住の65歳以上、免許自主返納から1年以内。",
-          "benefit": "1人1回、コミュニティバス回数乗車券50枚又はデマンドバス無料乗車券30枚のどちらか。",
+          "benefit": "町の事業ページはコミュニティバス回数券50枚を1回交付。町の福祉案内と県一覧はデマンドバス無料券も案内し、現在の選択可否は未確認。",
           "fare": "デマンド券は無料乗車券。コミュニティ券の差額・使用期限は支援案内に記載なし。",
           "routes": "遠賀町コミュニティバス、遠賀町デマンドバス。デマンドは町内在住の利用登録者対象。",
           "apply": "取消日から1年以内、都市計画課へ申請書・取消通知書又は運転経歴証明書・印鑑。デマンド乗車は登録後、乗車時間帯30分前まで電話又はスマートフォン予約。",
@@ -1690,25 +1800,31 @@
               "url": "https://www.town.onga.lg.jp/soshiki/12/1383.html",
               "label": "遠賀町コミュニティバス利用促進支援事業 - 遠賀町公式ホームページ",
               "updated": "2024-08-29",
-              "checked": "2026-10-07"
+              "checked": "2026-12-04"
             },
             {
               "url": "https://www.town.onga.lg.jp/uploaded/attachment/12145.pdf",
               "label": "遠賀町高齢者福祉サービス案内・印刷11ページ",
               "updated": "",
-              "checked": "2026-10-07"
+              "checked": "2026-12-04"
             },
             {
               "url": "https://www.town.onga.lg.jp/soshiki/12/64476.html",
               "label": "遠賀町デマンドバス - 遠賀町公式ホームページ",
               "updated": "2026-07-31",
-              "checked": "2026-10-07"
+              "checked": "2026-12-04"
             },
             {
               "url": "https://www.town.onga.lg.jp/soshiki/12/1382.html",
               "label": "遠賀町コミュニティバス - 遠賀町公式ホームページ",
               "updated": "2026-03-14",
-              "checked": "2026-10-07"
+              "checked": "2026-12-04"
+            },
+            {
+              "url": "https://www.pref.fukuoka.lg.jp/uploaded/attachment/279199.pdf",
+              "label": "福岡県の運転免許自主返納支援一覧（令和8年4月）",
+              "updated": "",
+              "checked": "2026-12-04"
             }
           ],
           "current": "needs_confirmation"
@@ -1719,28 +1835,40 @@
           "url": "https://www.town.onga.lg.jp/soshiki/12/1383.html",
           "label": "遠賀町コミュニティバス利用促進支援事業 - 遠賀町公式ホームページ",
           "updated": "2024-08-29",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
         },
         {
           "url": "https://www.town.onga.lg.jp/uploaded/attachment/12145.pdf",
           "label": "遠賀町高齢者福祉サービス案内・印刷11ページ",
           "updated": "",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
         },
         {
           "url": "https://www.town.onga.lg.jp/soshiki/12/64476.html",
           "label": "遠賀町デマンドバス - 遠賀町公式ホームページ",
           "updated": "2026-07-31",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
         },
         {
           "url": "https://www.town.onga.lg.jp/soshiki/12/1382.html",
           "label": "遠賀町コミュニティバス - 遠賀町公式ホームページ",
           "updated": "2026-03-14",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
+        },
+        {
+          "url": "https://www.pref.fukuoka.lg.jp/uploaded/attachment/279199.pdf",
+          "label": "福岡県の運転免許自主返納支援一覧（令和8年4月）",
+          "updated": "",
+          "checked": "2026-12-04"
+        },
+        {
+          "url": "https://www.town.onga.lg.jp/soshiki/12/60552.html",
+          "label": "遠賀町コミュニティバス料金 - 遠賀町公式ホームページ",
+          "updated": "2025-06-13",
+          "checked": "2026-12-04"
         }
       ],
-      "flag": "旧支援ページは1年以上前、福祉案内等の更新日は記載なしです。券の現在の期限・利用条件は都市計画課都市計画係（093-293-1317）へ確認してください。"
+      "flag": "町の支援事業ページと福祉案内で選べる券の記載が異なります。デマンドバス券の交付と券の有効期限は都市計画課（093-293-1317）へ確認。"
     },
     {
       "slug": "nakama",
@@ -1907,13 +2035,19 @@
           "url": "https://www.city.yukuhashi.fukuoka.jp/soshiki/23/1313.html",
           "label": "運転免許証返納をお考えの方へ - 行橋市ホームページ",
           "updated": "2022-08-12",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
         },
         {
           "url": "https://www.city.yukuhashi.fukuoka.jp/soshiki/18/1350.html",
           "label": "障害者手帳による各種交通の割引 - 行橋市ホームページ",
           "updated": "2023-02-20",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
+        },
+        {
+          "url": "https://www.city.yukuhashi.fukuoka.jp/soshiki/18/18585.html",
+          "label": "令和8年度　福祉タクシー料金助成 - 行橋市ホームページ",
+          "updated": "2026-03-01",
+          "checked": "2026-12-04"
         }
       ],
       "flag": "返納案内は1年以上前です。市独自の高齢者向けバス支援は都市政策課（市代表0930-25-1111）へ確認してください。"
@@ -2098,16 +2232,16 @@
       "slug": "yoshitomi",
       "name": "吉富町",
       "status": "active",
-      "summary": "70歳以上の正式返納・失効者へ巡回バス券等1万円分を択一支援。",
+      "summary": "70歳以上の返納・失効者への交通券支援。廃止された町内巡回バスの券が案内に残っており、現行の券種は未確認。",
       "programs": [
         {
           "name": "正式返納後のバス券支援",
           "kind": "henno",
           "age_min": 70,
           "eligibility": "満70歳以上。免許自主返納。返納から6か月以内。町内住所条件は本文に明記なし。",
-          "benefit": "1万円分を択一。バス用途は吉富町巡回バス乗車券又はコミュニティバス豊前・中津線乗車券。他にタクシー券も可。",
-          "fare": "券で支払い。券の期限・差額・具体的運賃は支援本文未記載。",
-          "routes": "吉富町巡回バス又はコミュニティバス豊前・中津線。",
+          "benefit": "町の支援案内では交通券等から1種類、1万円分。現行の交付券種は未確認。",
+          "fare": "現行の交付券種、利用期限と差額は未確認。",
+          "routes": "町の案内には豊前・中津線などの記載。町内巡回バスは2026年3月31日に廃止。",
           "apply": "返納から6か月以内に福祉保険課へ。必要書類は本文未記載。",
           "notes": [],
           "sources": [
@@ -2115,7 +2249,19 @@
               "url": "https://www.town.yoshitomi.lg.jp/gyosei/chosei/v995/y209/fukushi/r132/",
               "label": "運転免許証の自主返納を考えてみませんか？ | 福岡県築上郡 吉富町行政サイト",
               "updated": "2024-08-06",
-              "checked": "2026-10-07"
+              "checked": "2026-12-04"
+            },
+            {
+              "url": "https://www.pref.fukuoka.lg.jp/uploaded/attachment/279199.pdf",
+              "label": "福岡県の運転免許自主返納支援一覧（令和8年4月）",
+              "updated": "",
+              "checked": "2026-12-04"
+            },
+            {
+              "url": "https://www.town.yoshitomi.lg.jp/gyosei/chosei/v995/y209/jumin/w121/z978/",
+              "label": "時刻表・運賃表など | 福岡県築上郡 吉富町行政サイト",
+              "updated": "2026-09-17",
+              "checked": "2026-12-04"
             }
           ],
           "current": "needs_confirmation"
@@ -2125,9 +2271,9 @@
           "kind": "voucher",
           "age_min": 70,
           "eligibility": "満70歳以上。免許更新を受けず失効。失効から6か月以内。町内住所条件は本文に明記なし。",
-          "benefit": "1万円分を択一。バス用途は吉富町巡回バス乗車券又はコミュニティバス豊前・中津線乗車券。他にタクシー券も可。",
-          "fare": "券で支払い。券の期限・差額・具体的運賃は支援本文未記載。",
-          "routes": "吉富町巡回バス又はコミュニティバス豊前・中津線。",
+          "benefit": "町の支援案内では交通券等から1種類、1万円分。現行の交付券種は未確認。",
+          "fare": "現行の交付券種、利用期限と差額は未確認。",
+          "routes": "町の案内には豊前・中津線などの記載。町内巡回バスは2026年3月31日に廃止。",
           "apply": "失効から6か月以内に福祉保険課へ。必要書類は本文未記載。",
           "notes": [],
           "sources": [
@@ -2135,7 +2281,19 @@
               "url": "https://www.town.yoshitomi.lg.jp/gyosei/chosei/v995/y209/fukushi/r132/",
               "label": "運転免許証の自主返納を考えてみませんか？ | 福岡県築上郡 吉富町行政サイト",
               "updated": "2024-08-06",
-              "checked": "2026-10-07"
+              "checked": "2026-12-04"
+            },
+            {
+              "url": "https://www.pref.fukuoka.lg.jp/uploaded/attachment/279199.pdf",
+              "label": "福岡県の運転免許自主返納支援一覧（令和8年4月）",
+              "updated": "",
+              "checked": "2026-12-04"
+            },
+            {
+              "url": "https://www.town.yoshitomi.lg.jp/gyosei/chosei/v995/y209/jumin/w121/z978/",
+              "label": "時刻表・運賃表など | 福岡県築上郡 吉富町行政サイト",
+              "updated": "2026-09-17",
+              "checked": "2026-12-04"
             }
           ],
           "current": "needs_confirmation"
@@ -2146,10 +2304,22 @@
           "url": "https://www.town.yoshitomi.lg.jp/gyosei/chosei/v995/y209/fukushi/r132/",
           "label": "運転免許証の自主返納を考えてみませんか？ | 福岡県築上郡 吉富町行政サイト",
           "updated": "2024-08-06",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
+        },
+        {
+          "url": "https://www.pref.fukuoka.lg.jp/uploaded/attachment/279199.pdf",
+          "label": "福岡県の運転免許自主返納支援一覧（令和8年4月）",
+          "updated": "",
+          "checked": "2026-12-04"
+        },
+        {
+          "url": "https://www.town.yoshitomi.lg.jp/gyosei/chosei/v995/y209/jumin/w121/z978/",
+          "label": "時刻表・運賃表など | 福岡県築上郡 吉富町行政サイト",
+          "updated": "2026-09-17",
+          "checked": "2026-12-04"
         }
       ],
-      "flag": "案内は1年以上前です。現在の住所条件、申請書類、券の期限・差額と運賃は福祉保険課（0979-24-1123）へ確認してください。"
+      "flag": "町内巡回バスは2026年3月31日に廃止。現在選べる券種は福祉保険課（0979-24-1123）へ確認。"
     },
     {
       "slug": "koge",
@@ -2222,7 +2392,13 @@
               "url": "https://www.town.tachiarai.fukuoka.jp/kiji003268/index.html",
               "label": "運転免許の自主返納等を行う高齢者の方を支援します / 大刀洗町公式サイト",
               "updated": "2026-04-01",
-              "checked": "2026-10-07"
+              "checked": "2026-12-04"
+            },
+            {
+              "url": "https://www.pref.fukuoka.lg.jp/uploaded/attachment/279199.pdf",
+              "label": "福岡県の運転免許自主返納支援一覧（令和8年4月）",
+              "updated": "",
+              "checked": "2026-12-04"
             }
           ],
           "current": "needs_confirmation"
@@ -2236,13 +2412,21 @@
           "fare": "ICで支払い。具体的対象路線・運賃は支援案内未記載。",
           "routes": "ICカード乗車券（西鉄nimoca）。具体的対象バス路線は支援本文未記載。",
           "apply": "期限切れ失効日から1年以内、役場1階総務課消防防災安全係へ申請書・運転免許経歴証明書・本人確認書類。証明書は警察署又は運転免許試験場で事前に交付申請（別途手数料）。代理は代理人の本人確認書類。郵送も可、審査約1か月後に簡易書留送付。",
-          "notes": [],
+          "notes": [
+            "失効時の提出書類には穴の開いた失効免許証または運転免許経歴証明書等を使用できます。"
+          ],
           "sources": [
             {
               "url": "https://www.town.tachiarai.fukuoka.jp/kiji003268/index.html",
               "label": "運転免許の自主返納等を行う高齢者の方を支援します / 大刀洗町公式サイト",
               "updated": "2026-04-01",
-              "checked": "2026-10-07"
+              "checked": "2026-12-04"
+            },
+            {
+              "url": "https://www.pref.fukuoka.lg.jp/uploaded/attachment/279199.pdf",
+              "label": "福岡県の運転免許自主返納支援一覧（令和8年4月）",
+              "updated": "",
+              "checked": "2026-12-04"
             }
           ],
           "current": "needs_confirmation"
@@ -2253,7 +2437,13 @@
           "url": "https://www.town.tachiarai.fukuoka.jp/kiji003268/index.html",
           "label": "運転免許の自主返納等を行う高齢者の方を支援します / 大刀洗町公式サイト",
           "updated": "2026-04-01",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
+        },
+        {
+          "url": "https://www.pref.fukuoka.lg.jp/uploaded/attachment/279199.pdf",
+          "label": "福岡県の運転免許自主返納支援一覧（令和8年4月）",
+          "updated": "",
+          "checked": "2026-12-04"
         }
       ],
       "flag": "ICの現在の利用路線・運賃と預り金内訳は総務課消防防災安全係（町代表0942-77-0101）へ確認してください。"
@@ -2363,16 +2553,24 @@
           "age_min": null,
           "eligibility": "運転経歴証明書、又は自主返納が分かる取消通知書、無効免許のいずれかを提示。購入本人のみ。年齢・住所条件の独立した明記なし。",
           "benefit": "300円券11枚綴りを返納者価格で購入：1冊2,400円、2冊4,600円、3冊6,700円。通常は各3,000円・5,800円・8,400円。",
-          "fare": "1人1回1枚まで利用。大人5km未満300円、5km以上500円、本庁便300円。差額は現金又は電子決済。",
+          "fare": "1人1乗車につき300円券1枚。運賃が300円を超える場合は利用する交通機関の決済方法で差額を支払う。",
           "routes": "AIオンデマンドバス「のるーと うきは」。市内民間タクシーにも利用可。バス運行は市平野部と朝倉市一部、山間部等は対象外。",
-          "apply": "返納割引購入は市役所企画政策課交通政策係で証明書を提示（現金・PayPay）。車内は通常大人1冊のみ。券の期限は購入年度末。乗車は初回登録後7日前～30分前に予約。",
-          "notes": [],
+          "apply": "市役所2階企画政策課、のるーと うきは車内、またはうきは市民センター2階浮羽市民係で購入。返納証明書類を提示。",
+          "notes": [
+            "購入者本人が購入年度末まで利用できます。"
+          ],
           "sources": [
             {
               "url": "https://www.city.ukiha.fukuoka.jp/kiji0038242/index.html",
               "label": "令和8年10月から「のるーと うきは」を一部見直して運行します / うきは市",
               "updated": "2026-10-01",
-              "checked": "2026-10-07"
+              "checked": "2026-12-04"
+            },
+            {
+              "url": "https://www.city.ukiha.fukuoka.jp/kiji0038835/index.html",
+              "label": "のるタクチケット（のるーとうきは　タクシー共通回数券）について / うきは市",
+              "updated": "2026-10-22",
+              "checked": "2026-12-04"
             }
           ],
           "current": "needs_confirmation"
@@ -2383,7 +2581,19 @@
           "url": "https://www.city.ukiha.fukuoka.jp/kiji0038242/index.html",
           "label": "令和8年10月から「のるーと うきは」を一部見直して運行します / うきは市",
           "updated": "2026-10-01",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
+        },
+        {
+          "url": "https://www.city.ukiha.fukuoka.jp/kiji0038835/index.html",
+          "label": "のるタクチケット（のるーとうきは　タクシー共通回数券）について / うきは市",
+          "updated": "2026-10-22",
+          "checked": "2026-12-04"
+        },
+        {
+          "url": "https://www.city.ukiha.fukuoka.jp/kiji0033269/",
+          "label": "うきはバスについて / うきは市",
+          "updated": "2026-08-31",
+          "checked": "2026-12-04"
         }
       ],
       "flag": "返納割引購入の年齢・住所条件に独立した明記はありません。企画政策課交通政策係（0943-73-9021）へ確認してください。"
@@ -2402,14 +2612,14 @@
           "benefit": "生活支援バス無料。",
           "fare": "無料。",
           "routes": "市内巡回の生活支援バス「おおかわ愛のりバス」。田口北島、川口小保、大野島、大川、三又、木室の6線。",
-          "apply": "電話予約不要、初利用は事前連絡。指定乗降場所で手を挙げる等の意思表示。各路線週3日、午前午後各1往復。",
+          "apply": "初めての利用は事前連絡。通常の電話予約は不要。乗降場所・曜日は各路線の時刻表で確認。",
           "notes": [],
           "sources": [
             {
               "url": "https://www.city.okawa.lg.jp/s016/020/010/160/010/20241018120448.html",
               "label": "おおかわ愛のりバス（生活支援バス） - 大川市",
               "updated": "2024-10-18",
-              "checked": "2026-10-07"
+              "checked": "2026-12-04"
             }
           ],
           "current": "needs_confirmation"
@@ -2420,13 +2630,19 @@
           "url": "https://www.city.okawa.lg.jp/s016/020/010/160/010/20241018120448.html",
           "label": "おおかわ愛のりバス（生活支援バス） - 大川市",
           "updated": "2024-10-18",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
         },
         {
           "url": "https://www.city.okawa.lg.jp/s016/020/010/160/060/20220328165045.html",
           "label": "高齢者免許証自主返納等支援事業 - 大川市",
           "updated": "2023-06-01",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
+        },
+        {
+          "url": "https://www.pref.fukuoka.lg.jp/uploaded/attachment/279199.pdf",
+          "label": "福岡県の運転免許自主返納支援一覧（令和8年4月）",
+          "updated": "",
+          "checked": "2026-12-04"
         }
       ],
       "flag": "各案内は1年以上前です。現在の対象・利用条件は健康課介護保険係（0944-85-5522）へ確認してください。"
@@ -2442,7 +2658,13 @@
           "url": "https://www.town.ooki.lg.jp/soshiki/somu/syoubou/2/koureisyakoutuuanzen/1491278601134.html",
           "label": "高齢者運転免許証自主返納支援助成事業／大木町",
           "updated": "",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
+        },
+        {
+          "url": "https://www.pref.fukuoka.lg.jp/uploaded/attachment/279199.pdf",
+          "label": "福岡県の運転免許自主返納支援一覧（令和8年4月）",
+          "updated": "",
+          "checked": "2026-12-04"
         }
       ],
       "flag": "案内の更新日は記載なしです。バス向けの独自支援は総務課消防防災係（0944-32-1035）へ確認してください。"
@@ -3378,17 +3600,29 @@
       "slug": "oto",
       "name": "大任町",
       "status": "unknown",
-      "summary": "町福祉バスの古い案内はありますが、現在の対象者・料金・申請を確認できませんでした。",
+      "summary": "大任町のコミュニティバスは一般運賃が無料。高齢者専用のバス助成は未確認。",
       "programs": [],
       "sources": [
         {
           "url": "https://www.town.oto.fukuoka.jp/kiji003167/3_167_15_1430736.pdf",
           "label": "広報おおとう2022年4月・福祉バス購入案内",
           "updated": "",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
+        },
+        {
+          "url": "https://www.town.oto.fukuoka.jp/list00332.html",
+          "label": "大任町社会福祉協議会 / 福岡県大任町公式ホームページ",
+          "updated": "",
+          "checked": "2026-12-04"
+        },
+        {
+          "url": "https://www.town.kawara.fukuoka.jp/s008/info/030/030/dai2ki_tagawakouiki.pdf",
+          "label": "第2期田川広域圏地域公共交通計画の運行状況一覧",
+          "updated": "",
+          "checked": "2026-12-04"
         }
       ],
-      "flag": "資料は2022年4月の広報です。現在の福祉バスの対象・料金・手続は福祉課福祉係（0947-63-3004）へ確認してください。"
+      "flag": "町が案内する社協ページで無料運行を確認。対象となる住民や運行時刻は路線ごとに大任町社会福祉協議会（0947-63-4828）へ確認。"
     },
     {
       "slug": "akamura",
