@@ -285,14 +285,15 @@
           "routes": "みずほバス全路線。",
           "apply": "申込書と身分証の写しを総合政策課又は市民窓口課へ、郵送・代理可。降車時カードを提示。058-327-4128。",
           "notes": [
-            "無期限。ただし免許再取得後は無効。"
+            "無期限。ただし免許再取得後は無効。",
+            "降車時提示、現金支払いのみ。再取得時は無効。"
           ],
           "sources": [
             {
               "url": "https://www.city.mizuho.lg.jp/13081.htm",
               "label": "みずほバスシルバーカードについて/瑞穂市",
               "updated": "2026-07-01",
-              "checked": "2026-10-06"
+              "checked": "2026-12-04"
             }
           ],
           "current": "document_checked"
@@ -306,13 +307,15 @@
           "fare": "100円→50円、現金のみ。他割引併用不可。",
           "routes": "みずほバス全路線。",
           "apply": "支払時に運転経歴証明書を提示。総合政策課058-327-4128。",
-          "notes": [],
+          "notes": [
+            "シルバーカード等の別の割引と併用不可。"
+          ],
           "sources": [
             {
               "url": "https://www.city.mizuho.lg.jp/6401.htm",
               "label": "運転免許証自主返納者への運賃割引制度について/瑞穂市",
               "updated": "2019-10-18",
-              "checked": "2026-10-06"
+              "checked": "2026-12-04"
             }
           ],
           "current": "needs_confirmation"
@@ -323,13 +326,13 @@
           "url": "https://www.city.mizuho.lg.jp/13081.htm",
           "label": "みずほバスシルバーカードについて/瑞穂市",
           "updated": "2026-07-01",
-          "checked": "2026-10-06"
+          "checked": "2026-12-04"
         },
         {
           "url": "https://www.city.mizuho.lg.jp/6401.htm",
           "label": "運転免許証自主返納者への運賃割引制度について/瑞穂市",
           "updated": "2019-10-18",
-          "checked": "2026-10-06"
+          "checked": "2026-12-04"
         }
       ],
       "flag": "返納割引の案内は2019年で1年以上前です。現行の返納運賃は総合政策課（058-327-4128）へ確認してください。"
@@ -345,9 +348,9 @@
           "kind": "reimbursement",
           "age_min": 75,
           "eligibility": "市内在住75歳以上で免許を持たない人。施設入所・入院中、同年度重度障がいタクシー助成受給等は対象外。同世帯75歳以上免許保有者がいると対象外だが本人自主返納の場合は除く。",
-          "benefit": "ICカードチャージ費用3,000円。タクシー券のみとの選択。",
+          "benefit": "タクシー券と併せて交通系ICカードチャージ費用3,000円。券は500円を月5枚、年間最大50枚。",
           "fare": "チャージしたカードで運賃を支払い。割引率は記載なし。",
-          "routes": "交通系ICカード対応の電車・バス。個別路線は記載なし。",
+          "routes": "交通系ICカード。市案内に個別対象路線の記載なし。",
           "apply": "オンライン・長寿支援課/根尾地域調整課窓口・郵送で申請。振込依頼書兼請求書、本人確認、申請前1か月から申請までのチャージ領収書等を提出。",
           "notes": [],
           "sources": [
@@ -355,13 +358,13 @@
               "url": "https://www.city.motosu.lg.jp/0000001717.html",
               "label": "外出支援に関する事業 | 本巣市",
               "updated": "2026-07-28",
-              "checked": "2026-10-06"
+              "checked": "2026-12-04"
             },
             {
               "url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3113/gikaiddayori90.pdf",
               "label": "本巣市議会だより第90号（2026年5月1日発行）",
               "updated": "",
-              "checked": "2026-10-06"
+              "checked": "2026-12-04"
             }
           ],
           "current": "needs_confirmation"
@@ -372,16 +375,16 @@
           "url": "https://www.city.motosu.lg.jp/0000001717.html",
           "label": "外出支援に関する事業 | 本巣市",
           "updated": "2026-07-28",
-          "checked": "2026-10-06"
+          "checked": "2026-12-04"
         },
         {
           "url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3113/gikaiddayori90.pdf",
           "label": "本巣市議会だより第90号（2026年5月1日発行）",
           "updated": "",
-          "checked": "2026-10-06"
+          "checked": "2026-12-04"
         }
       ],
-      "flag": "更新日不明又は1年以上前の資料を含みます。現行条件・未記載事項は長寿支援課（058-323-7754）へ確認してください。"
+      "flag": "令和8年度の外出支援を市案内で照合。ICカードの個別対象路線は長寿支援課（058-323-7754）へ確認。"
     },
     {
       "slug": "ginan",
@@ -473,19 +476,21 @@
           "fare": "1か月3,000円、3か月7,800円、6か月12,000円。",
           "routes": "笠松町公共施設巡回町民バス。",
           "apply": "役場・各交流センター・歴史未来館・福祉健康センター・福祉会館等で購入。オンライン申請も可。",
-          "notes": [],
+          "notes": [
+            "月途中に購入しても価格は同じ。利用月の前月から購入可。"
+          ],
           "sources": [
             {
               "url": "https://www.town.kasamatsu.gifu.jp/docs/2013022800051/",
               "label": "公共施設巡回町民バス | 笠松町",
               "updated": "",
-              "checked": "2026-10-06"
+              "checked": "2026-12-04"
             },
             {
               "url": "https://www.town.kasamatsu.gifu.jp/docs/2019112900021/",
               "label": "運転免許証自主返納者への支援事業 | 笠松町",
               "updated": "",
-              "checked": "2026-10-06"
+              "checked": "2026-12-04"
             }
           ],
           "current": "document_checked"
@@ -499,19 +504,27 @@
           "fare": "無料。",
           "routes": "笠松町公共施設巡回町民バス。",
           "apply": "運転経歴証明書交付日から1年以内に証明書を添えてオンライン又は建設課窓口で申請。",
-          "notes": [],
+          "notes": [
+            "令和8年4月の県一覧でも、運転経歴証明書を提示する1年間の免除を掲載。"
+          ],
           "sources": [
             {
               "url": "https://www.town.kasamatsu.gifu.jp/docs/2013022800051/",
               "label": "公共施設巡回町民バス | 笠松町",
               "updated": "",
-              "checked": "2026-10-06"
+              "checked": "2026-12-04"
             },
             {
               "url": "https://www.town.kasamatsu.gifu.jp/docs/2019112900021/",
               "label": "運転免許証自主返納者への支援事業 | 笠松町",
               "updated": "",
-              "checked": "2026-10-06"
+              "checked": "2026-12-04"
+            },
+            {
+              "url": "https://www.pref.gifu.lg.jp/uploaded/attachment/491556.pdf",
+              "label": "岐阜県の市町村による自主返納支援一覧（令和8年4月）",
+              "updated": "2026-04-01",
+              "checked": "2026-12-04"
             }
           ],
           "current": "needs_confirmation"
@@ -522,13 +535,19 @@
           "url": "https://www.town.kasamatsu.gifu.jp/docs/2013022800051/",
           "label": "公共施設巡回町民バス | 笠松町",
           "updated": "",
-          "checked": "2026-10-06"
+          "checked": "2026-12-04"
         },
         {
           "url": "https://www.town.kasamatsu.gifu.jp/docs/2019112900021/",
           "label": "運転免許証自主返納者への支援事業 | 笠松町",
           "updated": "",
-          "checked": "2026-10-06"
+          "checked": "2026-12-04"
+        },
+        {
+          "url": "https://www.pref.gifu.lg.jp/uploaded/attachment/491556.pdf",
+          "label": "岐阜県の市町村による自主返納支援一覧（令和8年4月）",
+          "updated": "2026-04-01",
+          "checked": "2026-12-04"
         }
       ],
       "flag": "更新日不明又は1年以上前の資料を含みます。現行条件・未記載事項は企画DX課（058-388-1113）・建設課（058-388-1117）へ確認してください。"
@@ -548,13 +567,21 @@
           "fare": "1枚で1人1回乗車。",
           "routes": "一部路線を除く岐阜バス全路線、乗車・降車場所を問わない。",
           "apply": "本人確認書類又は取消免許、取消通知書等を政策財政課へ。代理は代理本人確認も必要。",
-          "notes": [],
+          "notes": [
+            "町の案内では本人確認書類と、返納を確認できる書類等を持参。"
+          ],
           "sources": [
             {
               "url": "https://www.town.kitagata.gifu.jp/soshiki/seisakuzaisei/1/14/1/398.html",
               "label": "運転免許証を自主返納された方への支援について／北方町",
               "updated": "2025-04-01",
-              "checked": "2026-10-06"
+              "checked": "2026-12-04"
+            },
+            {
+              "url": "https://www.pref.gifu.lg.jp/uploaded/attachment/491556.pdf",
+              "label": "岐阜県の市町村による自主返納支援一覧（令和8年4月）",
+              "updated": "2026-04-01",
+              "checked": "2026-12-04"
             }
           ],
           "current": "needs_confirmation"
@@ -565,7 +592,13 @@
           "url": "https://www.town.kitagata.gifu.jp/soshiki/seisakuzaisei/1/14/1/398.html",
           "label": "運転免許証を自主返納された方への支援について／北方町",
           "updated": "2025-04-01",
-          "checked": "2026-10-06"
+          "checked": "2026-12-04"
+        },
+        {
+          "url": "https://www.pref.gifu.lg.jp/uploaded/attachment/491556.pdf",
+          "label": "岐阜県の市町村による自主返納支援一覧（令和8年4月）",
+          "updated": "2026-04-01",
+          "checked": "2026-12-04"
         }
       ],
       "flag": "更新日不明又は1年以上前の資料を含みます。現行条件・未記載事項は政策財政課（058-322-9936）へ確認してください。"
@@ -887,24 +920,24 @@
           "benefit": "定期乗車券1年分。",
           "fare": "1年間無料。",
           "routes": "垂井町巡回バス。",
-          "apply": "詳細制度案内は取消日から3か月以内に取消通知書と返納免許の写しを企画調整課へと記載。2026年10月15日更新のバス案内では取消通知書交付日から3か月以内と表記が異なるため、期限の起算は同課へ確認。",
+          "apply": "詳細制度案内は取消日から3か月以内に取消通知書と返納免許の写しを企画調整課へと記載。2026年12月1日更新のバス案内では取消通知書交付日から3か月以内と表記が異なるため、期限の起算は同課へ確認。",
           "notes": [],
           "sources": [
             {
               "url": "https://www.town.tarui.lg.jp/page/1165.html",
               "label": "運転免許証の自主返納支援制度（巡回バスの1年定期券の交付） - 岐阜県垂井町公式ホームページ（企画調整課）",
               "updated": "2023-03-01",
-              "checked": "2026-10-31"
+              "checked": "2026-12-04"
             },
             {
               "url": "https://www.town.tarui.lg.jp/page/1529.html",
               "label": "垂井町巡回バス - 岐阜県垂井町公式ホームページ（企画調整課）",
-              "updated": "2026-10-15",
-              "checked": "2026-10-31"
+              "updated": "2026-12-01",
+              "checked": "2026-12-04"
             }
           ],
           "current": "needs_confirmation",
-          "checked": "2026-10-31"
+          "checked": "2026-12-04"
         }
       ],
       "sources": [
@@ -912,16 +945,16 @@
           "url": "https://www.town.tarui.lg.jp/page/1165.html",
           "label": "運転免許証の自主返納支援制度（巡回バスの1年定期券の交付） - 岐阜県垂井町公式ホームページ（企画調整課）",
           "updated": "2023-03-01",
-          "checked": "2026-10-31"
+          "checked": "2026-12-04"
         },
         {
           "url": "https://www.town.tarui.lg.jp/page/1529.html",
           "label": "垂井町巡回バス - 岐阜県垂井町公式ホームページ（企画調整課）",
-          "updated": "2026-10-15",
-          "checked": "2026-10-31"
+          "updated": "2026-12-01",
+          "checked": "2026-12-04"
         }
       ],
-      "flag": "2026年10月15日更新のバス案内でも1年無料定期を掲載。ただし申請期限の起算が、2023年詳細本文の返納日（取消日）と現行バス案内の取消通知書交付日で異なります。企画調整課（0584-22-1152内線221）へ確認してください。詳細本文は1年以上前です。"
+      "flag": "2026年12月1日更新のバス案内でも1年無料定期を掲載。ただし申請期限の起算が、2023年詳細本文の返納日（取消日）と現行バス案内の取消通知書交付日で異なります。企画調整課（0584-22-1152内線221）へ確認してください。詳細本文は1年以上前です。"
     },
     {
       "slug": "sekigahara",
@@ -934,16 +967,16 @@
           "url": "https://www.town.sekigahara.gifu.jp/item/6641.htm",
           "label": "高齢者の運転免許証自主返納を支援します。/関ケ原町",
           "updated": "2026-07-07",
-          "checked": "2026-10-06"
+          "checked": "2026-12-04"
         },
         {
           "url": "https://www.town.sekigahara.gifu.jp/4588.htm",
           "label": "関ケ原町ふれあいバス（巡回）の運行について/関ケ原町",
           "updated": "2026-07-21",
-          "checked": "2026-10-06"
+          "checked": "2026-12-04"
         }
       ],
-      "flag": "バス向けの高齢者支援の有無は企画政策課（0584-43-3052）へ確認してください。"
+      "flag": "町の返納支援はタクシー利用券。ふれあいバスの運行日は町案内に掲載。高齢者専用のバス助成は企画政策課（0584-43-3052）へ確認。"
     },
     {
       "slug": "godo",
@@ -1248,10 +1281,10 @@
           "url": "https://www.town.gifu-ikeda.lg.jp/0000002422.html",
           "label": "池田町タクシー利用助成事業 | 岐阜県揖斐郡池田町",
           "updated": "2023-10-01",
-          "checked": "2026-10-06"
+          "checked": "2026-12-04"
         }
       ],
-      "flag": "役場（0585-45-3111）で高齢者向けのバス支援を確認してください。"
+      "flag": "町のいけタクはタクシー運賃の助成。高齢者向けのバス助成は役場（0585-45-3111）へ確認。"
     },
     {
       "slug": "seki",
@@ -1343,30 +1376,36 @@
       "slug": "minokamo",
       "name": "美濃加茂市",
       "status": "henno",
-      "summary": "免許自主返納者が運転経歴証明書を提示すると、あい愛バスが無料です。",
+      "summary": "65歳以上の市民で免許を自主返納した方は、所定の証明書の提示であい愛バスが無料です。",
       "programs": [
         {
           "name": "あい愛バス返納者無料運賃",
           "kind": "henno",
           "age_min": 65,
-          "eligibility": "市内住民登録がある65歳以上の自主返納者（返納案内の条件）。運転経歴証明書の提示が必要。乗車料金案内の年齢・住所条件は記載なし。",
+          "eligibility": "65歳以上の市民で免許を自主返納し、運転経歴証明書を持つ方。",
           "benefit": "あい愛バス無料",
           "fare": "無料（一般1乗車100円）",
           "routes": "美濃加茂市コミュニティバス「あい愛バス」",
-          "apply": "乗車時に運転経歴証明書を提示。あい愛バス利用資格証明書も利用可",
+          "apply": "市案内では運転経歴証明書（マイナ免許証を除く）または市の無料利用資格証明書を提示。",
           "notes": [],
           "sources": [
             {
               "url": "https://www.city.minokamo.lg.jp/soshiki/22/2294.html",
               "label": "高齢の運転免許証自主返納者への支援補助について - 美濃加茂市公式ホームページ",
               "updated": "2023-12-27",
-              "checked": "2026-10-06"
+              "checked": "2026-12-04"
             },
             {
               "url": "https://www.city.minokamo.lg.jp/soshiki/2/1097.html",
               "label": "「あい愛バス」の乗車料金 - 美濃加茂市公式ホームページ",
               "updated": "2024-03-01",
-              "checked": "2026-10-06"
+              "checked": "2026-12-04"
+            },
+            {
+              "url": "https://www.city.minokamo.lg.jp/soshiki/2/1052.html",
+              "label": "「あい愛バス利用資格証明書（無料利用者用）」をご利用ください - 美濃加茂市公式ホームページ",
+              "updated": "2025-03-24",
+              "checked": "2026-12-04"
             }
           ],
           "current": "needs_confirmation"
@@ -1377,16 +1416,22 @@
           "url": "https://www.city.minokamo.lg.jp/soshiki/22/2294.html",
           "label": "高齢の運転免許証自主返納者への支援補助について - 美濃加茂市公式ホームページ",
           "updated": "2023-12-27",
-          "checked": "2026-10-06"
+          "checked": "2026-12-04"
         },
         {
           "url": "https://www.city.minokamo.lg.jp/soshiki/2/1097.html",
           "label": "「あい愛バス」の乗車料金 - 美濃加茂市公式ホームページ",
           "updated": "2024-03-01",
-          "checked": "2026-10-06"
+          "checked": "2026-12-04"
+        },
+        {
+          "url": "https://www.city.minokamo.lg.jp/soshiki/2/1052.html",
+          "label": "「あい愛バス利用資格証明書（無料利用者用）」をご利用ください - 美濃加茂市公式ホームページ",
+          "updated": "2025-03-24",
+          "checked": "2026-12-04"
         }
       ],
-      "flag": "2023年の返納案内は市民65歳以上、2024年の乗車料金案内は年齢・住所の限定を記載していません。まちづくり課（0574-25-2111、内線248・249）で現行対象を確認してください。"
+      "flag": "市の無料利用資格証明書案内で年齢・居住条件を照合。利用資格はまちづくり課（0574-25-2111 内線248・249）へ確認。"
     },
     {
       "slug": "kani",
@@ -1486,9 +1531,21 @@
           "label": "ほぎもんバス｜岐阜県坂祝町公式ウェブサイト",
           "updated": "",
           "checked": "2026-10-06"
+        },
+        {
+          "url": "https://reiki.town.sakahogi.gifu.jp/reiki_honbun/i361RG00000546.html",
+          "label": "坂祝町コミュニティバス運行要綱",
+          "updated": "2019-04-01",
+          "checked": "2026-12-04"
+        },
+        {
+          "url": "https://reiki.town.sakahogi.gifu.jp/reiki_honbun/i361RG00000774.html",
+          "label": "坂祝町デマンドタクシー運行要綱",
+          "updated": "",
+          "checked": "2026-12-04"
         }
       ],
-      "flag": "高齢者向けデマンド交通はタクシーです。福祉課（0574-66-2406）へ確認してください。"
+      "flag": "運行要綱は町内居住者を利用対象と規定。町時刻表は町外も無料と記載し、町外からの利用可否は企画課へ確認。高齢者専用のバス助成は未確認。"
     },
     {
       "slug": "tomika",
@@ -1501,10 +1558,10 @@
           "url": "https://www.town.tomika.gifu.jp/docs/502.html",
           "label": "高齢者運転免許証自主返納支援事業 -  富加町",
           "updated": "",
-          "checked": "2026-10-06"
+          "checked": "2026-12-04"
         }
       ],
-      "flag": "福祉保健課福祉係（0574-54-2183）へバス向け支援を確認してください。"
+      "flag": "町の返納・失効支援はタクシー券で、申請は返納日または失効日から1年以内。バス助成は福祉保健課（0574-54-2183）へ確認。"
     },
     {
       "slug": "kawabe",
@@ -1517,16 +1574,16 @@
           "url": "https://www.kawabe-gifu.jp/?page_id=49593",
           "label": "高齢者運転免許証自主返納等支援事業 – 川辺町ホームページ",
           "updated": "",
-          "checked": "2026-10-06"
+          "checked": "2026-12-04"
         },
         {
           "url": "https://www.kawabe-gifu.jp/?page_id=39273",
           "label": "川辺町福祉バス – 川辺町ホームページ",
           "updated": "",
-          "checked": "2026-10-06"
+          "checked": "2026-12-04"
         }
       ],
-      "flag": "返納等の支援はタクシー専用です。健康福祉課（0574-53-7216）へ確認してください。"
+      "flag": "福祉バスは町内3コースと美濃加茂コース。返納等支援はタクシー券で、バス助成は健康福祉課（0574-53-7216）へ確認。"
     },
     {
       "slug": "hichiso",
@@ -1539,16 +1596,22 @@
           "url": "https://www.hichiso.jp/top/life/%E5%8A%A9%E6%88%90%E3%83%BB%E8%A3%9C%E5%8A%A9/",
           "label": "助成・補助・貸出 | TOP | 七宗町公式ウエブサイト ( official site)",
           "updated": "",
-          "checked": "2026-10-06"
+          "checked": "2026-12-04"
         },
         {
           "url": "https://www.hichiso.jp/top/life/kurasi/ondemand/",
           "label": "デマンドバス | TOP | 七宗町公式ウエブサイト ( official site)",
           "updated": "",
-          "checked": "2026-10-06"
+          "checked": "2026-12-04"
+        },
+        {
+          "url": "https://www.pref.gifu.lg.jp/uploaded/attachment/491556.pdf",
+          "label": "岐阜県の市町村による自主返納支援一覧（令和8年4月）",
+          "updated": "2026-04-01",
+          "checked": "2026-12-04"
         }
       ],
-      "flag": "総務課行政係（0574-48-1111）で高齢者向けバス料金支援を確認してください。"
+      "flag": "町のデマンドバスは前日18時までに予約。高齢者専用の割引は総務課行政係（0574-48-1111）へ確認。"
     },
     {
       "slug": "yaotsu",
@@ -1564,14 +1627,20 @@
           "benefit": "やおまる、YAOバス・東鉄バス、指定タクシーの券から合計20,000円分",
           "fare": "券で支払い",
           "routes": "やおまる、YAOバス、東鉄バス",
-          "apply": "申請書・取消通知書または運転経歴証明書の写し・本人確認書類を防災安全室または各出張所へ",
+          "apply": "返納日から1年以内に取消通知書または運転経歴証明書の写しと本人確認書類を役場防災安全室または出張所へ。",
           "notes": [],
           "sources": [
             {
               "url": "https://www.town.yaotsu.lg.jp/7152.htm",
               "label": "運転免許証自主返納支援事業/八百津町",
               "updated": "2024-06-05",
-              "checked": "2026-10-06"
+              "checked": "2026-12-04"
+            },
+            {
+              "url": "https://www.pref.gifu.lg.jp/uploaded/attachment/491556.pdf",
+              "label": "岐阜県の市町村による自主返納支援一覧（令和8年4月）",
+              "updated": "2026-04-01",
+              "checked": "2026-12-04"
             }
           ],
           "current": "needs_confirmation"
@@ -1582,7 +1651,13 @@
           "url": "https://www.town.yaotsu.lg.jp/7152.htm",
           "label": "運転免許証自主返納支援事業/八百津町",
           "updated": "2024-06-05",
-          "checked": "2026-10-06"
+          "checked": "2026-12-04"
+        },
+        {
+          "url": "https://www.pref.gifu.lg.jp/uploaded/attachment/491556.pdf",
+          "label": "岐阜県の市町村による自主返納支援一覧（令和8年4月）",
+          "updated": "2026-04-01",
+          "checked": "2026-12-04"
         }
       ],
       "flag": "重要条件は2024年更新です。県の令和8年一覧でも2万円支給を確認できますが、申請条件は防災安全室（0574-43-2111）で確認してください。"
@@ -1608,7 +1683,13 @@
               "url": "https://www.odekake-shirakawa.com/fare",
               "label": "運賃 | おでかけ しらかわ・ひがししらかわ",
               "updated": "",
-              "checked": "2026-10-06"
+              "checked": "2026-12-04"
+            },
+            {
+              "url": "https://www2.town.shirakawa.lg.jp/reiki_int/reiki_honbun/i366RG00000792.html",
+              "label": "白川町コミュニティバス条例",
+              "updated": "2026-10-01",
+              "checked": "2026-12-04"
             }
           ],
           "current": "needs_confirmation"
@@ -1628,7 +1709,13 @@
               "url": "https://www.odekake-shirakawa.com/fare",
               "label": "運賃 | おでかけ しらかわ・ひがししらかわ",
               "updated": "",
-              "checked": "2026-10-06"
+              "checked": "2026-12-04"
+            },
+            {
+              "url": "https://www2.town.shirakawa.lg.jp/reiki_int/reiki_honbun/i366RG00000792.html",
+              "label": "白川町コミュニティバス条例",
+              "updated": "2026-10-01",
+              "checked": "2026-12-04"
             }
           ],
           "current": "needs_confirmation"
@@ -1641,14 +1728,14 @@
           "benefit": "6か月定期券無料発行",
           "fare": "6か月無料",
           "routes": "白川町と東白川村の濃飛バス、予約制各地区バス、JR接続便",
-          "apply": "販売所で運転免許経歴証明書を提示。降車時に定期券を提示",
+          "apply": "乗車券の販売所で運転経歴証明書を提示。乗車時は降車の際に定期券を提示。",
           "notes": [],
           "sources": [
             {
               "url": "https://www.town.shirakawa.lg.jp/kurashi/douro/1003082/1003084/1003098.html",
               "label": "免許返納者への定期券無料発行について｜白川町公式ウェブサイト",
               "updated": "2025-09-08",
-              "checked": "2026-10-06"
+              "checked": "2026-12-04"
             }
           ],
           "current": "needs_confirmation"
@@ -1661,14 +1748,14 @@
           "benefit": "6か月定期券無料発行",
           "fare": "6か月無料",
           "routes": "白川町と東白川村の濃飛バス、予約制各地区バス、JR接続便",
-          "apply": "販売所で運転免許経歴証明書を提示。降車時に定期券を提示",
+          "apply": "乗車券の販売所で運転経歴証明書を提示。乗車時は降車の際に定期券を提示。",
           "notes": [],
           "sources": [
             {
               "url": "https://www.town.shirakawa.lg.jp/kurashi/douro/1003082/1003084/1003098.html",
               "label": "免許返納者への定期券無料発行について｜白川町公式ウェブサイト",
               "updated": "2025-09-08",
-              "checked": "2026-10-06"
+              "checked": "2026-12-04"
             }
           ],
           "current": "needs_confirmation"
@@ -1679,19 +1766,19 @@
           "url": "https://www.odekake-shirakawa.com/fare",
           "label": "運賃 | おでかけ しらかわ・ひがししらかわ",
           "updated": "",
-          "checked": "2026-10-06"
+          "checked": "2026-12-04"
         },
         {
           "url": "https://www2.town.shirakawa.lg.jp/reiki_int/reiki_honbun/i366RG00000792.html",
           "label": "白川町コミュニティバス条例",
-          "updated": "",
-          "checked": "2026-10-06"
+          "updated": "2026-10-01",
+          "checked": "2026-12-04"
         },
         {
           "url": "https://www.town.shirakawa.lg.jp/kurashi/douro/1003082/1003084/1003098.html",
           "label": "免許返納者への定期券無料発行について｜白川町公式ウェブサイト",
           "updated": "2025-09-08",
-          "checked": "2026-10-06"
+          "checked": "2026-12-04"
         }
       ],
       "flag": "運賃案内の更新日は未記載です。無料定期券は2025年9月更新です。共同交通予約窓口（0574-74-1001）へ現行条件を確認してください。"
@@ -1711,13 +1798,15 @@
           "fare": "1か月2,400円、3か月6,500円、6か月12,000円",
           "routes": "おでかけしらかわ・ひがししらかわの予約制バス、JR接続便、白川中央線、白川東白川線",
           "apply": "白川町役場、各地区ふれあいセンター、町民会館、バスセンター、東白川村役場、濃飛バス美濃白川管理所で購入",
-          "notes": [],
+          "notes": [
+            "共同運賃案内は更新日未記載。白川町の6か月無料定期券には白川町内の住民登録が必要。"
+          ],
           "sources": [
             {
               "url": "https://www.odekake-shirakawa.com/fare",
               "label": "運賃 | おでかけ しらかわ・ひがししらかわ",
               "updated": "",
-              "checked": "2026-10-06"
+              "checked": "2026-12-04"
             }
           ],
           "current": "needs_confirmation"
@@ -1731,13 +1820,15 @@
           "fare": "1か月2,400円、3か月6,500円、6か月12,000円",
           "routes": "おでかけしらかわ・ひがししらかわの予約制バス、JR接続便、白川中央線、白川東白川線",
           "apply": "白川町役場、各地区ふれあいセンター、町民会館、バスセンター、東白川村役場、濃飛バス美濃白川管理所で購入",
-          "notes": [],
+          "notes": [
+            "共同運賃案内は更新日未記載。白川町の6か月無料定期券には白川町内の住民登録が必要。"
+          ],
           "sources": [
             {
               "url": "https://www.odekake-shirakawa.com/fare",
               "label": "運賃 | おでかけ しらかわ・ひがししらかわ",
               "updated": "",
-              "checked": "2026-10-06"
+              "checked": "2026-12-04"
             }
           ],
           "current": "needs_confirmation"
@@ -1748,7 +1839,7 @@
           "url": "https://www.odekake-shirakawa.com/fare",
           "label": "運賃 | おでかけ しらかわ・ひがししらかわ",
           "updated": "",
-          "checked": "2026-10-06"
+          "checked": "2026-12-04"
         },
         {
           "url": "https://www.vill.higashishirakawa.gifu.jp/syoukai/access/",
@@ -1761,9 +1852,27 @@
           "label": "東白川つちのこバス | 公共交通 | くらしのガイド | 東白川村役場",
           "updated": "",
           "checked": "2026-10-06"
+        },
+        {
+          "url": "https://www.town.shirakawa.lg.jp/kurashi/douro/1003082/1003084/1003098.html",
+          "label": "免許返納者への定期券無料発行について｜白川町公式ウェブサイト",
+          "updated": "2025-09-08",
+          "checked": "2026-12-04"
+        },
+        {
+          "url": "https://www1.g-reiki.net/vill.higashishirakawa/reiki_honbun/i367RG00000782.html",
+          "label": "東白川村高齢者運転免許証自主返納支援事業実施要綱",
+          "updated": "2022-04-01",
+          "checked": "2026-12-04"
+        },
+        {
+          "url": "https://www.pref.gifu.lg.jp/uploaded/attachment/491556.pdf",
+          "label": "岐阜県の市町村による自主返納支援一覧（令和8年4月）",
+          "updated": "2026-04-01",
+          "checked": "2026-12-04"
         }
       ],
-      "flag": "運賃案内の更新日は未記載です。つちのこバスの全年齢無料運賃は高齢者助成として数えていません。共同交通予約窓口（0574-74-1001）へ現行条件を確認してください。"
+      "flag": "共同交通の運賃を確認。村案内はメンテナンス中。村の要綱にある濃飛バス回数券の現行交付は村民福祉課（0574-78-3111 内線160）へ確認。"
     },
     {
       "slug": "mitake",
@@ -1983,14 +2092,14 @@
           "benefit": "コミュニティバス、いこCar、東鉄バス、指定タクシーの券から1種類5,000円分",
           "fare": "券で支払い",
           "routes": "瑞浪市コミュニティバス・東濃鉄道バス（ほかデマンド交通等を選択可）",
-          "apply": "本人が申請書・取消通知書写しと顔写真付き本人確認書類を商工観光課へ。氏名住所変更時は確認書類も必要。",
+          "apply": "本人が商工観光課に申請書と取消通知書の写しを提出し、顔写真付き本人確認書類を持参。氏名・住所が異なる場合は変更確認書類も提出。",
           "notes": [],
           "sources": [
             {
               "url": "https://www.city.mizunami.lg.jp/kurashi/koutsu/1004598/1008206.html",
               "label": "瑞浪市高齢者運転免許証自主返納支援事業｜瑞浪市公式ホームページ",
               "updated": "2024-04-01",
-              "checked": "2026-10-06"
+              "checked": "2026-12-04"
             }
           ],
           "current": "needs_confirmation"
@@ -2001,13 +2110,13 @@
           "url": "https://www.city.mizunami.lg.jp/kurashi/koutsu/1004598/1008206.html",
           "label": "瑞浪市高齢者運転免許証自主返納支援事業｜瑞浪市公式ホームページ",
           "updated": "2024-04-01",
-          "checked": "2026-10-06"
+          "checked": "2026-12-04"
         },
         {
           "url": "https://www.city.mizunami.lg.jp/kurashi/koutsu/1004598/1001556.html",
           "label": "瑞浪市コミュニティバス｜瑞浪市公式ホームページ",
           "updated": "2026-09-09",
-          "checked": "2026-10-06"
+          "checked": "2026-12-04"
         }
       ],
       "flag": "重要条件は2024年更新です。申請先の商工観光課または危機管理課生活安全係（0572-68-9736）へ確認してください。"
@@ -2381,16 +2490,28 @@
           "url": "https://www.vill.shirakawa.lg.jp/1237.htm",
           "label": "白川村発着路線バス等時刻表について/白川郷 | 白川村役場",
           "updated": "2026-04-01",
-          "checked": "2026-10-06"
+          "checked": "2026-12-04"
         },
         {
           "url": "https://www.vill.shirakawa.lg.jp/2778.htm",
           "label": "展望台シャトルバスの運賃改定について（令和6年10月1日から）/白川郷 | 白川村役場",
           "updated": "2024-09-18",
-          "checked": "2026-10-06"
+          "checked": "2026-12-04"
+        },
+        {
+          "url": "https://www.vill.shirakawa.lg.jp/secure/1233/R8.4.1jikokuhyou.pdf",
+          "label": "白川村発着路線バス等時刻表（令和8年4月1日時点）",
+          "updated": "2026-04-01",
+          "checked": "2026-12-04"
+        },
+        {
+          "url": "https://www.pref.gifu.lg.jp/uploaded/attachment/491556.pdf",
+          "label": "岐阜県の市町村による自主返納支援一覧（令和8年4月）",
+          "updated": "2026-04-01",
+          "checked": "2026-12-04"
         }
       ],
-      "flag": "村の高齢者向けの福祉交通は別にあります。路線バス料金助成の有無は村役場（05769-6-1311）へ確認してください。"
+      "flag": "村の発着路線時刻表・展望台シャトル運賃を照合。高齢者専用の助成は観光振興課（05769-6-1311）へ確認。"
     }
   ],
   "common": {

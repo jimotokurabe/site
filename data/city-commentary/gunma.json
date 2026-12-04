@@ -96,5 +96,63 @@
         "location": "千代田町の広域路線バス運賃表と福祉タクシー案内"
       }
     ]
+  },
+  "gunma:fujioka": {
+    "status": "approved",
+    "checked": "2026-12-04",
+    "scope": "路線ごとの敬老割引と購入時に使う書類",
+    "paragraphs": [
+      {
+        "text": "藤岡市内在住で65歳以上の方は、めぐるんの三ツ木〜高山線・藤岡〜上平線とデマンドバス三波川線の回数券を2割引で購入できます。めぐるんの対象2路線では購入証明証を車内で提示し、三波川線では身分を証明するものを持って車内または鬼石タクシーで購入します。",
+        "sources": [
+          1,
+          2
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "高齢者バス利用割引",
+        "url": "https://www.city.fujioka.gunma.jp/soshiki/somubu/chiikianzen/2/1/946.html",
+        "location": "路線ごとの敬老割引と購入時に使う書類"
+      },
+      {
+        "label": "路線バス「めぐるん」",
+        "url": "https://www.city.fujioka.gunma.jp/kurashi_testuduki/kotsu/1/3227.html",
+        "location": "路線ごとの敬老割引と購入時に使う書類"
+      }
+    ]
+  },
+  "gunma:higashiagatsuma": {
+    "status": "approved",
+    "checked": "2026-12-04",
+    "scope": "返納支援の共通記載と路線内均一の普通運賃",
+    "paragraphs": [
+      {
+        "text": "東吾妻町では、返納時に65歳以上で町に住民登録がある方に、町内で使える金券1万円分とバス券を交付します。町内路線バスの普通運賃は、2025年4月から同じ路線内であれば1回200円です。",
+        "sources": [
+          1,
+          2,
+          3
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "運転免許証自主返納者支援について  | 東吾妻町",
+        "url": "https://www.town.higashiagatsuma.gunma.jp/www/contents/1669100645801/index.html",
+        "location": "返納支援の共通記載と路線内均一の普通運賃"
+      },
+      {
+        "label": "町内路線バス運賃の路線内200円均一化について（令和７年４月１日から） | 東吾妻町",
+        "url": "https://www.town.higashiagatsuma.gunma.jp/www/contents/1740449923994/index.html",
+        "location": "返納支援の共通記載と路線内均一の普通運賃"
+      },
+      {
+        "label": "高齢者の運転免許証自主返納サポート - 群馬県ホームページ(道路管理課)",
+        "url": "https://www.pref.gunma.jp/page/3211.html",
+        "location": "返納支援の共通記載と路線内均一の普通運賃"
+      }
+    ]
   }
 }
