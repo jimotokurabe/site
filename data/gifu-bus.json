@@ -397,20 +397,20 @@
           "benefit": "運賃無料。",
           "fare": "無料。",
           "routes": "岐南町コミュニティバス。",
-          "apply": "証又は無料パスを降車時提示。パスは本人確認書類を添えてくらし安全課窓口又は郵送で申請。",
+          "apply": "降車時に高齢者無料パスまたは発行済みの後期高齢者医療被保険者証を提示。無料パスはくらし安全課へ窓口・郵送で申請。",
           "notes": [],
           "sources": [
             {
               "url": "https://www.town.ginan.lg.jp/5286.htm",
               "label": "運賃・支払い方法/ 岐南町公式ホームページ ぎなんねっと",
               "updated": "",
-              "checked": "2026-10-06"
+              "checked": "2026-12-04"
             },
             {
               "url": "https://www.town.ginan.lg.jp/6057.htm",
               "label": "高齢者無料パス/ 岐南町公式ホームページ ぎなんねっと",
-              "updated": "",
-              "checked": "2026-10-06"
+              "updated": "2026-07-23",
+              "checked": "2026-12-04"
             }
           ],
           "current": "needs_confirmation"
@@ -430,13 +430,13 @@
               "url": "https://www.town.ginan.lg.jp/5286.htm",
               "label": "運賃・支払い方法/ 岐南町公式ホームページ ぎなんねっと",
               "updated": "",
-              "checked": "2026-10-06"
+              "checked": "2026-12-04"
             },
             {
               "url": "https://www.town.ginan.lg.jp/6057.htm",
               "label": "高齢者無料パス/ 岐南町公式ホームページ ぎなんねっと",
               "updated": "",
-              "checked": "2026-10-06"
+              "checked": "2026-12-04"
             }
           ],
           "current": "needs_confirmation"
@@ -447,13 +447,13 @@
           "url": "https://www.town.ginan.lg.jp/5286.htm",
           "label": "運賃・支払い方法/ 岐南町公式ホームページ ぎなんねっと",
           "updated": "",
-          "checked": "2026-10-06"
+          "checked": "2026-12-04"
         },
         {
           "url": "https://www.town.ginan.lg.jp/6057.htm",
           "label": "高齢者無料パス/ 岐南町公式ホームページ ぎなんねっと",
-          "updated": "",
-          "checked": "2026-10-06"
+          "updated": "2026-07-23",
+          "checked": "2026-12-04"
         }
       ],
       "flag": "更新日不明又は1年以上前の資料を含みます。現行条件・未記載事項はくらし安全課（058-247-1360）へ確認してください。"
@@ -959,14 +959,14 @@
           "benefit": "名阪近鉄バスセット乗車券5,000円分（100円25枚・50円40枚・10円50枚）。鉄道券/タクシー券との選択。",
           "fare": "券で運賃を支払い。",
           "routes": "名阪近鉄バス。",
-          "apply": "取消通知書写し・印鑑等を総務課へ。",
+          "apply": "返納日（取消日）から1年以内に役場総務課24番窓口で申請。",
           "notes": [],
           "sources": [
             {
               "url": "https://www.town.godo.gifu.jp/safety/safety19.html",
               "label": "運転免許証を自主返納される方へ | 岐阜県安八郡神戸町公式ホームページ",
               "updated": "",
-              "checked": "2026-10-06"
+              "checked": "2026-12-04"
             }
           ],
           "current": "needs_confirmation"
@@ -977,7 +977,7 @@
           "url": "https://www.town.godo.gifu.jp/safety/safety19.html",
           "label": "運転免許証を自主返納される方へ | 岐阜県安八郡神戸町公式ホームページ",
           "updated": "",
-          "checked": "2026-10-06"
+          "checked": "2026-12-04"
         }
       ],
       "flag": "更新日不明又は1年以上前の資料を含みます。現行条件・未記載事項は総務課地域安全係（0584-27-0171）へ確認してください。"
@@ -1069,7 +1069,7 @@
       "slug": "anpachi",
       "name": "安八町",
       "status": "active",
-      "summary": "アンビーバスは65歳以上と運転免許自主返納者の運賃が100円です。",
+      "summary": "アンビーバスは65歳以上の運賃100円。自主返納者の運賃は町と県の案内で異なります。",
       "programs": [
         {
           "name": "アンビーバス100円運賃（65歳以上）",
@@ -1086,7 +1086,7 @@
               "url": "https://www.town.anpachi.lg.jp/0000002339.html",
               "label": "安八町コミュニティバス（アンビーバス）について | 安八町",
               "updated": "2025-10-06",
-              "checked": "2026-10-06"
+              "checked": "2026-12-04"
             }
           ],
           "current": "needs_confirmation"
@@ -1096,8 +1096,8 @@
           "kind": "henno",
           "age_min": null,
           "eligibility": "自動車運転免許証自主返納者。年齢・住所・提示書類は記載なし。",
-          "benefit": "通常200円の運賃を100円に割引",
-          "fare": "1乗車100円",
+          "benefit": "町案内は1回100円、県一覧は町民が運転経歴証明書を提示すると無料。現在の適用条件は未確認。",
+          "fare": "自主返納者の実際の支払額は生活環境課に確認。",
           "routes": "安八町コミュニティバス（アンビーバス）",
           "apply": "必ず予約。電話0584-76-7878または利用登録後ネットで、乗車1時間前まで（8:30～9:30の乗車は前日まで）",
           "notes": [],
@@ -1106,7 +1106,13 @@
               "url": "https://www.town.anpachi.lg.jp/0000002339.html",
               "label": "安八町コミュニティバス（アンビーバス）について | 安八町",
               "updated": "2025-10-06",
-              "checked": "2026-10-06"
+              "checked": "2026-12-04"
+            },
+            {
+              "url": "https://www.pref.gifu.lg.jp/uploaded/attachment/491556.pdf",
+              "label": "岐阜県の市町村による自主返納支援一覧（令和8年4月）",
+              "updated": "2026-04-01",
+              "checked": "2026-12-04"
             }
           ],
           "current": "needs_confirmation"
@@ -1117,10 +1123,16 @@
           "url": "https://www.town.anpachi.lg.jp/0000002339.html",
           "label": "安八町コミュニティバス（アンビーバス）について | 安八町",
           "updated": "2025-10-06",
-          "checked": "2026-10-06"
+          "checked": "2026-12-04"
+        },
+        {
+          "url": "https://www.pref.gifu.lg.jp/uploaded/attachment/491556.pdf",
+          "label": "岐阜県の市町村による自主返納支援一覧（令和8年4月）",
+          "updated": "2026-04-01",
+          "checked": "2026-12-04"
         }
       ],
-      "flag": "市町村別の県一覧には返納者無料の記載がありますが、町の2025年10月6日更新案内では100円です。1年以上前の案内のため、生活環境課（0584-64-7105）で確認してください。"
+      "flag": "自主返納者は町案内で100円、県の令和8年4月一覧で条件付き無料。実際の適用条件は生活環境課（0584-64-7105）へ確認。"
     },
     {
       "slug": "ibigawa",
@@ -2015,13 +2027,15 @@
           "fare": "運賃に券を利用。おつりなし、100円未満端数は現金",
           "routes": "指定市内バス・いいじ里山バス・くしばす・よやくる号等。市域をまたぐ路線は市内乗車または降車。ワンコインパスポート購入にも利用可",
           "apply": "申請ハガキを高齢福祉課・各振興事務所へ、郵送またはウェブ申請。2027年3月1日期限（郵送当日消印有効）",
-          "notes": [],
+          "notes": [
+            "申請期限は2027年3月1日。郵送は当日消印有効。利用は同月31日まで。"
+          ],
           "sources": [
             {
               "url": "https://www.city.ena.lg.jp/soshikiichiran/iryofukushibu/koreifukushika/1/5/2/20052.html",
               "label": "令和8年度公共交通利用券（高齢者公共交通支援事業）／ようこそ恵那市へ｜恵那市公式ウェブサイト",
               "updated": "2026-05-21",
-              "checked": "2026-10-06"
+              "checked": "2026-12-04"
             }
           ],
           "current": "document_checked"
@@ -2041,7 +2055,7 @@
               "url": "https://www.city.ena.lg.jp/soshikiichiran/machizukurikikakubu/koutsuu/9/9698.html",
               "label": "えーなワンコインパスポート／ようこそ恵那市へ｜恵那市公式ウェブサイト",
               "updated": "2023-10-23",
-              "checked": "2026-10-06"
+              "checked": "2026-12-04"
             }
           ],
           "current": "needs_confirmation"
@@ -2061,7 +2075,7 @@
               "url": "https://www.city.ena.lg.jp/soshikiichiran/machizukurikikakubu/koutsuu/9/9698.html",
               "label": "えーなワンコインパスポート／ようこそ恵那市へ｜恵那市公式ウェブサイト",
               "updated": "2023-10-23",
-              "checked": "2026-10-06"
+              "checked": "2026-12-04"
             }
           ],
           "current": "needs_confirmation"
@@ -2072,13 +2086,13 @@
           "url": "https://www.city.ena.lg.jp/soshikiichiran/iryofukushibu/koreifukushika/1/5/2/20052.html",
           "label": "令和8年度公共交通利用券（高齢者公共交通支援事業）／ようこそ恵那市へ｜恵那市公式ウェブサイト",
           "updated": "2026-05-21",
-          "checked": "2026-10-06"
+          "checked": "2026-12-04"
         },
         {
           "url": "https://www.city.ena.lg.jp/soshikiichiran/machizukurikikakubu/koutsuu/9/9698.html",
           "label": "えーなワンコインパスポート／ようこそ恵那市へ｜恵那市公式ウェブサイト",
           "updated": "2023-10-23",
-          "checked": "2026-10-06"
+          "checked": "2026-12-04"
         }
       ],
       "flag": "ワンコインパスポートの重要条件は2023年更新です。交通政策課（0573-26-6808）へ確認してください。令和8年度公共交通利用券は2026年案内で確認済みです。"
