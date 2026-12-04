@@ -273,7 +273,9 @@ def supplements_body(a):
 def guide_body(g, common, checked, common_checked, pid):
     shared = '<p><a class="compact-action" href="../'+pid+'-menkyo-henno.html#return-procedure">県の案内で、返納窓口・受付時間・持ち物を確認 →</a></p>'
     if not g:
-        return '<p>免許の返納と、支援の申請は別の手続きです。利用したい支援の対象・期限・必要書類を先に確認してください。</p>'+shared
+        return ('<ol><li>利用したい支援の対象・期限を確認する。</li>'
+                '<li>返納窓口で免許を返納し、必要に応じて運転経歴証明書を申請する。</li>'
+                '<li>支援の窓口で、必要書類を添えて別に申請する。</li></ol>' + shared)
     primary={k:v for k,v in g.items() if k not in ('sources','stations','summary_links','links','mobility','title','description','facts','local_discounts','extras','extra','extra_title','extra_src')}
     body='<p>免許の返納と、支援制度の申請は別の手続きです。まず対象・期限を確認し、受付窓口で必要書類を確かめてください。</p>'+date_line(g,checked)+recursive(primary,checked)
     if g.get('stations'):
@@ -402,7 +404,8 @@ def render_generic(pid,c,d,a,prototype):
         municipal+='<h4>同じ支援のタクシーに関する補足</h4><p class="mini-note">返納特典と同じ支援の案内です。追加の給付ではありません。</p>'+recursive(t,a['taxi_checked'])+date_line(t,a['taxi_checked'])
     benefit+=card('市町村の返納支援',municipal,'return-record')
     if a['statewide'] or common.get('tokuten'):
-        benefit+=card(d['pref']['name']+'で共通の返納支援', '<p class="mini-note">利用できる店舗・事業者と対象条件を確認してください。市町村独自の給付とは別の案内です。</p>'+recursive(a['statewide'],a['common_checked'])+recursive(common.get('tokuten',{}),a['common_checked'])+date_line({},a['common_checked']), 'statewide')
+        from compact_city import statewide_summary
+        benefit+=card(d['pref']['name']+'で共通の返納支援', statewide_summary(a, pid), 'statewide')
     busbody=''
     if not b:busbody='<div class="unknown"><h3>バス支援の詳細は未掲載</h3><p>この道県の自治体別バス調査データは未収録です。支援制度の有無を示すものではありません。</p></div>'
     else:
@@ -416,7 +419,10 @@ def render_generic(pid,c,d,a,prototype):
                 related=''
                 if p.get('kind')=='henno' and c.get('k')!='notfound':related='<p class="mini-note">免許返納の支援と関連する可能性があります。別々の給付として数えず、対象制度・併用条件を窓口で確認してください。</p>'
                 busbody+=card(p['name'],related+bus_program(p,a['bus_checked']))
-        if a['bus_common']:busbody+=details(d['pref']['name']+'の共通のバス関連案内',recursive(a['bus_common'],a['bus_checked']))
+        if a['bus_common']:
+            busbody += '<p>' + link(f'../{pid}-bus.html#bus-scope', '都道府県共通のバス関連案内を確認 →') + '</p>'
+            busbody += recursive(a['bus_common'],a['bus_checked'])
+
     if not b:
         busbody+='<p class="mini-note">返納に伴う交通の割引は、'+link('#benefit','免許返納の特典')+'もご確認ください。'
         if a['accepted_supplements']:

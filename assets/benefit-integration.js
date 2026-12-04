@@ -3,7 +3,7 @@
   const panels = [...document.querySelectorAll('.integrated-panel')];
   const cards = [...document.querySelectorAll('[data-pick]')];
   const share = document.querySelector('#family [data-share-city]');
-  if (panels.length !== 4 || cards.length !== 4 || !share) return;
+  if (panels.length !== cards.length || !share) return;
   const canonical = document.querySelector('link[rel="canonical"]')?.href || location.href.split('#')[0];
   const storeKey = 'jimoto-benefit-selection:' + canonical;
   const valid = new Set(panels.map(panel => panel.id));
@@ -33,7 +33,7 @@
     let parent = target.parentElement;
     while (parent) { if (parent.tagName === 'DETAILS') parent.open = true; parent = parent.parentElement; }
   }
-  select(cards[0].dataset.pick);
+  if (cards.length) select(cards[0].dataset.pick);
   document.body.classList.add('integrated-enhanced');
   reveal(location.hash);
   document.addEventListener('click', event => {

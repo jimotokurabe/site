@@ -4,6 +4,7 @@ Shared procedures are generated once per prefecture. Municipal records stay on
 their own page; this module never transfers municipality-specific guide fields.
 """
 import copy
+import re
 from bs4 import BeautifulSoup
 from compact_records import RETURN_PRESENT, TAXI_PRESENT, BUS_PRESENT
 
@@ -55,6 +56,19 @@ def apply_compact_city(soup, pid, slug, adopted):
     # municipal taxi-grant record. Do not conflate the two kinds of assistance.
     if (pid, slug) == ('hyogo', 'kobe'):
         known['taxi'] = True
+    unlisted = {}
+    if (pid, slug) not in {('hyogo', 'kobe'), ('kanagawa', 'yokohama'), ('kagoshima', 'kagoshima')}:
+        if c.get('k') == 'notfound':
+            unlisted['return-record'] = '自治体独自の返納特典'
+        if not b or (b.get('status') == 'notfound' and not b.get('programs')):
+            unlisted['support'] = '自治体独自のバス助成'
+        if not t or t.get('k') == 'notfound' and t.get('guide_relation') != 'same':
+            unlisted['taxi'] = '自治体独自のタクシー助成'
+    if not adopted['mobility']:
+        unlisted['rides'] = '路線・予約交通の個別案内'
+    if 'return-record' in unlisted and not shared:
+        unlisted['benefit'] = unlisted.pop('return-record')
+
     intro = soup.select_one('.intro')
     if not intro:
         raise ValueError(f'Missing purpose navigation: {pid}:{slug}')
@@ -63,6 +77,9 @@ def apply_compact_city(soup, pid, slug, adopted):
     for li in list(overview.select(':scope > li')):
         link = li.a
         anchor = link['href'].lstrip('#')
+        if anchor in unlisted:
+            li.decompose()
+            continue
         if not known.get(anchor):
             for node in list(link.select('.condition, .value, .arrow')):
                 node.decompose()
@@ -91,22 +108,65 @@ def apply_compact_city(soup, pid, slug, adopted):
         overview.insert_before(highlights)
     if not overview.select('li'):
         overview.decompose()
-    intro.append(fragment('<p class="compact-note">掲載がない項目は、制度がないことを示すものではありません。</p>'))
-    if not adopted['mobility']:
-        rides = soup.select_one('#rides')
-        rides.clear()
-        rides.append(fragment('<h2>通院・買い物の交通</h2><p>この地域の個別路線・予約方法は、まだ掲載していません。</p>'))
-        rides['class'] = ['block', 'compact-status']
+    if unlisted:
+        summary = soup.new_tag('aside', id='unlisted-support', attrs={'class': 'compact-status'})
+        labels = '、'.join(unlisted.values())
+        summary.append(fragment('<h3>掲載状況</h3><p>' + labels + 'の掲載はありません。'
+                                '掲載がない項目は、制度がないことを示すものではありません。</p>'))
+        intro.append(summary)
+        evidence = soup.new_tag('details')
+        evidence.append(fragment('<summary>確認に使った資料・確認日・補足</summary>'))
+        for anchor, label in unlisted.items():
+            record = soup.select_one('#' + anchor)
+            if anchor == 'rides' or (anchor == 'support' and not b) or (anchor == 'taxi' and not t):
+                # Leave existing fragments at the visible status sentence.
+                for node in [record, *record.select('[id]')]:
+                    summary.insert(0, soup.new_tag('span', id=node['id'], attrs={'class': 'legacy-anchor'}))
+                record.decompose()
+                continue
+            record['class'] = ['unlisted-record']
+            heading = record.find(['h2', 'h3'])
+            if heading:
+                heading.name = 'h4'
+                heading.string = label
+            for row in list(record.select('.record-fields > div')):
+                label_node = row.find('dt', recursive=False)
+                if label_node and label_node.get_text(strip=True) == '掲載状況':
+                    row.decompose()
+            evidence.append(record.extract())
+        if len(evidence.contents) > 1:
+            summary.append(evidence)
     for anchor, present in known.items():
         if not present:
             section = soup.select_one('#' + anchor)
-            if section:
+            if section and not section.find_parent(id="unlisted-support"):
                 section['class'] = section.get('class', []) + ['compact-status']
     # Put verified prefectural benefits before an unverified municipal record.
     statewide = soup.select_one('article#statewide')
     municipal = soup.select_one('#return-record')
-    if statewide and municipal and c.get('k') in ('notfound', 'none', 'end'):
+    if statewide and municipal and statewide.parent is municipal.parent and c.get('k') in ('notfound', 'none', 'end'):
         municipal.insert_before(statewide.extract())
+
+
+def statewide_summary(adopted, pid):
+    from national_city import date_line, e, recursive
+    statewide = adopted['statewide']
+    benefit = adopted['common'].get('tokuten', {})
+    conditions = benefit.get('who')
+    if not conditions:
+        sentences = [sentence + '。' for paragraph in statewide.get('body', [])
+                     for sentence in paragraph.split('。') if sentence]
+        conditions = ''.join(sentence for sentence in sentences
+                             if re.search(r'[0-9０-９]+歳|提示|対象者|見せ|有効期限|同時申請', sentence))
+    checked = adopted['common_checked']
+    sources = {key: value for key, value in benefit.items()
+               if key in ('url', 'list_url', 'as_of', 'checked')}
+    official = {key: value for key, value in statewide.items()
+                if key in ('link_url', 'src_url', 'src_label', 'sources')}
+    return (('<p>' + e(conditions) + '</p>' if conditions else '')
+            + f'<p><a href="../{pid}-menkyo-henno.html#statewide">都道府県共通の特典一覧・利用条件を確認 →</a></p>'
+            + recursive(official, checked) + recursive(sources, checked)
+            + date_line({}, checked))
 
 
 def add_prefecture_procedures(out, prefs):
@@ -117,6 +177,16 @@ def add_prefecture_procedures(out, prefs):
         for old in soup.select('#return-procedure'):
             old.decompose()
         common = data.get('common', {})
+        benefit = common.get('tokuten')
+        if benefit:
+            statewide = soup.select_one('#statewide')
+            if statewide is None:
+                statewide = soup.new_tag('section', id='statewide', attrs={'class': 'compact-prefecture'})
+                statewide.append(fragment('<h2>都道府県共通の特典</h2>'))
+                soup.main.append(statewide)
+            statewide.append(fragment('<details><summary>対象条件・公式出典</summary>'
+                                      + recursive(benefit, common.get('checked') or data['checked'])
+                                      + '</details>'))
         record = {k: v for k, v in common.items() if k not in ('tokuten', 'checked')}
         checked = common.get('checked') or data['checked']
         content = recursive(record, checked)

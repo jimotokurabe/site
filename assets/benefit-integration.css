@@ -82,10 +82,10 @@
 .integrated-city .hero .eyebrow{margin:0 0 6px;font-size:.78rem}
 .integrated-city .hero p{font-size:.9rem;margin:8px 0;line-height:1.8}
 @media(max-width:680px){.integrated-city main>.hero{padding:18px 0 10px}.integrated-city .hero h1{font-size:1.4rem}.integrated-city .hero p{font-size:.82rem}}
-/* Keep a continuous four-choice grid even when only one category is documented. */
+/* Keep the status summary full width below the available choices. */
 @media(max-width:680px){
  .integrated-city .benefit-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
- .integrated-city .benefit-list>.section-head,.integrated-city .benefit-list>.compact-note{grid-column:1/-1}
+ .integrated-city .benefit-list>.section-head,.integrated-city .benefit-list>#unlisted-support{grid-column:1/-1}
  .integrated-city .benefit-list .compact-highlights,.integrated-city .benefit-list .overview,.integrated-city .benefit-list .overview>li{display:contents}
  .integrated-city .benefit-list .benefit-card{height:100%;box-sizing:border-box}
 }
@@ -107,3 +107,8 @@
 #selection-dialog #selection-close{margin-top:8px}
 @media(max-width:680px){.family-action-buttons{display:grid;grid-template-columns:minmax(0,1fr)}.family-actions{min-width:0}}
 @media print{.family-entry{display:none!important}}
+
+@media print {
+ .integrated-city .benefit-list:has(#unlisted-support){display:block!important}
+ .integrated-city .benefit-list:has(#unlisted-support)>:not(#unlisted-support){display:none!important}
+}
