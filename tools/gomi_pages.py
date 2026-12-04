@@ -135,7 +135,6 @@ def _service_html(service, source_map, checked, human_reviewed):
     source_numbers = {sid: i + 1 for i, sid in enumerate(used_ids)}
     source_keys = {sid: f'{service["id"]}--{sid}' for sid in used_ids}
     fact_html = {key: _field_html(key, fields.get(key, {'state':'not_stated','value':None,'source_ids':[]}), source_map, source_numbers, source_keys) for key in FIELD_ORDER}
-    facts = ''.join(fact_html.values())
     review_date = service.get('checked') or checked or '未記載'
     notes = ''
     if service.get('search_scope'):
@@ -145,8 +144,6 @@ def _service_html(service, source_map, checked, human_reviewed):
     banner = ''
     if evidence == 'searched_not_found':
         banner = '<p class="gomi-not-found"><strong>該当制度を確認できていません</strong><br>調べた公式情報では、粗大ごみを室内から運び出す支援を確認できていません。制度が存在しないと断定するものではありません。</p>'
-    elif evidence == 'official_listing':
-        banner = '<p class="gomi-evidence">公式案内をもとに整理しています。利用条件は窓口で確認してください。</p>'
     source_list = ''.join(
         f'<li id="source-{_e(source_keys[sid])}" data-source-id="{_e(source_keys[sid])}" data-checked="{_e(source_map[sid].get("checked") or "")}" data-updated="{_e(source_map[sid].get("source_updated") or "")}"><span>[{source_numbers[sid]}] {_e(source_map[sid].get("title") or sid)}</span>'
         + (f'<small>公式更新 {_e(source_map[sid]["source_updated"])} ・' if source_map[sid].get('source_updated') else '<small>')
@@ -163,7 +160,18 @@ def _service_html(service, source_map, checked, human_reviewed):
                 f'<details class="gomi-unconfirmed-details"><summary>未確認項目の詳細・調査根拠を開く</summary>'
                 f'{notes}<dl class="gomi-facts">{other_facts}</dl>{source_html}</details>')
     else:
-        body = f'{banner}{notes}<dl class="gomi-facts">{facts}</dl>{source_html}{questions}'
+        unstated = {
+            key for key in FIELD_ORDER if key != 'contact'
+            and fields.get(key, {}).get('state', 'not_stated') == 'not_stated'
+            and fields.get(key, {}).get('value') is None
+        }
+        facts = ''.join(html for key, html in fact_html.items() if key not in unstated)
+        unconfirmed = ''.join(html for key, html in fact_html.items() if key in unstated)
+        disclosure = (
+            f'<details class="gomi-unconfirmed-details"><summary>公式案内に記載のない項目</summary>'
+            f'<dl class="gomi-facts">{unconfirmed}</dl></details>' if unconfirmed else ''
+        )
+        body = f'{banner}{notes}<dl class="gomi-facts">{facts}</dl>{disclosure}{source_html}{questions}'
     return (f'<article class="gomi-route-card" id="route-{_e(service["id"])}" data-route="{_e(service["id"])}" data-kind="{_e(kind)}">'
             f'<header><p class="gomi-route-type">{_e(KIND_LABELS.get(kind,kind))}</p><h3>{_e(service.get("name","制度名未記載"))}</h3></header>'
             f'{body}'
@@ -308,9 +316,25 @@ def _index_main(data):
 <aside class="gomi-unlisted" id="gomi-unlisted" tabindex="-1"><h2>お住まいの地域が未掲載のとき</h2><p>未掲載でも、支援制度がないという意味ではありません。</p><p>自治体のごみ担当窓口へ「ごみをどこまで運べるか」を伝えてご相談ください。</p><a href="#prefectures">都道府県の一覧へ戻る ↑</a></aside></div>'''
 
 
-def _prefecture_main(pid, cities):
+def _prefecture_main(pid, cities, sources):
     name = _pref_name(pid)
-    return f'''<div class="gomi-page gomi-prefecture" id="prefectures" data-pref="{_e(pid)}"><nav class="gomi-breadcrumb" aria-label="現在のページ"><a href="../index.html">トップ</a><span aria-hidden="true">›</span><a href="../gomi-support.html">ごみ出し支援</a><span aria-hidden="true">›</span><span aria-current="page">{_e(name)}</span></nav><p class="gomi-kicker">ごみ出しの相談先</p><h1>{_e(name)}の市町村を選ぶ</h1><p class="gomi-lead">対象条件・費用・相談先を、地域ごとに確認できます。</p><section class="gomi-cities"><h2>掲載している市町村</h2><ul>{_city_cards(cities,local=True)}</ul></section><p class="gomi-note">一覧にない市町村も、支援制度がないとは限りません。自治体のごみ担当窓口へご相談ください。</p><a class="gomi-pref-back" href="../gomi-support.html#prefectures">← 都道府県を選び直す</a></div>'''
+    source_map = {source['id']: source for source in sources}
+    articles = []
+    for city in cities:
+        guide = city.get('prefecture_daily_guide')
+        if not guide:
+            continue
+        paragraphs = ''.join(f'<p>{_e(value)}</p>' for value in guide['paragraphs'])
+        links = ''.join(
+            f'<li><a href="{_e(source_map[sid]["url"])}">{_e(source_map[sid]["title"])}</a></li>'
+            for sid in guide['source_ids']
+        )
+        articles.append(f'<article><h3>{_e(guide["heading"])}</h3>{paragraphs}'
+                        f'<p><a href="{_e(_slug(city).split("/", 1)[1])}#daily_support">{_e(city["name"])}の制度と相談先</a></p>'
+                        f'<details><summary>公式出典（{_e(guide["checked"])}確認）</summary><ul>{links}</ul></details></article>')
+    guides = (f'<section class="gomi-first" id="daily-guides"><h2>掲載地域の日常ごみ出し支援</h2>{"".join(articles)}</section>'
+              if articles else '')
+    return f'''<div class="gomi-page gomi-prefecture" id="prefectures" data-pref="{_e(pid)}"><nav class="gomi-breadcrumb" aria-label="現在のページ"><a href="../index.html">トップ</a><span aria-hidden="true">›</span><a href="../gomi-support.html">ごみ出し支援</a><span aria-hidden="true">›</span><span aria-current="page">{_e(name)}</span></nav><p class="gomi-kicker">ごみ出しの相談先</p><h1>{_e(name)}の市町村を選ぶ</h1><p class="gomi-lead">対象条件・費用・相談先を、地域ごとに確認できます。</p><section class="gomi-cities"><h2>掲載している市町村</h2><ul>{_city_cards(cities,local=True)}</ul></section>{guides}<p class="gomi-note">一覧にない市町村も、支援制度がないとは限りません。自治体のごみ担当窓口へご相談ください。</p><a class="gomi-pref-back" href="../gomi-support.html#prefectures">← 都道府県を選び直す</a></div>'''
 
 
 def _finish(html, relative, title, description, draft, is_index=False, draft_note=''):
@@ -432,7 +456,7 @@ def generate_pages(data, draft=True):
         cities = [c for c in data['cities'] if c['id'].split(':',1)[0] == pid]
         relative = f'{pid}-gomi-support/index.html'
         name = _pref_name(pid)
-        pages[relative] = _finish(_prefecture_main(pid,cities), relative,
+        pages[relative] = _finish(_prefecture_main(pid, cities, sources), relative,
             f'{name}のごみ出し支援を市町村から探す｜じもとくらべ',
             f'{name}の掲載市町村から、日常ごみ・粗大ごみの支援と相談先を確認できます。',draft=draft,is_index=True)
     for city in data.get('cities', []):
