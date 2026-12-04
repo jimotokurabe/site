@@ -1,8 +1,8 @@
 {
   "gifu:hichiso": {
     "status": "approved",
-    "checked": "2026-11-29",
-    "scope": "対象3路線と曜日、予約方法・前日18時の期限、支払時の手帳提示",
+    "checked": "2026-12-04",
+    "scope": "対象3路線と曜日、予約方法・前日18時の期限、支払時の手帳提示。町営バスの乗り継ぎと乗車券の購入",
     "paragraphs": [
       {
         "text": "七宗町の予約制の町営バスは、同じ神渕方面でも利用する曜日で路線が変わります。月曜から土曜は神渕循環線と川並線、日曜・祝日は神渕A線が対象です。帰りもバスを使う日は、行きと帰りの便を確認したうえで、利用前日の18時までに電話かWebで予約してください。",
@@ -15,6 +15,13 @@
         "sources": [
           1
         ]
+      },
+      {
+        "text": "七宗町の町営バスは、条例で、運行区間内で別の路線に乗り継ぐ場合は1回まで無料としています。乗車券は町営バス事務所、役場、神渕支所で現金購入でき、車内発売の乗車券は乗務員に申し出ます。",
+        "sources": [
+          2,
+          3
+        ]
       }
     ],
     "sources": [
@@ -22,6 +29,16 @@
         "label": "七宗町「デマンドバス」",
         "url": "https://www.hichiso.jp/top/life/kurasi/ondemand/",
         "location": "対象3路線と曜日、予約方法・前日18時の期限、支払時の手帳提示"
+      },
+      {
+        "label": "七宗町自主運行バス設置条例",
+        "url": "https://www.hichiso.jp/reiki_int/reiki_honbun/i364RG00000241.html",
+        "location": "第6条・乗り継ぎ運賃"
+      },
+      {
+        "label": "七宗町自主運行バス設置規則",
+        "url": "https://www.hichiso.jp/reiki_int/reiki_honbun/i364RG00000242.html",
+        "location": "第5条・乗車券の販売"
       }
     ]
   },
@@ -122,6 +139,418 @@
         "label": "運転免許証を自主返納される方へ | 岐阜県安八郡神戸町公式ホームページ",
         "url": "https://www.town.godo.gifu.jp/safety/safety19.html",
         "location": "町の自主返納支援の交付内容・申請期間"
+      }
+    ]
+  },
+  "gifu:higashishirakawa": {
+    "status": "approved",
+    "checked": "2026-12-04",
+    "scope": "共同運賃の全線共通定期券と白川町の無料発行条件",
+    "paragraphs": [
+      {
+        "text": "白川町・東白川村の共同交通では、70歳以上の方や免許を自主返納した方は、全線共通の定期券を1か月2,400円で購入できます。白川町が案内する6か月定期券の無料発行には、白川町内の住民登録が必要です。",
+        "sources": [
+          1,
+          2
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "運賃 | おでかけ しらかわ・ひがししらかわ",
+        "url": "https://www.odekake-shirakawa.com/fare",
+        "location": "共同運賃の全線共通定期券と白川町の無料発行条件"
+      },
+      {
+        "label": "免許返納者への定期券無料発行について｜白川町公式ウェブサイト",
+        "url": "https://www.town.shirakawa.lg.jp/kurashi/douro/1003082/1003084/1003098.html",
+        "location": "共同運賃の全線共通定期券と白川町の無料発行条件"
+      }
+    ]
+  },
+  "gifu:ikeda": {
+    "status": "approved",
+    "checked": "2026-12-04",
+    "scope": "いけタクの許可証と予約・支払い手順",
+    "paragraphs": [
+      {
+        "text": "池田町の「いけタク」は、町の利用許可証が届いてから対象のタクシー会社へ電話で予約します。利用時は予約の電話で「いけタク」と伝え、支払いの際に許可証を提示します。",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "池田町タクシー利用助成事業 | 岐阜県揖斐郡池田町",
+        "url": "https://www.town.gifu-ikeda.lg.jp/0000002422.html",
+        "location": "いけタクの許可証と予約・支払い手順"
+      }
+    ]
+  },
+  "gifu:kasamatsu": {
+    "status": "approved",
+    "checked": "2026-12-04",
+    "scope": "高齢者定期券の購入と返納後の無料利用証",
+    "paragraphs": [
+      {
+        "text": "笠松町の巡回町民バスには65歳以上の方向けの定期券があり、購入時に年齢を確認できる身分証明書を提示します。町内に住民登録があり、運転経歴証明書の交付を受けた65歳以上の方は、利用証の交付を受けて証明書の交付日から1年間無料で乗車できます。",
+        "sources": [
+          1,
+          2
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "公共施設巡回町民バス | 笠松町",
+        "url": "https://www.town.kasamatsu.gifu.jp/docs/2013022800051/",
+        "location": "高齢者定期券の購入と返納後の無料利用証"
+      },
+      {
+        "label": "運転免許証自主返納者への支援事業 | 笠松町",
+        "url": "https://www.town.kasamatsu.gifu.jp/docs/2019112900021/",
+        "location": "高齢者定期券の購入と返納後の無料利用証"
+      }
+    ]
+  },
+  "gifu:kawabe": {
+    "status": "approved",
+    "checked": "2026-12-04",
+    "scope": "福祉バスの4コースと返納・失効後のタクシー券申請期限",
+    "paragraphs": [
+      {
+        "text": "川辺町の福祉バスは誰でも無料で利用でき、町内を巡回する3コースと美濃加茂コースがあります。免許の自主返納や失効でタクシー助成券を申請する場合は、返納日または失効日から1年以内が期限です。",
+        "sources": [
+          1,
+          2
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "川辺町福祉バス – 川辺町ホームページ",
+        "url": "https://www.kawabe-gifu.jp/?page_id=39273",
+        "location": "福祉バスの4コースと返納・失効後のタクシー券申請期限"
+      },
+      {
+        "label": "高齢者運転免許証自主返納等支援事業 – 川辺町ホームページ",
+        "url": "https://www.kawabe-gifu.jp/?page_id=49593",
+        "location": "福祉バスの4コースと返納・失効後のタクシー券申請期限"
+      }
+    ]
+  },
+  "gifu:kitagata": {
+    "status": "approved",
+    "checked": "2026-12-04",
+    "scope": "生活応援バス券の申請期限と失効の扱い",
+    "paragraphs": [
+      {
+        "text": "北方町で免許返納後の生活応援バス券を申請するには、返納から6か月以内に手続きします。対象は町内在住の65歳以上で、有効期限内の免許を自主返納した方です。",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "運転免許証を自主返納された方への支援について",
+        "url": "https://www.town.kitagata.gifu.jp/soshiki/seisakuzaisei/1/14/1/398.html",
+        "location": "生活応援バス券の申請期限と失効の扱い"
+      }
+    ]
+  },
+  "gifu:minokamo": {
+    "status": "approved",
+    "checked": "2026-12-04",
+    "scope": "無料対象の年齢・居住条件と代わりに提示できる証明書",
+    "paragraphs": [
+      {
+        "text": "美濃加茂市の利用資格証明書の案内では、65歳以上の市民で運転経歴証明書を持つ方は、証明書の提示であい愛バスを無料で利用できます。市役所のまちづくり課で交付する「あい愛バス利用資格証明書」も乗車時の確認に使えます。",
+        "sources": [
+          1,
+          2,
+          3
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "「あい愛バス利用資格証明書（無料利用者用）」をご利用ください - 美濃加茂市公式ホームページ",
+        "url": "https://www.city.minokamo.lg.jp/soshiki/2/1052.html",
+        "location": "無料対象の年齢・居住条件と代わりに提示できる証明書"
+      },
+      {
+        "label": "高齢の運転免許証自主返納者への支援補助について - 美濃加茂市公式ホームページ",
+        "url": "https://www.city.minokamo.lg.jp/soshiki/22/2294.html",
+        "location": "無料対象の年齢・居住条件と代わりに提示できる証明書"
+      },
+      {
+        "label": "「あい愛バス」の乗車料金 - 美濃加茂市公式ホームページ",
+        "url": "https://www.city.minokamo.lg.jp/soshiki/2/1097.html",
+        "location": "無料対象の年齢・居住条件と代わりに提示できる証明書"
+      }
+    ]
+  },
+  "gifu:mizuho": {
+    "status": "approved",
+    "checked": "2026-12-04",
+    "scope": "シルバーカードと自主返納割引の条件・併用可否",
+    "paragraphs": [
+      {
+        "text": "瑞穂市では、市内在住で免許を持たない75歳以上の方が、みずほバスの運賃が半額になるシルバーカードを申請できます。運転経歴証明書による自主返納割引は年齢制限がなく、シルバーカードの割引と併用できません。",
+        "sources": [
+          1,
+          2
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "みずほバスシルバーカードについて/瑞穂市",
+        "url": "https://www.city.mizuho.lg.jp/13081.htm",
+        "location": "シルバーカードと自主返納割引の条件・併用可否"
+      },
+      {
+        "label": "運転免許証自主返納者への運賃割引制度について/瑞穂市",
+        "url": "https://www.city.mizuho.lg.jp/6401.htm",
+        "location": "シルバーカードと自主返納割引の条件・併用可否"
+      }
+    ]
+  },
+  "gifu:mizunami": {
+    "status": "approved",
+    "checked": "2026-12-04",
+    "scope": "返納時に選べる券と本人による申請書類",
+    "paragraphs": [
+      {
+        "text": "瑞浪市では、65歳以上の市民が有効な免許を自主返納すると、コミュニティバス・いこCar・東濃鉄道バス・指定タクシーの券から1種類を選べます。本人が申請し、取消通知書の写しと顔写真付き本人確認書類を用意します。",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "瑞浪市高齢者運転免許証自主返納支援事業｜瑞浪市公式ホームページ",
+        "url": "https://www.city.mizunami.lg.jp/kurashi/koutsu/1004598/1008206.html",
+        "location": "返納時に選べる券と本人による申請書類"
+      }
+    ]
+  },
+  "gifu:motosu": {
+    "status": "approved",
+    "checked": "2026-12-04",
+    "scope": "外出支援の選択肢とチャージの証明書類",
+    "paragraphs": [
+      {
+        "text": "本巣市の高齢者外出支援では、タクシー乗車券のみ、またはタクシー乗車券と交通系ICカードのチャージ費用を選べます。チャージ費用を希望する場合は、申請日の1か月前から申請日までにチャージしたと分かる領収書などが必要です。",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "外出支援に関する事業 | 本巣市",
+        "url": "https://www.city.motosu.lg.jp/0000001717.html",
+        "location": "外出支援の選択肢とチャージの証明書類"
+      }
+    ]
+  },
+  "gifu:sakahogi": {
+    "status": "approved",
+    "checked": "2026-12-04",
+    "scope": "ほぎもんバスの無料運賃とデマンドタクシー登録資格",
+    "paragraphs": [
+      {
+        "text": "坂祝町の運行要綱では、町内居住者のほぎもんバス利用は無料です。予約制のデマンドタクシーには利用登録があり、70歳以上の方や免許を自主返納した方が登録対象です。",
+        "sources": [
+          1,
+          2
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "坂祝町コミュニティバス運行要綱",
+        "url": "https://reiki.town.sakahogi.gifu.jp/reiki_honbun/i361RG00000546.html",
+        "location": "ほぎもんバスの無料運賃とデマンドタクシー登録資格"
+      },
+      {
+        "label": "坂祝町デマンドタクシー運行要綱",
+        "url": "https://reiki.town.sakahogi.gifu.jp/reiki_honbun/i361RG00000774.html",
+        "location": "ほぎもんバスの無料運賃とデマンドタクシー登録資格"
+      }
+    ]
+  },
+  "gifu:sekigahara": {
+    "status": "approved",
+    "checked": "2026-12-04",
+    "scope": "返納タクシー券の提出書類とふれあいバスの運行日",
+    "paragraphs": [
+      {
+        "text": "関ケ原町の免許返納支援では、タクシー利用券の申請に取消通知書の写しと本人確認書類が必要です。町内の公共施設を回るふれあいバスは、祝祭日と年末年始を除く月曜から土曜に運行します。",
+        "sources": [
+          1,
+          2
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "高齢者の運転免許証自主返納を支援します。/関ケ原町",
+        "url": "https://www.town.sekigahara.gifu.jp/item/6641.htm",
+        "location": "返納タクシー券の提出書類とふれあいバスの運行日"
+      },
+      {
+        "label": "関ケ原町ふれあいバス（巡回）の運行について/関ケ原町",
+        "url": "https://www.town.sekigahara.gifu.jp/4588.htm",
+        "location": "返納タクシー券の提出書類とふれあいバスの運行日"
+      }
+    ]
+  },
+  "gifu:shirakawa": {
+    "status": "approved",
+    "checked": "2026-12-04",
+    "scope": "6か月無料定期券の対象と利用できる交通",
+    "paragraphs": [
+      {
+        "text": "白川町内に住民登録がある方は、免許を自主返納した場合も、失効した場合も、運転経歴証明書を販売所で提示すると6か月定期券を1回無料で受け取れます。定期券は白川町と東白川村の濃飛バス、予約制の各地区バスとJR接続便で使えます。",
+        "sources": [
+          1,
+          2
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "免許返納者への定期券無料発行について｜白川町公式ウェブサイト",
+        "url": "https://www.town.shirakawa.lg.jp/kurashi/douro/1003082/1003084/1003098.html",
+        "location": "6か月無料定期券の対象と利用できる交通"
+      },
+      {
+        "label": "運賃 | おでかけ しらかわ・ひがししらかわ",
+        "url": "https://www.odekake-shirakawa.com/fare",
+        "location": "6か月無料定期券の対象と利用できる交通"
+      }
+    ]
+  },
+  "gifu:shirakawa-mura": {
+    "status": "approved",
+    "checked": "2026-12-04",
+    "scope": "2026年4月版の発着路線と予約の注記",
+    "paragraphs": [
+      {
+        "text": "白川村が掲載している発着路線バスの時刻表には、白川郷と高山・金沢・富山方面を結ぶ便が載っています。路線によって予約が必要な便があるので、時刻表で乗りたい便の予約欄を確認してください。",
+        "sources": [
+          1,
+          2
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "白川村発着路線バス等時刻表について/白川郷 | 白川村役場",
+        "url": "https://www.vill.shirakawa.lg.jp/1237.htm",
+        "location": "2026年4月版の発着路線と予約の注記"
+      },
+      {
+        "label": "白川村発着路線バス等時刻表（令和8年4月1日時点）",
+        "url": "https://www.vill.shirakawa.lg.jp/secure/1233/R8.4.1jikokuhyou.pdf",
+        "location": "2026年4月版の発着路線と予約の注記"
+      }
+    ]
+  },
+  "gifu:tarui": {
+    "status": "approved",
+    "checked": "2026-12-04",
+    "scope": "1年定期券の対象と申請期限の資料差",
+    "paragraphs": [
+      {
+        "text": "垂井町は、有効な免許を自主返納した町民に巡回バスの1年定期券を交付しています。申請期間は3か月ですが、町の制度案内と巡回バス案内で起算日の書き方が異なるため、手続き前に企画調整課へ確認してください。",
+        "sources": [
+          1,
+          2
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "運転免許証の自主返納支援制度（巡回バスの1年定期券の交付） - 岐阜県垂井町公式ホームページ（企画調整課）",
+        "url": "https://www.town.tarui.lg.jp/page/1165.html",
+        "location": "1年定期券の対象と申請期限の資料差"
+      },
+      {
+        "label": "垂井町巡回バス - 岐阜県垂井町公式ホームページ（企画調整課）",
+        "url": "https://www.town.tarui.lg.jp/page/1529.html",
+        "location": "1年定期券の対象と申請期限の資料差"
+      }
+    ]
+  },
+  "gifu:tomika": {
+    "status": "approved",
+    "checked": "2026-12-04",
+    "scope": "返納・失効の対象範囲とタクシー券の申請期限",
+    "paragraphs": [
+      {
+        "text": "富加町の返納後のタクシー支援は、65歳以上で免許を自主返納した方のほか、更新せずに免許を失効した方も対象です。福祉保健課への申請期限は、返納日または失効日から1年以内です。",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "高齢者運転免許証自主返納支援事業 -  富加町",
+        "url": "https://www.town.tomika.gifu.jp/docs/502.html",
+        "location": "返納・失効の対象範囲とタクシー券の申請期限"
+      }
+    ]
+  },
+  "gifu:yaotsu": {
+    "status": "approved",
+    "checked": "2026-12-04",
+    "scope": "2万円分の券の組み合わせと住民登録・申請期限",
+    "paragraphs": [
+      {
+        "text": "八百津町の返納支援では、やおまる、YAOバス・東鉄バス、指定タクシーの券を組み合わせて、合計2万円分を受け取れます。町内の住民登録は返納時と申請時の両方で必要で、申請は返納から1年以内です。",
+        "sources": [
+          1,
+          2
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "運転免許証自主返納支援事業/八百津町",
+        "url": "https://www.town.yaotsu.lg.jp/7152.htm",
+        "location": "2万円分の券の組み合わせと住民登録・申請期限"
+      },
+      {
+        "label": "岐阜県の市町村による自主返納支援一覧（令和8年4月）",
+        "url": "https://www.pref.gifu.lg.jp/uploaded/attachment/491556.pdf",
+        "location": "2万円分の券の組み合わせと住民登録・申請期限"
+      }
+    ]
+  },
+  "gifu:yoro": {
+    "status": "approved",
+    "checked": "2026-12-04",
+    "scope": "タクシーの利用対象・運行日・配車時の手順",
+    "paragraphs": [
+      {
+        "text": "養老町の「げんちゃんタクシー」は、町内に住む65歳以上の方や免許を自主返納した方などが、第2・第4土曜の町内移動に使えます。指定の会社に電話で配車を頼み、乗車時に住所と利用要件が分かるものを提示します。",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "令和5年10月～第2・4土曜日にオンデマンドバスとタクシーを運行します｜養老町公式ホームページ",
+        "url": "https://www.town.yoro.gifu.jp/life/traffic/1001782/1001784/1001785.html",
+        "location": "タクシーの利用対象・運行日・配車時の手順"
       }
     ]
   }

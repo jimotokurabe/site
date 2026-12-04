@@ -470,16 +470,24 @@
           "age_min": 65,
           "eligibility": "藤岡市内在住の65歳以上。",
           "benefit": "回数券販売価格の2割引。",
-          "fare": "割引購入した回数券で支払。額面・現在運賃・不足額精算は記載なし。",
+          "fare": "普通運賃100〜500円。対象回数券は販売価格の2割引。券の額面・不足時の精算は市へ確認。",
           "routes": "めぐるん三ツ木～高山線・藤岡～上平線。市内循環線・神流線には回数券不可。",
           "apply": "身分証を市役所地域安全課へ持参し購入証明証（3年有効）を交付。車内で提示して回数券購入。",
-          "notes": [],
+          "notes": [
+            "購入証明証の有効期限は3年。更新にも身分証明書が必要。"
+          ],
           "sources": [
             {
               "url": "https://www.city.fujioka.gunma.jp/soshiki/somubu/chiikianzen/2/1/946.html",
               "label": "高齢者バス利用割引／藤岡市",
               "updated": "2024-05-16",
-              "checked": "2026-10-07"
+              "checked": "2026-12-04"
+            },
+            {
+              "url": "https://www.city.fujioka.gunma.jp/kurashi_testuduki/kotsu/1/3227.html",
+              "label": "路線バス「めぐるん」／藤岡市",
+              "updated": "2025-09-30",
+              "checked": "2026-12-04"
             }
           ],
           "current": "needs_confirmation"
@@ -499,7 +507,7 @@
               "url": "https://www.city.fujioka.gunma.jp/soshiki/somubu/chiikianzen/2/1/946.html",
               "label": "高齢者バス利用割引／藤岡市",
               "updated": "2024-05-16",
-              "checked": "2026-10-07"
+              "checked": "2026-12-04"
             }
           ],
           "current": "needs_confirmation"
@@ -510,16 +518,22 @@
           "url": "https://www.city.fujioka.gunma.jp/soshiki/somubu/chiikianzen/2/1/946.html",
           "label": "高齢者バス利用割引／藤岡市",
           "updated": "2024-05-16",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
         },
         {
           "url": "https://www.city.fujioka.gunma.jp/soshiki/somubu/chiikianzen/1/1/992.html",
           "label": "藤岡市高齢者運転免許証自主返納支援事業／藤岡市",
           "updated": "2025-03-24",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
+        },
+        {
+          "url": "https://www.city.fujioka.gunma.jp/kurashi_testuduki/kotsu/1/3227.html",
+          "label": "路線バス「めぐるん」／藤岡市",
+          "updated": "2025-09-30",
+          "checked": "2026-12-04"
         }
       ],
-      "flag": "割引案内は2024年。現在の回数券額面・期限・乗車運賃、不足額精算は地域安全課0274-40-2245へ確認してください。奥多野線返納半額は広域組合の共通制度です。"
+      "flag": "めぐるん対象2路線の普通運賃は市案内で100〜500円。回数券の額面や不足時の精算、三波川線の普通運賃は地域安全課（0274-40-2245）へ確認。"
     },
     {
       "slug": "tomioka",
@@ -1076,14 +1090,14 @@
       "slug": "higashiagatsuma",
       "name": "東吾妻町",
       "status": "henno",
-      "summary": "正式返納時65歳以上の町民には町商品券とバス券。県の現行一覧はバス1日乗車券6,000円相当と案内します。",
+      "summary": "返納時に65歳以上の町民に金券とバス券を交付。バス券の券種と額は確認中です。",
       "programs": [
         {
           "name": "自主返納バス券交付",
           "kind": "henno",
           "age_min": 65,
           "eligibility": "東吾妻町に住民登録、返納時65歳以上、申請1年以内に免許自主返納した方。失効対象外。",
-          "benefit": "町商品券10,000円とバス券。県一覧ではバス1日乗車券6,000円相当と記載、町本文は回数乗車券等で券種照合必要。",
+          "benefit": "町内で使える金券10,000円とバス券。町と県で券種の記載が異なり、券種・相当額は未確認。",
           "fare": "通常バス1路線200円。一般1日券400円、交付券の利用時支払・期限は記載なし。",
           "routes": "町内路線バス。1日券は町内全路線・坂上地区デマンドバスに利用可。",
           "apply": "返納後1年以内、申請書・取消通知書写し・印鑑を役場総務課へ。",
@@ -1093,19 +1107,19 @@
               "url": "https://www.town.higashiagatsuma.gunma.jp/www/contents/1669100645801/index.html",
               "label": "運転免許証自主返納者支援について  | 東吾妻町",
               "updated": "",
-              "checked": "2026-10-07"
+              "checked": "2026-12-04"
             },
             {
               "url": "https://www.town.higashiagatsuma.gunma.jp/www/contents/1740449923994/index.html",
               "label": "町内路線バス運賃の路線内200円均一化について（令和７年４月１日から） | 東吾妻町",
               "updated": "",
-              "checked": "2026-10-07"
+              "checked": "2026-12-04"
             },
             {
               "url": "https://www.pref.gunma.jp/page/3211.html",
               "label": "高齢者の運転免許証自主返納サポート - 群馬県ホームページ(道路管理課)",
-              "updated": "2026-07-02",
-              "checked": "2026-10-07"
+              "updated": "2026-10-27",
+              "checked": "2026-12-04"
             }
           ],
           "current": "needs_confirmation"
@@ -1116,25 +1130,25 @@
           "url": "https://www.town.higashiagatsuma.gunma.jp/www/contents/1669100645801/index.html",
           "label": "運転免許証自主返納者支援について  | 東吾妻町",
           "updated": "",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
         },
         {
           "url": "https://www.town.higashiagatsuma.gunma.jp/www/contents/1740449923994/index.html",
           "label": "町内路線バス運賃の路線内200円均一化について（令和７年４月１日から） | 東吾妻町",
           "updated": "",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
         },
         {
           "url": "https://www.town.higashiagatsuma.gunma.jp/www/contents/1404088799422/index.html",
           "label": "東吾妻町の路線バス（トップページ） | 東吾妻町",
           "updated": "",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
         },
         {
           "url": "https://www.pref.gunma.jp/page/3211.html",
           "label": "高齢者の運転免許証自主返納サポート - 群馬県ホームページ(道路管理課)",
-          "updated": "2026-07-02",
-          "checked": "2026-10-07"
+          "updated": "2026-10-27",
+          "checked": "2026-12-04"
         }
       ],
       "flag": "町本文は更新日なしで回数券等表記、県一覧は1日券6,000円相当。交付される券種・枚数・期限は総務課0279-68-2111へ確認してください。一般回数券は2025/3/31販売終了、旧券利用期限2027/3/31。"
