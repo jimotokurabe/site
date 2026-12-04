@@ -274,7 +274,7 @@
           "url": "https://www.town.koori.fukushima.jp/soshiki/4/1337.html",
           "label": "町・主な高齢者福祉事業",
           "updated": "2026-01-05",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
         }
       ],
       "flag": "バスへの助成の有無は健康福祉課へ確認してください。"
@@ -290,7 +290,7 @@
           "url": "https://www.town.kunimi.fukushima.jp/soshiki/17/5926.html",
           "label": "自治体・高齢者交通支援",
           "updated": "2026-04-01",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
         }
       ],
       "flag": "バスへの助成の有無は自治体の交通又は高齢福祉担当窓口へ確認してください。"
@@ -306,7 +306,7 @@
           "url": "https://www.town.kawamata.lg.jp/site/kurashi-tetsuzuki/koureisyaunntenjisyuhennnou.html",
           "label": "自治体・高齢者交通支援",
           "updated": "2025-09-09",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
         }
       ],
       "flag": "バスへの助成の有無は自治体の交通又は高齢福祉担当窓口へ確認してください。"
@@ -565,14 +565,20 @@
           "benefit": "路線バス用NORUCAパス1万円相当又はタクシー券1万円相当。交付1回限り。",
           "fare": "カードで路線バス運賃を支払い。実際の乗車残高やデポジットの扱いは窓口確認。",
           "routes": "路線バス用ICカードNORUCA。対象路線を総務課へ確認。",
-          "apply": "取消通知書又は運転経歴証明書の発行から1年以内に役場総務課へ。取消通知書又は経歴証明書持参。令和8年3月31日からマイナポータルの電子申請可。0248-62-2111。",
+          "apply": "取消通知書または運転経歴証明書の発行から1年以内。総務課へ書類を提出するか、ぴったりサービスで電子申請。",
           "notes": [],
           "sources": [
             {
               "url": "https://www.town.kagamiishi.fukushima.jp/kurashi/seikatu_bousai/bouhan/011457.html",
-              "label": "町・自主返納支援",
+              "label": "鏡石町高齢者運転免許証自主返納者支援事業 | 鏡石町公式ホームページ[福島県]",
               "updated": "2026-03-17",
-              "checked": "2026-10-07"
+              "checked": "2026-12-04"
+            },
+            {
+              "url": "https://www.town.kagamiishi.fukushima.jp/kurashi/files/2024/02/02/cc17a1b63fc09a9679e4cc708cead092.pdf",
+              "label": "鏡石町の返納支援交付申請書",
+              "updated": "",
+              "checked": "2026-12-04"
             }
           ],
           "current": "needs_confirmation"
@@ -581,9 +587,15 @@
       "sources": [
         {
           "url": "https://www.town.kagamiishi.fukushima.jp/kurashi/seikatu_bousai/bouhan/011457.html",
-          "label": "町・自主返納支援",
+          "label": "鏡石町高齢者運転免許証自主返納者支援事業 | 鏡石町公式ホームページ[福島県]",
           "updated": "2026-03-17",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
+        },
+        {
+          "url": "https://www.town.kagamiishi.fukushima.jp/kurashi/files/2024/02/02/cc17a1b63fc09a9679e4cc708cead092.pdf",
+          "label": "鏡石町の返納支援交付申請書",
+          "updated": "",
+          "checked": "2026-12-04"
         }
       ],
       "flag": "NORUCAの対象路線・交付時の実際の乗車残高は総務課へ確認してください。"
@@ -668,7 +680,13 @@
           "url": "https://www.vill.hirata.fukushima.jp/soshiki/2/2698.html",
           "label": "自治体・福祉又は返納支援",
           "updated": "2025-08-04",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
+        },
+        {
+          "url": "https://www.vill.hirata.fukushima.jp/uploaded/attachment/5198.pdf",
+          "label": "平田村タクシー料金助成事業チラシ（令和8年度）",
+          "updated": "",
+          "checked": "2026-12-04"
         }
       ],
       "flag": "バスへの助成の有無は自治体の交通又は高齢福祉担当へ確認してください。古い又は日付のない案内は現在の窓口案内もご確認ください。"
@@ -738,13 +756,15 @@
           "fare": "福祉回数券1枚で町営バス1乗車。通常大人200円。",
           "routes": "三春町営バス各コース。予約型朝コースは事前登録・平日前日16時までの予約が必要。",
           "apply": "回数券は役場窓口又はバス車内で販売。医療受給者証や手帳を提示と案内されています。年齢確認に現在使える書類は町へ確認。まちづくり推進課0247-62-1122。",
-          "notes": [],
+          "notes": [
+            "町の運行案内は医療受給者証や手帳の提示を案内。"
+          ],
           "sources": [
             {
               "url": "https://www.town.miharu.fukushima.jp/soshiki/4/tyoueibasu.html",
               "label": "町・令和8年4月町営バス",
               "updated": "2026-04-01",
-              "checked": "2026-10-07"
+              "checked": "2026-12-04"
             }
           ],
           "current": "needs_confirmation"
@@ -764,7 +784,7 @@
               "url": "https://www.town.miharu.fukushima.jp/soshiki/2/menkyohennou.html",
               "label": "町・免許自主返納支援",
               "updated": "2020-04-14",
-              "checked": "2026-10-07"
+              "checked": "2026-12-04"
             }
           ],
           "current": "needs_confirmation"
@@ -775,13 +795,13 @@
           "url": "https://www.town.miharu.fukushima.jp/soshiki/4/tyoueibasu.html",
           "label": "町・令和8年4月町営バス",
           "updated": "2026-04-01",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
         },
         {
           "url": "https://www.town.miharu.fukushima.jp/soshiki/2/menkyohennou.html",
           "label": "町・免許自主返納支援",
           "updated": "2020-04-14",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
         }
       ],
       "flag": "通常福祉回数券の居住地条件・年齢確認書類は町へ確認してください。返納支援の詳細本文は2020年更新のため、現在の申請窓口・受付と券期限は防災安全グループへ確認してください。"
@@ -1034,7 +1054,19 @@
           "url": "https://www.vill-nakajima.jp/page/page001465.html",
           "label": "村・乗合タクシー童里夢号",
           "updated": "",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
+        },
+        {
+          "url": "https://www.police.pref.fukushima.jp/06.koutuu/jisyuhennousesaku.pdf",
+          "label": "福島県警の自主返納支援一覧（令和8年4月）",
+          "updated": "2026-04-01",
+          "checked": "2026-12-04"
+        },
+        {
+          "url": "https://www.vill-nakajima.jp/page/page001550.html",
+          "label": "乗合タクシー「童里夢号」毎週木曜日は運賃無料になります | 中島村公式ホームページ",
+          "updated": "2026-06-25",
+          "checked": "2026-12-04"
         }
       ],
       "flag": "過去の広報にデマンドバスという表記がありますが、現在の村の案内は乗合タクシーです。バス助成の有無は住民生活課0248-52-2112へ確認してください。"
@@ -1125,10 +1157,10 @@
           "url": "https://www.town.hanawa.fukushima.jp/page/page001219.html",
           "label": "自治体の福祉案内又は県警令和8年4月支援一覧",
           "updated": "",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
         }
       ],
-      "flag": "バス助成の有無は自治体の交通又は高齢福祉担当へ確認してください。日付のない又は古い案内の現在の条件も確認してください。"
+      "flag": "町のタクシー券案内で在宅・年齢条件を照合。バス助成は健康福祉課高齢者支援係（0247-43-2227）へ確認。"
     },
     {
       "slug": "samegawa",
@@ -1192,12 +1224,12 @@
       "sources": [
         {
           "url": "https://www.police.pref.fukushima.jp/06.koutuu/jisyuhennousesaku.pdf",
-          "label": "自治体の福祉案内又は県警令和8年4月支援一覧",
-          "updated": "",
-          "checked": "2026-10-07"
+          "label": "福島県警の自主返納支援一覧（令和8年4月）",
+          "updated": "2026-04-01",
+          "checked": "2026-12-04"
         }
       ],
-      "flag": "バス助成の有無は自治体の交通又は高齢福祉担当へ確認してください。日付のない又は古い案内の現在の条件も確認してください。"
+      "flag": "県警の令和8年4月一覧で現金支援を確認。村内の申請手続とバス助成は住民課（0241-75-2502）へ確認。"
     },
     {
       "slug": "tadami",
@@ -1226,23 +1258,25 @@
           "kind": "henno",
           "age_min": 65,
           "eligibility": "申請時65歳以上で自主返納し、福島県公安委員会の運転経歴証明書の交付を受けた方。居住地条件の詳細は町へ確認。",
-          "benefit": "共通利用券75,000円分を返納者に1回限り交付。交付年度から5年後の年度末まで。本人と申請済み配偶者だけが使用。",
+          "benefit": "共通利用券75,000円分を返納者に1回限り交付。本人と申請済みの配偶者が利用可。有効期限の表現が資料間で異なるため、券面の満了日と町の窓口を確認。",
           "fare": "利用券を金券として使用、釣銭なし。乗車時は本人の運転経歴証明書を提示。",
           "routes": "町内の公共交通。路線バスは会津乗合自動車田島・山口営業所。鉄道・町内タクシーにも共通。",
           "apply": "運転経歴証明書を本庁総合政策課又は各総合支所振興課へ持参し申請。総合政策課地域振興係0241-62-6210。",
-          "notes": [],
+          "notes": [
+            "紛失等での再発行は不可。"
+          ],
           "sources": [
             {
               "url": "https://www.town.minamiaizu.lg.jp/official/soshikikarasagasu/sogoseisakuka/koukyoukoutsuu/589.html",
               "label": "町・返納支援の利用案内",
               "updated": "2023-04-03",
-              "checked": "2026-10-07"
+              "checked": "2026-12-04"
             },
             {
               "url": "https://www.town.minamiaizu.lg.jp/material/files/group/3/R8_guidebook.pdf",
               "label": "町・令和8年度支援ガイド（令和8年4月発行）",
               "updated": "",
-              "checked": "2026-10-07"
+              "checked": "2026-12-04"
             }
           ],
           "current": "needs_confirmation"
@@ -1252,23 +1286,25 @@
           "kind": "voucher",
           "age_min": null,
           "eligibility": "65歳以上の自主返納者に交付された共通券を利用する配偶者。配偶者自身の免許返納・65歳到達は記載されていません。居住地条件は町へ確認。",
-          "benefit": "共通利用券75,000円分を返納者に1回限り交付。交付年度から5年後の年度末まで。本人と申請済み配偶者だけが使用。 配偶者へ別に75,000円を交付する制度ではありません。",
+          "benefit": "共通利用券75,000円分を返納者に1回限り交付。本人と申請済みの配偶者が利用可。有効期限の表現が資料間で異なるため、券面の満了日と町の窓口を確認。",
           "fare": "本人に交付された利用券を使用、釣銭なし。配偶者カードを提示。",
           "routes": "町内の公共交通。路線バスは会津乗合自動車田島・山口営業所。鉄道・町内タクシーにも共通。",
           "apply": "配偶者は別途申請が必要。必要書類は本庁総合政策課又は各総合支所振興課へ確認。総合政策課0241-62-6210。",
-          "notes": [],
+          "notes": [
+            "紛失等での再発行は不可。"
+          ],
           "sources": [
             {
               "url": "https://www.town.minamiaizu.lg.jp/official/soshikikarasagasu/sogoseisakuka/koukyoukoutsuu/589.html",
               "label": "町・返納支援の利用案内",
               "updated": "2023-04-03",
-              "checked": "2026-10-07"
+              "checked": "2026-12-04"
             },
             {
               "url": "https://www.town.minamiaizu.lg.jp/material/files/group/3/R8_guidebook.pdf",
               "label": "町・令和8年度支援ガイド（令和8年4月発行）",
               "updated": "",
-              "checked": "2026-10-07"
+              "checked": "2026-12-04"
             }
           ],
           "current": "needs_confirmation"
@@ -1279,16 +1315,16 @@
           "url": "https://www.town.minamiaizu.lg.jp/official/soshikikarasagasu/sogoseisakuka/koukyoukoutsuu/589.html",
           "label": "町・返納支援の利用案内",
           "updated": "2023-04-03",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
         },
         {
           "url": "https://www.town.minamiaizu.lg.jp/material/files/group/3/R8_guidebook.pdf",
           "label": "町・令和8年度支援ガイド（令和8年4月発行）",
           "updated": "",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
         }
       ],
-      "flag": "令和8年度ガイドで額・対象・期限を確認しました。2023年の利用案内と有効期限の表現が異なるため、ガイドの「交付年度から5年後の年度末」を案内しています。居住地条件と配偶者の申請書類、現在の利用方法は町へ確認してください。"
+      "flag": "2023年の町案内は交付年度から5年間、令和8年度ガイドは交付年度から5年後の年度末。券面の満了日は総合政策課地域振興係（0241-62-6210）へ確認。"
     },
     {
       "slug": "aizuwakamatsu",
@@ -1469,23 +1505,29 @@
       "slug": "kitashiobara",
       "name": "北塩原村",
       "status": "notfound",
-      "summary": "村民全体を対象に路線バスを無料化しています。現在の高齢者専用バス助成は確認できませんでした。",
+      "summary": "村内に住所があり村税等の滞納がない方は、村民ICカードと村民証で喜多方駅前―メルキュール裏磐梯、猪苗代駅―裏磐梯レイクリゾートの路線バス運賃が無料です。",
       "programs": [],
       "sources": [
         {
           "url": "https://www.vill.kitashiobara.fukushima.jp/soshiki/hoken/7008.html",
           "label": "村・令和8年度高齢者サービス",
           "updated": "2026-04-10",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
         },
         {
           "url": "https://www.vill.kitashiobara.fukushima.jp/soshiki/somukikaku/5384.html",
-          "label": "村・村民ICカード",
-          "updated": "2024-07-16",
-          "checked": "2026-10-07"
+          "label": "路線バスの利用にかかる村民ICカードの交付について - 北塩原村ホームページ",
+          "updated": "2026-10-20",
+          "checked": "2026-12-04"
+        },
+        {
+          "url": "https://www.vill.kitashiobara.fukushima.jp/uploaded/attachment/5742.pdf",
+          "label": "北塩原村令和8年度高齢者サービスの手引き",
+          "updated": "",
+          "checked": "2026-12-04"
         }
       ],
-      "flag": "過去の75歳以上限定全額助成の案内と現在の村民向け無料制度は対象が異なります。高齢者専用制度の有無は総務企画課0241-23-3111へ確認してください。"
+      "flag": "2026年10月更新の村案内で運賃免除と申請条件を確認。高齢者専用制度は総務企画課防災係（0241-23-3111）へ確認。"
     },
     {
       "slug": "nishiaizu",
@@ -1650,13 +1692,15 @@
           "fare": "バス回数券を利用。自己負担・券の期限は町へ確認。",
           "routes": "バス回数券と記載。対象路線・事業者は町へ確認。",
           "apply": "取消通知書の写しを添付して申請。現在の窓口・受付期限は町の交通安全担当へ確認。",
-          "notes": [],
+          "notes": [
+            "県警の令和8年4月一覧では、申請書に取消通知書の写しを添付。"
+          ],
           "sources": [
             {
               "url": "https://www.police.pref.fukushima.jp/06.koutuu/jisyuhennousesaku.pdf",
               "label": "県警・令和8年4月市町村支援一覧",
               "updated": "",
-              "checked": "2026-10-07"
+              "checked": "2026-12-04"
             }
           ],
           "current": "needs_confirmation"
@@ -1667,7 +1711,13 @@
           "url": "https://www.police.pref.fukushima.jp/06.koutuu/jisyuhennousesaku.pdf",
           "label": "県警・令和8年4月市町村支援一覧",
           "updated": "",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
+        },
+        {
+          "url": "https://www.town.inawashiro.fukushima.jp/soshiki/2/1647.html",
+          "label": "猪苗代町内の公共交通機関について - 猪苗代町ホームページ（企画財務課）",
+          "updated": "2026-02-20",
+          "checked": "2026-12-04"
         }
       ],
       "flag": "県警の令和8年一覧でバス回数券を確認しました。年齢・居住条件、対象バス、券期限と現在の申請窓口は猪苗代町へ確認してください。"
@@ -1856,20 +1906,26 @@
           "benefit": "町営バス使用料無料。",
           "fare": "町営バス無料券を提示して無料乗車。",
           "routes": "三島町営バス。現在のデマンド路線への適用は町へ確認。",
-          "apply": "役場窓口の申請書を提出。後日郵送で無料券を交付。総務課総務係0241-48-5511。",
+          "apply": "役場窓口の申請書を提出すると、町営バス無料券が後日郵送されます。",
           "notes": [],
           "sources": [
             {
               "url": "https://www.town.mishima.fukushima.jp/soshiki/soumu/270.html",
               "label": "町・町営バス減免",
               "updated": "2020-06-30",
-              "checked": "2026-10-07"
+              "checked": "2026-12-04"
             },
             {
               "url": "https://www.police.pref.fukushima.jp/06.koutuu/jisyuhennousesaku.pdf",
               "label": "県警・令和8年4月支援一覧",
               "updated": "",
-              "checked": "2026-10-07"
+              "checked": "2026-12-04"
+            },
+            {
+              "url": "https://www.town.mishima.fukushima.jp/soshiki/soumu/254.html",
+              "label": "デマンドバスのご案内 - 三島町ホームページ",
+              "updated": "2025-08-24",
+              "checked": "2026-12-04"
             }
           ],
           "current": "needs_confirmation"
@@ -1880,13 +1936,19 @@
           "url": "https://www.town.mishima.fukushima.jp/soshiki/soumu/270.html",
           "label": "町・町営バス減免",
           "updated": "2020-06-30",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
         },
         {
           "url": "https://www.police.pref.fukushima.jp/06.koutuu/jisyuhennousesaku.pdf",
           "label": "県警・令和8年4月支援一覧",
           "updated": "",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
+        },
+        {
+          "url": "https://www.town.mishima.fukushima.jp/soshiki/soumu/254.html",
+          "label": "デマンドバスのご案内 - 三島町ホームページ",
+          "updated": "2025-08-24",
+          "checked": "2026-12-04"
         }
       ],
       "flag": "県令和8年一覧にも75歳以上の無料券が掲載されています。町の詳細本文は2020年更新のため、現在の対象路線と申請受付は総務課へ確認してください。"
@@ -1902,7 +1964,13 @@
           "url": "https://www.town.kaneyama.fukushima.jp/soshiki/19/jisyuhennnou.html",
           "label": "町・返納奨励事業",
           "updated": "2023-04-01",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
+        },
+        {
+          "url": "https://www.town.kaneyama.fukushima.jp/reikishu/reiki_honbun/c555RG00000577.html",
+          "label": "金山町乗合タクシーの設置及び運行に関する条例",
+          "updated": "",
+          "checked": "2026-12-04"
         }
       ],
       "flag": "町の案内は2023年更新です。バス向け制度の有無は総務係0241-54-5222へ確認してください。"
@@ -2116,7 +2184,7 @@
           "url": "https://www.city.minamisoma.lg.jp/portal/sections/13/1320/13201/9/2248.html",
           "label": "市・自主返納者支援",
           "updated": "2026-06-23",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
         }
       ],
       "flag": "バス向け制度の有無は生活環境課0244-24-5240へ確認してください。"
@@ -2125,17 +2193,29 @@
       "slug": "hirono",
       "name": "広野町",
       "status": "notfound",
-      "summary": "75歳以上や自主返納者向けの交通助成はタクシー用です。高齢者向けバス助成は確認できませんでした。",
+      "summary": "町の案内では町民バスの一般運賃は無料。高齢者・返納者向けタクシー券は別に案内されています。",
       "programs": [],
       "sources": [
         {
           "url": "https://www.town.hirono.fukushima.jp/iryoufukushi/koureishashien/1001572/1001937.html",
           "label": "町・タクシー助成",
           "updated": "2026-04-01",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
+        },
+        {
+          "url": "https://www.town.hirono.fukushima.jp/kurashi/koutsu/1003700/1001821.html",
+          "label": "町民バス時刻表｜広野町公式ウェブサイト",
+          "updated": "2024-07-01",
+          "checked": "2026-12-04"
+        },
+        {
+          "url": "https://www.town.hirono.fukushima.jp/kurashi/koutsu/1004941.html",
+          "label": "乗合型デマンド交通の終了及び広野町タクシー利用料金助成事業のお知らせ｜広野町公式ウェブサイト",
+          "updated": "2025-03-21",
+          "checked": "2026-12-04"
         }
       ],
-      "flag": "バス向けの制度は総務課0240-27-2111へ確認してください。"
+      "flag": "町民バスの現在の運行時刻と高齢者専用バス助成は総務課（0240-27-2111）へ確認。"
     },
     {
       "slug": "naraha",
@@ -2180,16 +2260,28 @@
           "url": "https://www.kawauchimura.jp/kurashi/ijyu-teijyu/sumai/page000382.html",
           "label": "村・バス運賃補助",
           "updated": "2017-09-18",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
         },
         {
           "url": "https://www.police.pref.fukushima.jp/06.koutuu/jisyuhennousesaku.pdf",
           "label": "県警・令和8年4月支援一覧",
           "updated": "",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
+        },
+        {
+          "url": "https://www.kawauchimura.jp/data/doc/1640667423_doc_41_0.pdf",
+          "label": "広報いいねかわうち 路線バス運賃補助",
+          "updated": "",
+          "checked": "2026-12-04"
+        },
+        {
+          "url": "https://www.kawauchimura.jp/kurashi/fukushi-kenshin/shogai-fukushi/page000157.html",
+          "label": "公共料金などの割引 | 川内村公式ホームページ",
+          "updated": "",
+          "checked": "2026-12-04"
         }
       ],
-      "flag": "村のバス運賃補助案内は2017年掲載です。最新条件と高齢者向け制度の有無は総務課0240-38-2111へ確認してください。"
+      "flag": "村の運賃補助案内と広報で対象路線を確認。最新の申請受付と高齢者専用制度は総務課（0240-38-2111）へ確認。"
     },
     {
       "slug": "okuma",
@@ -2246,13 +2338,19 @@
           "url": "https://www.town.namie.fukushima.jp/soshiki/20/39007.html",
           "label": "町・令和8年度生活支援バス",
           "updated": "2026-04-01",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
         },
         {
           "url": "https://www.town.namie.fukushima.jp/life/19/57/",
           "label": "町・高齢者福祉一覧",
           "updated": "",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
+        },
+        {
+          "url": "https://www.town.namie.fukushima.jp/soshiki/2/44239.html",
+          "label": "【NEW！】令和8年10月1日からスマモビが新しくなります - 浪江町ホームページ",
+          "updated": "2026-09-15",
+          "checked": "2026-12-04"
         }
       ],
       "flag": "高齢者・返納者向け制度の有無は介護福祉課0240-34-0238へ確認してください。"
@@ -2268,16 +2366,16 @@
           "url": "https://www.katsurao.org/soshiki/2/basujosei.html",
           "label": "村・生活路線バス運賃補助",
           "updated": "2018-10-01",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
         },
         {
           "url": "https://www.katsurao.org/soshiki/2/",
           "label": "村・住民生活課一覧",
           "updated": "",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
         }
       ],
-      "flag": "補助の詳細は2018年更新です。最新条件と高齢者向け別制度は住民生活課0240-29-2112へ確認してください。"
+      "flag": "村の案内は移経由葛尾線と購入証明の提出を記載。現在の受付と高齢者向け別制度は住民生活課（0240-29-2112）へ確認。"
     },
     {
       "slug": "shinchi",
@@ -2318,16 +2416,22 @@
           "url": "https://www.vill.iitate.fukushima.jp/uploaded/attachment/11054.pdf",
           "label": "村・2020年6月20日広報（過去の返納補助）",
           "updated": "2020-06-20",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
         },
         {
           "url": "https://www.vill.iitate.fukushima.jp/life/2/10/39/",
           "label": "村・高齢者福祉一覧",
           "updated": "",
-          "checked": "2026-10-07"
+          "checked": "2026-12-04"
+        },
+        {
+          "url": "https://www.vill.iitate.fukushima.jp/uploaded/attachment/12364.pdf",
+          "label": "飯舘村議会決算審査記録",
+          "updated": "",
+          "checked": "2026-12-04"
         }
       ],
-      "flag": "過去の補助の継続・対象・現在の受付は住民課0244-42-1618へ確認してください。現行の助成額としては案内していません。"
+      "flag": "令和2年度の広報と令和3年度議会記録を確認。現在の返納補助の受付は住民課（0244-42-1618）へ確認。"
     }
   ],
   "common": {

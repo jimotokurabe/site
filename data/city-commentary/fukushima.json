@@ -82,8 +82,8 @@
   },
   "fukushima:iitate": {
     "status": "approved",
-    "checked": "2026-11-29",
-    "scope": "生活支援ワゴン運行事業の対象、曜日別の行き先、無料、問い合わせ",
+    "checked": "2026-12-04",
+    "scope": "生活支援ワゴン運行事業の対象、曜日別の行き先、無料、問い合わせ。村の公共交通案内と2020年広報の返納補助",
     "paragraphs": [
       {
         "text": "飯舘村社会福祉協議会の生活支援ワゴンは、移動に困る高齢者を対象にしています。いいたてクリニックへの送迎は火曜と木曜で、川俣町や南相馬市へ買い物に出る便は月・水・金曜です。",
@@ -96,6 +96,13 @@
         "sources": [
           1
         ]
+      },
+      {
+        "text": "飯舘村の公共交通案内では、福島交通のバス時刻表を確認できます。運転免許を返納した人への購入費補助は、村の2020年の広報で、令和2〜4年度中の返納を対象として案内していました。",
+        "sources": [
+          2,
+          3
+        ]
       }
     ],
     "sources": [
@@ -103,13 +110,23 @@
         "label": "飯舘村社会福祉協議会「事業案内」",
         "url": "https://iitatesyakyo.com/service/",
         "location": "生活支援ワゴン運行事業の対象、曜日別の行き先、無料、問い合わせ"
+      },
+      {
+        "label": "公共交通機関のご案内 - 飯舘村ホームページ",
+        "url": "https://www.vill.iitate.fukushima.jp/soshiki/0/3205.html",
+        "location": "村の公共交通案内と2020年広報の返納補助"
+      },
+      {
+        "label": "広報いいたて 2020年6月20日号の返納支援",
+        "url": "https://www.vill.iitate.fukushima.jp/uploaded/attachment/11054.pdf",
+        "location": "村の公共交通案内と2020年広報の返納補助"
       }
     ]
   },
   "fukushima:katsurao": {
     "status": "approved",
-    "checked": "2026-11-29",
-    "scope": "2026年11月10日更新。10月1日の病院乗り入れと時刻変更、平日・土日祝の運行本数とPDF",
+    "checked": "2026-12-04",
+    "scope": "2026年11月10日更新。10月1日の病院乗り入れと時刻変更、平日・土日祝の運行本数とPDF。村の生活路線バス運賃補助案内の対象路線・購入証明",
     "paragraphs": [
       {
         "text": "葛尾村からたむら市民病院へ通うときは、船引駅と村を結ぶ「移経由葛尾線」が使えます。2026年10月1日に病院への乗り入れが始まり、運行時刻も変わりました。",
@@ -122,6 +139,12 @@
         "sources": [
           1
         ]
+      },
+      {
+        "text": "葛尾村は、落合と船引駅を結ぶ移経由葛尾線で使う定期券や回数券などの購入費を半額補助すると案内しています。ICカードの乗車券類発行証明書が必要なときは、購入時に販売窓口で発行を申し出ます。",
+        "sources": [
+          2
+        ]
       }
     ],
     "sources": [
@@ -129,6 +152,11 @@
         "label": "葛尾村「路線バスの運行について」",
         "url": "https://www.katsurao.org/soshiki/2/r03bus.html",
         "location": "2026年11月10日更新。10月1日の病院乗り入れと時刻変更、平日・土日祝の運行本数とPDF"
+      },
+      {
+        "label": "生活路線バス運賃補助 - 葛尾村ホームページ",
+        "url": "https://www.katsurao.org/soshiki/2/basujosei.html",
+        "location": "村の生活路線バス運賃補助案内の対象路線・購入証明"
       }
     ]
   },
@@ -261,6 +289,396 @@
         "label": "へき地医療バス | 健康・福祉 | くらし | 古殿町",
         "url": "https://www.town.furudono.fukushima.jp/kurashi/kenkou-fukushi/hekichiiryoubus",
         "location": "社協の地域福祉活動、町のへき地医療バスのコース"
+      }
+    ]
+  },
+  "fukushima:hanawa": {
+    "status": "approved",
+    "checked": "2026-12-04",
+    "scope": "町のお出かけタクシー利用券案内の対象・期限",
+    "paragraphs": [
+      {
+        "text": "塙町のお出かけタクシー利用券は、町に住所があり在宅で生活する方が対象です。70〜79歳は二輪を除く運転免許を持たない方、80歳以上は免許の有無を問わず申請できます。券は交付年度の3月31日まで使えます。",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "塙町高齢者外出支援タクシー利用料金助成事業について | 塙町公式ホームページ",
+        "url": "https://www.town.hanawa.fukushima.jp/page/page001219.html",
+        "location": "町のお出かけタクシー利用券案内の対象・期限"
+      }
+    ]
+  },
+  "fukushima:hinoemata": {
+    "status": "approved",
+    "checked": "2026-12-04",
+    "scope": "福島県警の令和8年4月支援一覧の檜枝岐村欄",
+    "paragraphs": [
+      {
+        "text": "福島県警の令和8年4月一覧によると、檜枝岐村の支援は村内在住の80歳以上が対象です。自主返納した人は運転経歴証明書、免許を更新しなかった人は更新しなかった免許証を提示した場合に、3万円が1回交付されると案内されています。",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "福島県警の自主返納支援一覧（令和8年4月）",
+        "url": "https://www.police.pref.fukushima.jp/06.koutuu/jisyuhennousesaku.pdf",
+        "location": "福島県警の令和8年4月支援一覧の檜枝岐村欄"
+      }
+    ]
+  },
+  "fukushima:hirata": {
+    "status": "approved",
+    "checked": "2026-12-04",
+    "scope": "村の令和8年度タクシー料金助成チラシの利用条件",
+    "paragraphs": [
+      {
+        "text": "平田村の令和8年度のタクシー券は、ひらたタクシーで1回の支払いに8枚まで使えます。券は1枚500円で、4,000円を超える分は自己負担になります。",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "平田村タクシー料金助成事業チラシ（令和8年度）",
+        "url": "https://www.vill.hirata.fukushima.jp/uploaded/attachment/5198.pdf",
+        "location": "村の令和8年度タクシー料金助成チラシの利用条件"
+      }
+    ]
+  },
+  "fukushima:hirono": {
+    "status": "approved",
+    "checked": "2026-12-04",
+    "scope": "町の令和8年度タクシー利用料金助成の交付枚数と利用方法",
+    "paragraphs": [
+      {
+        "text": "広野町のタクシー助成券は、4〜6月に申請すると48枚、1〜3月に申請すると12枚です。券を使えるのは町内の区間で、有効期限は利用決定年度の末日です。",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "広野町タクシー利用料金助成事業｜広野町公式ウェブサイト",
+        "url": "https://www.town.hirono.fukushima.jp/iryoufukushi/koureishashien/1001572/1001937.html",
+        "location": "町の令和8年度タクシー利用料金助成の交付枚数と利用方法"
+      }
+    ]
+  },
+  "fukushima:inawashiro": {
+    "status": "approved",
+    "checked": "2026-12-04",
+    "scope": "福島県警の令和8年4月支援一覧の猪苗代町欄",
+    "paragraphs": [
+      {
+        "text": "猪苗代町の返納支援は、福島県警の令和8年4月一覧では、バス回数券やタクシー回数券、商品券を組み合わせて合計3万円以内です。申請には運転免許証取消通知書の写しを添えます。",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "福島県警の自主返納支援一覧（令和8年4月）",
+        "url": "https://www.police.pref.fukushima.jp/06.koutuu/jisyuhennousesaku.pdf",
+        "location": "福島県警の令和8年4月支援一覧の猪苗代町欄"
+      }
+    ]
+  },
+  "fukushima:kagamiishi": {
+    "status": "approved",
+    "checked": "2026-12-04",
+    "scope": "町の返納支援の電子申請と継続支援の対象欄",
+    "paragraphs": [
+      {
+        "text": "鏡石町では、返納直後の1万円相当の支援に、2026年3月31日からオンラインで申請できます。継続支援のタクシー利用券は、同じ年度に1万円相当の支援の交付決定を受けた人は対象外です。",
+        "sources": [
+          1,
+          2
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "鏡石町高齢者運転免許証自主返納者支援事業 | 鏡石町公式ホームページ[福島県]",
+        "url": "https://www.town.kagamiishi.fukushima.jp/kurashi/seikatu_bousai/bouhan/011457.html",
+        "location": "町の返納支援の電子申請と継続支援の対象欄"
+      },
+      {
+        "label": "鏡石町高齢交通弱者対策事業　～運転免許証自主返納者への継続支援制度～ | 鏡石町公式ホームページ[福島県]",
+        "url": "https://www.town.kagamiishi.fukushima.jp/kurashi/seikatu_bousai/bouhan/011491.html",
+        "location": "町の返納支援の電子申請と継続支援の対象欄"
+      }
+    ]
+  },
+  "fukushima:kaneyama": {
+    "status": "approved",
+    "checked": "2026-12-04",
+    "scope": "町の返納奨励の券種・申請窓口",
+    "paragraphs": [
+      {
+        "text": "金山町の返納支援で交付する乗合タクシー券は、70歳未満には400円券、70歳以上には300円券です。申請は、取消通知書の取消日か運転経歴証明書の交付日から1年以内で、役場と横田出張所で受け付けています。",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "運転免許を自主返納された方へ乗合タクシー券を交付しています - 福島県金山町公式ホームページ　自然の恵みと笑顔あふれる　かねやま",
+        "url": "https://www.town.kaneyama.fukushima.jp/soshiki/19/jisyuhennnou.html",
+        "location": "町の返納奨励の券種・申請窓口"
+      }
+    ]
+  },
+  "fukushima:kawamata": {
+    "status": "approved",
+    "checked": "2026-12-04",
+    "scope": "町の返納支援案内の利用区間・予約",
+    "paragraphs": [
+      {
+        "text": "川俣町の返納支援でもらう乗合タクシー券は、自宅とまちなかの指定乗降所の間で片道につき1枚使います。行きも帰りも、利用する便の運行時間の30分前までに予約します。",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "高齢者運転免許自主返納支援事業について - 川俣町公式ホームページ",
+        "url": "https://www.town.kawamata.lg.jp/site/kurashi-tetsuzuki/koureisyaunntenjisyuhennnou.html",
+        "location": "町の返納支援案内の利用区間・予約"
+      }
+    ]
+  },
+  "fukushima:kawauchi": {
+    "status": "approved",
+    "checked": "2026-12-04",
+    "scope": "村の運賃補助案内と広報の対象路線・申請方法",
+    "paragraphs": [
+      {
+        "text": "川内村では、村内に停留所がある福島交通と新常磐交通の路線バスを対象に、村民の運賃の半額を払い戻すと案内しています。乗車時に領収書を運転手に依頼し、申請時に役場の総務課へ提出します。",
+        "sources": [
+          1,
+          2
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "バス運賃補助 | 移住・定住 | 川内村公式ホームページ",
+        "url": "https://www.kawauchimura.jp/kurashi/ijyu-teijyu/sumai/page000382.html",
+        "location": "村の運賃補助案内と広報の対象路線・申請方法"
+      },
+      {
+        "label": "広報いいねかわうち 路線バス運賃補助",
+        "url": "https://www.kawauchimura.jp/data/doc/1640667423_doc_41_0.pdf",
+        "location": "村の運賃補助案内と広報の対象路線・申請方法"
+      }
+    ]
+  },
+  "fukushima:kitashiobara": {
+    "status": "approved",
+    "checked": "2026-12-04",
+    "scope": "村の村民ICカード案内の申請・乗降方法",
+    "paragraphs": [
+      {
+        "text": "北塩原村の対象区間を無料で利用するには、村民ICカードと村民証を申請します。乗車時はカードを読み取り機にかざして村民証を運転手に提示し、降車時にもう一度カードをかざします。",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "路線バスの利用にかかる村民ICカードの交付について - 北塩原村ホームページ",
+        "url": "https://www.vill.kitashiobara.fukushima.jp/soshiki/somukikaku/5384.html",
+        "location": "村の村民ICカード案内の申請・乗降方法"
+      }
+    ]
+  },
+  "fukushima:koori": {
+    "status": "approved",
+    "checked": "2026-12-04",
+    "scope": "町の高齢者福祉事業のおでかけパス欄",
+    "paragraphs": [
+      {
+        "text": "桑折町のおでかけパスを提示すると、認定事業者のタクシーを1回500円で利用できます。乗り降りは町内が対象で、公立藤田病院も町内扱いです。目的地でタクシーに待ってもらうことはできません。",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "主な高齢者福祉事業 - 桑折町ホームページ（健康福祉課）",
+        "url": "https://www.town.koori.fukushima.jp/soshiki/4/1337.html",
+        "location": "町の高齢者福祉事業のおでかけパス欄"
+      }
+    ]
+  },
+  "fukushima:kunimi": {
+    "status": "approved",
+    "checked": "2026-12-04",
+    "scope": "町の令和8年4月更新の支給内容",
+    "paragraphs": [
+      {
+        "text": "国見町の返納支援では、指定タクシー会社用と国見まちなかタクシー用の券を5,000円分ずつ受け取るか、どちらか一方だけで1万円分を受け取るか選べます。券の有効期限は発行日から2年間です。",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "高齢者等運転免許証自主返納支援事業 - 国見町ホームページ",
+        "url": "https://www.town.kunimi.fukushima.jp/soshiki/17/5926.html",
+        "location": "町の令和8年4月更新の支給内容"
+      }
+    ]
+  },
+  "fukushima:miharu": {
+    "status": "approved",
+    "checked": "2026-12-04",
+    "scope": "町の令和8年度の町営バス運行案内の福祉回数券と朝コース",
+    "paragraphs": [
+      {
+        "text": "三春町営バスの福祉回数券は、70歳以上の人や障がい者手帳を持つ人が利用でき、大人用は7枚1,000円または15枚2,000円です。町営バスの予約型朝コースは、事前登録をしてから電話や町公式LINEで予約します。",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "令和8年4月からの町営バスの運行について | 三春町公式ホームページ【福島県三春町】Miharu Town",
+        "url": "https://www.town.miharu.fukushima.jp/soshiki/4/tyoueibasu.html",
+        "location": "町の令和8年度の町営バス運行案内の福祉回数券と朝コース"
+      }
+    ]
+  },
+  "fukushima:minamiaizu": {
+    "status": "approved",
+    "checked": "2026-12-04",
+    "scope": "町の返納支援案内の利用方法、令和8年度のガイド55頁",
+    "paragraphs": [
+      {
+        "text": "南会津町の返納支援で交付する共通利用券は、本人と申請済みの配偶者が使用できます。対象のバスやタクシーなどで金券として使えますが、利用券のおつりは出ません。",
+        "sources": [
+          1,
+          2
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "運転免許証自主返納支援事業",
+        "url": "https://www.town.minamiaizu.lg.jp/official/soshikikarasagasu/sogoseisakuka/koukyoukoutsuu/589.html",
+        "location": "町の返納支援案内の利用方法、令和8年度のガイド55頁"
+      },
+      {
+        "label": "南会津町令和8年度支援事業ガイドブック",
+        "url": "https://www.town.minamiaizu.lg.jp/material/files/group/3/R8_guidebook.pdf",
+        "location": "町の返納支援案内の利用方法、令和8年度のガイド55頁"
+      }
+    ]
+  },
+  "fukushima:minamisoma": {
+    "status": "approved",
+    "checked": "2026-12-04",
+    "scope": "市の令和8年6月更新の対象・支援内容",
+    "paragraphs": [
+      {
+        "text": "南相馬市の返納支援のタクシー利用券は、返納した本人のほか、同居していて免許を持たない人も使えます。券は対象の返納者に1回交付され、有効期限は交付決定日から3年以内です。",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "高齢者運転免許証自主返納支援事業",
+        "url": "https://www.city.minamisoma.lg.jp/portal/sections/13/1320/13201/9/2248.html",
+        "location": "市の令和8年6月更新の対象・支援内容"
+      }
+    ]
+  },
+  "fukushima:mishima": {
+    "status": "approved",
+    "checked": "2026-12-04",
+    "scope": "町の町営バス減免・デマンドバス案内",
+    "paragraphs": [
+      {
+        "text": "三島町に住所がある満75歳以上の人は、申請すると町営バスの無料券を郵送で受け取れます。町のデマンドバス案内でも、満75歳以上の町民は免除を申請して無料券を受け取ると案内しています。",
+        "sources": [
+          1,
+          2
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "町営バスの減免制度について - 三島町ホームページ",
+        "url": "https://www.town.mishima.fukushima.jp/soshiki/soumu/270.html",
+        "location": "町の町営バス減免・デマンドバス案内"
+      },
+      {
+        "label": "デマンドバスのご案内 - 三島町ホームページ",
+        "url": "https://www.town.mishima.fukushima.jp/soshiki/soumu/254.html",
+        "location": "町の町営バス減免・デマンドバス案内"
+      }
+    ]
+  },
+  "fukushima:nakajima": {
+    "status": "approved",
+    "checked": "2026-12-04",
+    "scope": "村の童里夢号案内の予約・乗降場所",
+    "paragraphs": [
+      {
+        "text": "中島村の乗合タクシー「童里夢号」は電話予約制です。予約時は氏名、電話番号、乗車時間、乗車場所、降車場所を伝えます。村内に加え、矢吹町や泉崎村、白河市東地区の指定施設で乗降できます。",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "乗合タクシー「童里夢号」について | 中島村公式ホームページ",
+        "url": "https://www.vill-nakajima.jp/page/page001465.html",
+        "location": "村の童里夢号案内の予約・乗降場所"
+      }
+    ]
+  },
+  "fukushima:namie": {
+    "status": "approved",
+    "checked": "2026-12-04",
+    "scope": "町のスマートモビリティ統合告知と令和8年度生活支援バス案内",
+    "paragraphs": [
+      {
+        "text": "浪江町の町内向けデマンドタクシーは、2026年10月に「なみえスマートモビリティ」に統合されました。町民の運賃免除を受ける際は、予約時に町民であることを申告し、乗車時に住所を確認できる書類を見せます。",
+        "sources": [
+          1,
+          2
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "【NEW！】令和8年10月1日からスマモビが新しくなります - 浪江町ホームページ",
+        "url": "https://www.town.namie.fukushima.jp/soshiki/2/44239.html",
+        "location": "町のスマートモビリティ統合告知と令和8年度生活支援バス案内"
+      },
+      {
+        "label": "令和8年度生活支援バス運行のお知らせ - 浪江町ホームページ",
+        "url": "https://www.town.namie.fukushima.jp/soshiki/20/39007.html",
+        "location": "町のスマートモビリティ統合告知と令和8年度生活支援バス案内"
       }
     ]
   }
