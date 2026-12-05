@@ -836,16 +836,16 @@
           "age_min": null,
           "eligibility": "秩父別町に住所、年度内65歳到達者を含む65歳以上。到達年度4月から利用可能。",
           "benefit": "対象区間運賃差額を町が負担。",
-          "fare": "片道200円。R7詳細では200円券10枚2,000円、年間5冊まで。R8券有効4月1日～R9年3月31日。",
-          "routes": "きたそライナー号、道北バス、沿岸バスで深川市内へ。R7登録区間は空知中央バス町内～深川市立病院、道北・沿岸町内～深川十字街。",
-          "apply": "印鑑持参し役場住民課社会福祉係へ。R7詳細は本人来庁で顔写真撮影、区間登録し後日登録証、券購入。乗車時整理券を取り降車時登録証提示・券投入。0164-33-2111。",
+          "fare": "片道200円。令和8年度券は2026年4月1日から2027年3月31日まで。",
+          "routes": "きたそライナー号、道北バス、沿岸バスで深川市内へ。ライナー移行後の停留所別の適用区間は要確認。",
+          "apply": "印鑑を持参し役場住民課社会福祉係へ。購入上限や本人確認・精算手順は要確認。",
           "notes": [],
           "sources": [
             {
               "url": "https://town.chippubetsu.hokkaido.jp/category/detail.html?category=life&content=645",
               "label": "秩父別町・きたそライナー／高齢者バス利用",
               "updated": "",
-              "checked": "2026-10-07"
+              "checked": "2026-12-05"
             },
             {
               "url": "https://town.chippubetsu.hokkaido.jp/common/img/content/content_20260319_150343.pdf",
@@ -868,7 +868,7 @@
           "url": "https://town.chippubetsu.hokkaido.jp/category/detail.html?category=life&content=645",
           "label": "秩父別町・きたそライナー／高齢者バス利用",
           "updated": "",
-          "checked": "2026-10-07"
+          "checked": "2026-12-05"
         },
         {
           "url": "https://town.chippubetsu.hokkaido.jp/common/img/content/content_20260319_150343.pdf",
@@ -883,7 +883,7 @@
           "checked": "2026-10-07"
         }
       ],
-      "flag": "現行ページとR8配布に更新日なし。R7の冊数上限・詳細手順ときたそライナー移行後の登録区間を社会福祉係に確認してください。"
+      "flag": "きたそライナー移行後の登録区間、現年度の購入上限と精算手順は社会福祉係（0164-33-2111）へ確認してください。"
     },
     {
       "slug": "uryu",
@@ -1903,7 +1903,7 @@
               "url": "https://www.town.furubira.lg.jp/life/detail.php?id=18",
               "label": "古平町・コミュニティバス料金",
               "updated": "",
-              "checked": "2026-10-07"
+              "checked": "2026-12-05"
             }
           ],
           "current": "needs_confirmation"
@@ -1914,7 +1914,7 @@
           "url": "https://www.town.furubira.lg.jp/life/detail.php?id=18",
           "label": "古平町・コミュニティバス料金",
           "updated": "",
-          "checked": "2026-10-07"
+          "checked": "2026-12-05"
         }
       ],
       "flag": "更新日表示なし、R5年5月の運行変更案内があります。現行無料運賃・居住条件・年齢確認書類を総合政策課0135-48-9836に確認してください。"
@@ -2630,7 +2630,7 @@
       "slug": "hidaka",
       "name": "日高町",
       "status": "active",
-      "summary": "70歳以上の乗車証は1か月800円～12か月8,000円の案内。日高振内町営バス実証運行では証所持者が無料。",
+      "summary": "70歳以上向けの高齢者バス乗車証で、12月からのすこバスと日高振内町営バス実証便を無料で利用できます。",
       "programs": [
         {
           "name": "高齢者バス乗車証",
@@ -2638,11 +2638,11 @@
           "age_min": 70,
           "eligibility": "町内在住の70歳以上。",
           "benefit": "乗車証購入負担1か月800円、3か月2,000円、6か月4,000円、12か月8,000円。",
-          "fare": "証利用時無料の案内あり。対象路線別の取扱いは確認。",
-          "routes": "町内の生活路線バス。2026年10月1日～2027年1月31日の日高振内町営バス実証運行にも適用。",
+          "fare": "高齢者バス乗車証の所持者はすこバスと日高振内町営バス実証便で無料。",
+          "routes": "町内の生活路線バス。日高振内町営バス実証運行（2026年10月1日～2027年1月31日）、2026年12月からのすこバス（門別地区・日高地区線・日高占冠線）にも適用。",
           "apply": "乗車証交付の必要書類の記載なし。実証バスは利用者登録が必要、不定期便は予約も必要。高齢者福祉課等へ。",
           "notes": [
-            "価格根拠は2024年案内で現行確認が必要。実証バスの無料対象は2026年案内で確認。"
+            "乗車証の価格は2024年の福祉案内。実証便とすこバスの無料扱いは2026年の運行案内で確認。"
           ],
           "sources": [
             {
@@ -2654,14 +2654,20 @@
             {
               "url": "https://www.town.hidaka.hokkaido.jp/life/?content=4259",
               "label": "日高振内町営バス実証運行",
-              "updated": "2026-08-28",
-              "checked": "2026-10-07"
+              "updated": "2026-10-13",
+              "checked": "2026-12-05"
             },
             {
               "url": "https://www.pref.hokkaido.lg.jp/fs/1/3/1/6/5/0/2/1/_/%E3%80%90%E5%AE%8C%E6%88%90%E3%80%91%E9%AB%98%E9%BD%A2%E9%81%8B%E8%BB%A2%E8%80%85%E3%81%AB%E3%82%88%E3%82%8B%E4%BA%A4%E9%80%9A%E4%BA%8B%E6%95%85%E9%98%B2%E6%AD%A2%E3%81%AB%E8%B3%87%E3%81%99%E3%82%8B%E5%8F%96%E7%B5%84.pdf",
               "label": "北海道移動支援一覧・令和7年12月末現在",
               "updated": "",
               "checked": "2026-10-07"
+            },
+            {
+              "url": "https://www.town.hidaka.hokkaido.jp/life/?content=4571",
+              "label": "日高町・すこバスの運行について",
+              "updated": "2026-11-27",
+              "checked": "2026-12-05"
             }
           ],
           "current": "needs_confirmation"
@@ -2677,8 +2683,14 @@
         {
           "url": "https://www.town.hidaka.hokkaido.jp/life/?content=4259",
           "label": "日高振内町営バス実証運行",
-          "updated": "2026-08-28",
-          "checked": "2026-10-07"
+          "updated": "2026-10-13",
+          "checked": "2026-12-05"
+        },
+        {
+          "url": "https://www.town.hidaka.hokkaido.jp/life/?content=4571",
+          "label": "日高町・すこバスの運行について",
+          "updated": "2026-11-27",
+          "checked": "2026-12-05"
         }
       ],
       "flag": "乗車証価格は1年以上前の案内。現行料金・対象路線・証の交付を高齢者福祉課01456-2-6561へ確認。"
@@ -2704,13 +2716,13 @@
               "url": "https://www.town.biratori.hokkaido.jp/material/files/group/11/matidayori260327.pdf",
               "label": "まちだより令和8年3月27日",
               "updated": "2026-03-27",
-              "checked": "2026-10-07"
+              "checked": "2026-12-05"
             },
             {
               "url": "https://www.town.hidaka.hokkaido.jp/life/?content=4259",
               "label": "日高振内町営バス実証運行",
-              "updated": "2026-08-28",
-              "checked": "2026-10-07"
+              "updated": "2026-10-13",
+              "checked": "2026-12-05"
             }
           ],
           "current": "document_checked"
@@ -2721,13 +2733,13 @@
           "url": "https://www.town.biratori.hokkaido.jp/material/files/group/11/matidayori260327.pdf",
           "label": "まちだより令和8年3月27日",
           "updated": "2026-03-27",
-          "checked": "2026-10-07"
+          "checked": "2026-12-05"
         },
         {
           "url": "https://www.town.hidaka.hokkaido.jp/life/?content=4259",
           "label": "日高振内町営バス実証運行",
-          "updated": "2026-08-28",
-          "checked": "2026-10-07"
+          "updated": "2026-10-13",
+          "checked": "2026-12-05"
         }
       ],
       "flag": "紙面発行日を確認。地区別の範囲等は町民福祉係01457-4-6113へ確認。返納支援の買物券は対象外。"
@@ -3063,7 +3075,7 @@
           "url": "https://www.town.fukushima.hokkaido.jp/kurasi/kotsu/demandbus/",
           "label": "福島町デマンドバス",
           "updated": "",
-          "checked": "2026-10-07"
+          "checked": "2026-12-05"
         },
         {
           "url": "https://www.town.fukushima.hokkaido.jp/hukushi/koureisha/otoshiyori/",
@@ -3368,7 +3380,9 @@
           "fare": "証を提示し通常運賃の2分の1を負担。",
           "routes": "江差町内の路線バス運行区間のみ。",
           "apply": "高齢者・特定疾患者乗車証交付申請書を提出。書類の詳細は高齢あんしん課へ確認。",
-          "notes": [],
+          "notes": [
+            "令和8年4月の広報では乗車証の有効期限はなく、紛失・汚損時は申請により再交付できます。"
+          ],
           "sources": [
             {
               "url": "https://www.hokkaido-esashi.jp/modules/lifeinfo/content0028.html",
@@ -3381,6 +3395,12 @@
               "label": "高齢者等交通費助成実施要綱",
               "updated": "2016-03-30",
               "checked": "2026-10-07"
+            },
+            {
+              "url": "https://www.hokkaido-esashi.jp/files/uid000001_2026-4_web.pdf",
+              "label": "広報えさし令和8年4月号",
+              "updated": "2026-04-01",
+              "checked": "2026-12-05"
             }
           ],
           "current": "needs_confirmation"
@@ -3398,9 +3418,21 @@
           "label": "高齢者等交通費助成実施要綱",
           "updated": "2016-03-30",
           "checked": "2026-10-07"
+        },
+        {
+          "url": "https://www.hokkaido-esashi.jp/modules/chousei/content0545.html",
+          "label": "江差町長の令和8年9月所信表明",
+          "updated": "2026-09-09",
+          "checked": "2026-12-05"
+        },
+        {
+          "url": "https://www.hokkaido-esashi.jp/files/uid000001_2026-4_web.pdf",
+          "label": "広報えさし令和8年4月号",
+          "updated": "2026-04-01",
+          "checked": "2026-12-05"
         }
       ],
-      "flag": "現行掲載本文に更新日なし、要綱は平成28年告示で古い。対象区間・在宅条件・申請を高齢あんしん課（0139-52-6726）へ確認。"
+      "flag": "4月の広報は町内の路線バス助成、9月の町長所信は町外への拡大方針を記載。町外区間の開始日・対象区間は高齢あんしん課（0139-52-6726）へ確認してください。"
     },
     {
       "slug": "kaminokuni",
@@ -3773,7 +3805,7 @@
           "url": "https://www.city.furano.hokkaido.jp/life/docs/239200.html",
           "label": "公式案内",
           "updated": "2026-04-01",
-          "checked": "2026-10-07"
+          "checked": "2026-12-05"
         }
       ],
       "flag": "ふらのりは公式が公共交通サービスと説明しておりバスと明記されていません。バス制度の有無は企画振興課0167-39-2304へ確認してください。"
@@ -3953,6 +3985,12 @@
           "label": "福祉バスについての町回答",
           "updated": "2024-11-01",
           "checked": "2026-10-07"
+        },
+        {
+          "url": "https://www.town.higashikagura.lg.jp/docs/14943.html",
+          "label": "東神楽町・かぐらいど実証運行",
+          "updated": "",
+          "checked": "2026-12-05"
         }
       ],
       "flag": "一般助成の現行金額・所得区分・必要書類、返納助成の申請期限と追加書類は未確認です。計画は令和6年3月策定、返納の詳細案内は2024年更新です。健康ふくし課社会福祉係（0166-83-5430）へ確認してください。令和8年度のオンデマンド交通助成は本文でバスの明記を確認できず別扱いとしています。"
@@ -4411,7 +4449,7 @@
               "url": "https://www.town.bifuka.hokkaido.jp/cms/section/jyuuminn/nuv41p000000c8pn.html",
               "label": "仁宇布デマンドバスの利用",
               "updated": "2026-09-04",
-              "checked": "2026-10-07"
+              "checked": "2026-12-05"
             },
             {
               "url": "https://www.town.bifuka.hokkaido.jp/cms/section/jyuuminn/i63vp600000047lt.html",
@@ -4434,7 +4472,7 @@
           "url": "https://www.town.bifuka.hokkaido.jp/cms/section/jyuuminn/nuv41p000000c8pn.html",
           "label": "仁宇布デマンドバスの利用",
           "updated": "2026-09-04",
-          "checked": "2026-10-07"
+          "checked": "2026-12-05"
         },
         {
           "url": "https://www.town.bifuka.hokkaido.jp/cms/section/jyuuminn/i63vp600000047lt.html",
@@ -4498,7 +4536,7 @@
               "url": "https://www.town.horokanai.hokkaido.jp/kurasu/testuduki-zei-hojo/chiiki-kasseika",
               "label": "地域活性化・路線バス助成",
               "updated": "",
-              "checked": "2026-10-07"
+              "checked": "2026-12-05"
             }
           ],
           "current": "needs_confirmation"
@@ -4509,7 +4547,7 @@
           "url": "https://www.town.horokanai.hokkaido.jp/kurasu/testuduki-zei-hojo/chiiki-kasseika",
           "label": "地域活性化・路線バス助成",
           "updated": "",
-          "checked": "2026-10-07"
+          "checked": "2026-12-05"
         }
       ],
       "flag": "案内の更新日と申請方法・購入上限・定期券の助成手続きは未確認です。地域振興室（代表0165-35-2121）へ確認してください。"
@@ -4706,7 +4744,7 @@
               "url": "https://www.town.haboro.lg.jp/kurashi/kankyo/traffic/hot-go.html",
               "label": "町内循環バスほっと号",
               "updated": "",
-              "checked": "2026-10-07"
+              "checked": "2026-12-05"
             },
             {
               "url": "https://www.pref.hokkaido.lg.jp/fs/1/3/1/6/5/0/2/1/_/%E3%80%90%E5%AE%8C%E6%88%90%E3%80%91%E9%AB%98%E9%BD%A2%E9%81%8B%E8%BB%A2%E8%80%85%E3%81%AB%E3%82%88%E3%82%8B%E4%BA%A4%E9%80%9A%E4%BA%8B%E6%95%85%E9%98%B2%E6%AD%A2%E3%81%AB%E8%B3%87%E3%81%99%E3%82%8B%E5%8F%96%E7%B5%84.pdf",
@@ -4723,7 +4761,7 @@
           "url": "https://www.town.haboro.lg.jp/kurashi/kankyo/traffic/hot-go.html",
           "label": "町内循環バスほっと号",
           "updated": "",
-          "checked": "2026-10-07"
+          "checked": "2026-12-05"
         },
         {
           "url": "https://www.pref.hokkaido.lg.jp/fs/1/3/1/6/5/0/2/1/_/%E3%80%90%E5%AE%8C%E6%88%90%E3%80%91%E9%AB%98%E9%BD%A2%E9%81%8B%E8%BB%A2%E8%80%85%E3%81%AB%E3%82%88%E3%82%8B%E4%BA%A4%E9%80%9A%E4%BA%8B%E6%95%85%E9%98%B2%E6%AD%A2%E3%81%AB%E8%B3%87%E3%81%99%E3%82%8B%E5%8F%96%E7%B5%84.pdf",
@@ -4754,7 +4792,7 @@
       "slug": "enbetsu",
       "name": "遠別町",
       "status": "active",
-      "summary": "バス乗車券30枚を毎年4月に交付。タクシー券10枚との選択。",
+      "summary": "70歳以上の高齢者交通費助成のほか、要件を満たす65歳以上の自主返納者へ沿岸バス回数券または北星ハイヤー乗車券を上限3万円分交付します。",
       "programs": [
         {
           "name": "高齢者交通費助成事業",
@@ -4781,6 +4819,26 @@
             }
           ],
           "current": "needs_confirmation"
+        },
+        {
+          "name": "高齢者運転免許返納支援事業",
+          "kind": "henno",
+          "age_min": 65,
+          "eligibility": "遠別町に住民登録があり6か月以上居住する満65歳以上で、有効期限内の自主返納から1年以内。本人と同居者に町税等の滞納がなく、暴力団員等でないこと。",
+          "benefit": "沿岸バス回数券または北星ハイヤー乗車券を上限3万円分交付。",
+          "fare": "沿岸バス回数券を運賃に充当。回数券・乗車券の使用期限なし、紛失時は再交付なし。",
+          "routes": "沿岸バス。特急はぼろ号、特急ましけ号、特急あさひかわ号、臨時便等は対象外。",
+          "apply": "自主返納後1年以内に申請書、身分証明書、運転免許取消通知書を役場1階の住民課住民係へ。",
+          "notes": [],
+          "sources": [
+            {
+              "url": "https://www.town.embetsu.hokkaido.jp/docs/4206.html",
+              "label": "遠別町・高齢者運転免許返納支援事業",
+              "updated": "2026-07-15",
+              "checked": "2026-12-05"
+            }
+          ],
+          "current": "document_checked"
         }
       ],
       "sources": [
@@ -4795,6 +4853,12 @@
           "label": "交通費助成申請書",
           "updated": "",
           "checked": "2026-10-07"
+        },
+        {
+          "url": "https://www.town.embetsu.hokkaido.jp/docs/4206.html",
+          "label": "遠別町・高齢者運転免許返納支援事業",
+          "updated": "2026-07-15",
+          "checked": "2026-12-05"
         }
       ],
       "flag": "2025年4月更新の案内です。令和8年度の交付条件、申請時の添付書類、券を超える運賃の扱いは福祉保険担当（01632-7-2114）へ確認してください。"
@@ -4934,7 +4998,7 @@
           "eligibility": "満70歳以上の町民。",
           "benefit": "町内で乗降する定期路線バスが無料。",
           "fare": "町外との往来は一部町内区間を含んでも対象外。",
-          "routes": "浜頓別町行政区域内の定期路線バスで町内乗車・町内降車の場合。",
+          "routes": "宗谷バスと中頓別・浜頓別デマンドバスのうち、町内の対象区間で乗降する場合。",
           "apply": "印鑑と顔写真（縦3cm×横2.4cm）を保健福祉課福祉係へ持参し申請。",
           "notes": [],
           "sources": [
@@ -4942,7 +5006,13 @@
               "url": "http://www.town.hamatonbetsu.hokkaido.jp/life/detail.php?content=307",
               "label": "高齢者無料バス",
               "updated": "",
-              "checked": "2026-10-07"
+              "checked": "2026-12-05"
+            },
+            {
+              "url": "https://www1.g-reiki.net/hamatonbetsu/reiki_honbun/a132RG00000286.html",
+              "label": "浜頓別町高齢者無料バス乗車助成事業実施要綱",
+              "updated": "2024-05-21",
+              "checked": "2026-12-05"
             }
           ],
           "current": "needs_confirmation"
@@ -4953,7 +5023,13 @@
           "url": "http://www.town.hamatonbetsu.hokkaido.jp/life/detail.php?content=307",
           "label": "高齢者無料バス",
           "updated": "",
-          "checked": "2026-10-07"
+          "checked": "2026-12-05"
+        },
+        {
+          "url": "https://www1.g-reiki.net/hamatonbetsu/reiki_honbun/a132RG00000286.html",
+          "label": "浜頓別町高齢者無料バス乗車助成事業実施要綱",
+          "updated": "2024-05-21",
+          "checked": "2026-12-05"
         }
       ],
       "flag": "案内の更新日と乗車証の有効期間、現在の対象路線は未確認です。保健福祉課福祉係（01634-2-2551）へ確認してください。"
@@ -4998,6 +5074,12 @@
           "label": "公式案内",
           "updated": "",
           "checked": "2026-10-07"
+        },
+        {
+          "url": "https://www.esashi.jp/files/koho/pdf/129_47228628.pdf",
+          "label": "広報えさし令和8年4月号",
+          "updated": "2026-04-01",
+          "checked": "2026-12-05"
         }
       ],
       "flag": "旧高齢者パスも引き続き利用可能と案内されています。現行路線と別の高齢者限定助成の有無は企画課公共交通係（0163-62-1329）へ確認してください。"
@@ -5146,7 +5228,7 @@
           "url": "https://www.town.horonobe.lg.jp/www4/section/jumin/le009f000001m9ff.html",
           "label": "公式案内",
           "updated": "2026-04-27",
-          "checked": "2026-10-07"
+          "checked": "2026-12-05"
         }
       ],
       "flag": "別の高齢者向けバス支援の有無は保健福祉課福祉グループ（01632-5-1113）へ確認してください。"
@@ -5345,7 +5427,7 @@
               "url": "https://www.town.bihoro.hokkaido.jp/site/koukyoukoutu/2546.html",
               "label": "運転免許自主返納等支援",
               "updated": "2026-04-01",
-              "checked": "2026-10-07"
+              "checked": "2026-12-05"
             }
           ],
           "current": "needs_confirmation"
@@ -5356,7 +5438,7 @@
           "url": "https://www.town.bihoro.hokkaido.jp/site/koukyoukoutu/2546.html",
           "label": "運転免許自主返納等支援",
           "updated": "2026-04-01",
-          "checked": "2026-10-07"
+          "checked": "2026-12-05"
         }
       ],
       "flag": "自主返納のほか失効・一定の取消しも対象です。券を超える運賃の精算と取消しの場合の期限・証明書類は町民活動グループ（0152-77-6537）へ確認してください。"
@@ -5636,7 +5718,7 @@
               "url": "https://engaru.jp/information/page.php?id=199",
               "label": "高齢者のりもの助成サービス",
               "updated": "",
-              "checked": "2026-10-07"
+              "checked": "2026-12-05"
             }
           ],
           "current": "needs_confirmation"
@@ -5647,7 +5729,7 @@
           "url": "https://engaru.jp/information/page.php?id=199",
           "label": "高齢者のりもの助成サービス",
           "updated": "",
-          "checked": "2026-10-07"
+          "checked": "2026-12-05"
         }
       ],
       "flag": "令和8年度の受付案内で確認していますが、ページの更新日、助成券の有効期限と100円未満の運賃の扱いは保健福祉課福祉担当（0158-42-4813）へ確認してください。 利用区間の運賃・差額の支払いは申込窓口で確認してください。"
@@ -6498,7 +6580,7 @@
               "url": "https://www.town.hokkaido-ikeda.lg.jp/kurashi/kokyokotu/tetudo-basu/unko.html",
               "label": "あいバス・返納者無料",
               "updated": "",
-              "checked": "2026-10-07"
+              "checked": "2026-12-05"
             }
           ],
           "current": "needs_confirmation"
@@ -6537,7 +6619,7 @@
           "url": "https://www.town.hokkaido-ikeda.lg.jp/kurashi/kokyokotu/tetudo-basu/unko.html",
           "label": "あいバス・返納者無料",
           "updated": "",
-          "checked": "2026-10-07"
+          "checked": "2026-12-05"
         },
         {
           "url": "https://www.town.hokkaido-ikeda.lg.jp/kurashi/kokyokotu/tetudo-basu/10056.html",
@@ -6587,7 +6669,7 @@
           "url": "https://www.town.honbetsu.hokkaido.jp/web/news/details/post_517.html",
           "label": "令和8年度ハイヤー利用券",
           "updated": "",
-          "checked": "2026-10-07"
+          "checked": "2026-12-05"
         },
         {
           "url": "https://www.town.honbetsu.hokkaido.jp/web/life/details/post_82.html",
@@ -6945,7 +7027,7 @@
               "url": "https://www.townhamanaka.jp/kenkou_fukushi_iryou/fukushi/2017-0322-bus.html",
               "label": "高齢者バス等利用助成",
               "updated": "",
-              "checked": "2026-10-07"
+              "checked": "2026-12-05"
             },
             {
               "url": "https://www1.g-reiki.net/townhamanaka/reiki_honbun/a205RG00000394.html",
@@ -6962,7 +7044,7 @@
           "url": "https://www.townhamanaka.jp/kenkou_fukushi_iryou/fukushi/2017-0322-bus.html",
           "label": "高齢者バス等利用助成",
           "updated": "",
-          "checked": "2026-10-07"
+          "checked": "2026-12-05"
         },
         {
           "url": "https://www1.g-reiki.net/townhamanaka/reiki_honbun/a205RG00000394.html",
