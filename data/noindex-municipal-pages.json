@@ -1,0 +1,77 @@
+{
+  "decided": "2026-12-05",
+  "decision": "オーナーの決定（2026-12-05）。公式情報が見つからず解説文を書けなかった市町村ページを、検索に出ないようにする（noindex, follow）。ページ自体は残し、リンクもそのまま。サイトマップからは外す。",
+  "how_to_restore": "情報が見つかって解説文を書けたら、そのページのエントリを entries から消す。tools/build.py を実行すると、その日からページは検索に出る状態に戻り、サイトマップにも入る。",
+  "entries": [
+    {
+      "page": "aomori-menkyo-henno/inakadate.html",
+      "prefecture": "青森県",
+      "city": "田舎館村",
+      "reason": "村公式の交通・福祉ページで、現行の買い物・通院支援を確認できなかった。鉄道駅の時刻表は自治体の公式資料ではないため、根拠にしない。",
+      "checked_sources": ["https://konantetsudo.jp/station/station-konan/station-konan11/（鉄道会社の資料。根拠にしない）"]
+    },
+    {
+      "page": "hokkaido-menkyo-henno/shosanbetsu.html",
+      "prefecture": "北海道",
+      "city": "初山別村",
+      "reason": "村の紹介ページは村営交通の時刻・利用条件を載せず、沿岸バスのアクセスを案内するだけだった。",
+      "checked_sources": ["https://www.vill.shosanbetsu.lg.jp/kankoumiryoku/shosanbetsumura/"]
+    },
+    {
+      "page": "yamanashi-menkyo-henno/tabayama.html",
+      "prefecture": "山梨県",
+      "city": "丹波山村",
+      "reason": "村公式の西東京バス時刻表は令和6年10月改正のもので、最新ではない。村民タクシーの現行の条件は確認できなかった。",
+      "checked_sources": ["https://www.vill.tabayama.yamanashi.jp/access/access.html"]
+    },
+    {
+      "page": "hokkaido-menkyo-henno/nishiokoppe.html",
+      "prefecture": "北海道",
+      "city": "西興部村",
+      "reason": "村の2026年7月改正時刻表は取得したが、想定する目的地への乗り継ぎと復路の接続を確定できなかった。",
+      "checked_sources": ["https://vill.nishiokoppe.lg.jp/section/kikaku/feeuub0000002c4j.html"]
+    },
+    {
+      "page": "okinawa-menkyo-henno/iheya.html",
+      "prefecture": "沖縄県",
+      "city": "伊平屋村",
+      "reason": "村の2026年8月運行案内と画像の時刻表は取得したが、停留所と目的地の対応を読み合わせできなかった。",
+      "checked_sources": ["https://www.vill.iheya.okinawa.jp/soshiki/9/1156.html"]
+    },
+    {
+      "page": "fukushima-menkyo-henno/izumizaki.html",
+      "prefecture": "福島県",
+      "city": "泉崎村",
+      "reason": "村の案内と令和7年度時刻表は確認したが、令和8年度の時刻・予約条件を示す資料は見つからなかった。",
+      "checked_sources": ["https://www.vill.izumizaki.fukushima.jp/kurashi-tetsuduki/page001443.html"]
+    },
+    {
+      "page": "okayama-menkyo-henno/shoo.html",
+      "prefecture": "岡山県",
+      "city": "勝央町",
+      "reason": "県の愛カードの利用案内だけでは、町内の対象便と割引の適用手順を確定できなかった。",
+      "checked_sources": ["https://www.pref.okayama.lg.jp/page/279623.html"]
+    },
+    {
+      "page": "okinawa-menkyo-henno/urasoe.html",
+      "prefecture": "沖縄県",
+      "city": "浦添市",
+      "reason": "市の既存計画PDFは404。別の協議資料は実証の基本案で、現行の運行期間・登録・予約条件を確認できなかった。",
+      "checked_sources": ["https://www.city.urasoe.lg.jp/doc/2025060400094/file_contents/2025643192035_1.pdf（404）"]
+    },
+    {
+      "page": "shimane-menkyo-henno/chibu.html",
+      "prefecture": "島根県",
+      "city": "知夫村",
+      "reason": "厚生局の事例資料は過去の事業概要だけを載せ、運行主体の現行の利用案内と予約条件を確認できなかった。",
+      "checked_sources": ["https://kouseikyoku.mhlw.go.jp/chugokushikoku/chiiki_000481368.pdf"]
+    },
+    {
+      "page": "okinawa-menkyo-henno/kin.html",
+      "prefecture": "沖縄県",
+      "city": "金武町",
+      "reason": "2026年3月6日更新の町ページで通院支援の対象・送迎・一部負担を確認したが、その内容はページの既存の「公式情報で確認した補足」に載っている。新しい解説は根拠が重なるため追加しなかった。利用料の具体額はページにも載っていない。",
+      "checked_sources": ["https://www.town.kin.okinawa.jp/iryo_kenko_fukushi/koreishafukushi_kaigo/koureisya-sa-bisu/2244.html"]
+    }
+  ]
+}

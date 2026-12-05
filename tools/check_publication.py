@@ -14,6 +14,8 @@ BASE = 'https://jimotokurabe.jp/'
 GA = 'G-T1PQ72Q40S'
 ADS = 'ca-pub-2542211932832864'
 paths = json.loads((OUT / 'enriched-pages.json').read_text())
+# 公式情報が見つからず検索対象から外すページ（build.py と同じ一覧を読む）
+NOINDEX = {e['page'] for e in json.loads((ROOT / 'data' / 'noindex-municipal-pages.json').read_text(encoding='utf-8'))['entries']}
 redirects = json.loads((ROOT / 'tools' / 'mobility-redirects.json').read_text())
 redirect_files = set()
 issues, page_info, local_links = [], {}, []
@@ -67,7 +69,10 @@ for f in sorted(OUT.rglob('*.html')):
     if len(s.select('h1')) != 1:
         issues.append([str(rel), 'h1 count'])
     robots = [m.get('content', '').lower() for m in s.select('meta[name="robots"],meta[name="googlebot"]')]
-    if any('noindex' in r or 'nofollow' in r for r in robots):
+    if rel.as_posix() in NOINDEX:
+        if robots != ['noindex, follow']:
+            issues.append([str(rel), 'noindex robots', robots])
+    elif any('noindex' in r or 'nofollow' in r for r in robots):
         issues.append([str(rel), 'public robots'])
     trackers = s.select('script[data-jk-analytics="gtag"]')
     if len(trackers) != 1 or 'assets/analytics.js?v=' not in trackers[0].get('src', '') or 'googletagmanager.com/gtag/js' in raw:
@@ -120,7 +125,10 @@ sitemap_list = [n.text for n in ET.parse(OUT / 'sitemap.xml').findall('.//{http:
 sitemap = set(sitemap_list)
 if len(sitemap_list) != len(sitemap):
     issues.append(['sitemap.xml', 'duplicate URLs'])
-public_canonicals = {p['canonical'] for p in page_info.values() if p['canonical']}
+public_canonicals = {p['canonical'] for f, p in page_info.items() if p['canonical'] and f.relative_to(OUT).as_posix() not in NOINDEX}
+for path in sorted(NOINDEX):
+    if BASE + path in sitemap:
+        issues.append([path, 'noindex page in sitemap'])
 if sitemap != public_canonicals:
     issues.append(['sitemap.xml', 'public canonical coverage', sorted(public_canonicals - sitemap), sorted(sitemap - public_canonicals)])
 for old in sorted(set(redirects) - redirect_files):
@@ -143,7 +151,7 @@ for key, path in paths.items():
     if not p:
         issues.append([key, 'missing municipality page'])
         continue
-    if p['canonical'] not in sitemap:
+    if path not in NOINDEX and p['canonical'] not in sitemap:
         issues.append([key, 'sitemap'])
     if not {pref, (OUT / 'index.html').resolve()} <= p['crumb']:
         issues.append([key, 'breadcrumb'])
