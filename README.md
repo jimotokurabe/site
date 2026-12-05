@@ -15,6 +15,7 @@ GitHub Pages（main ブランチの直下）で公開しています。
 | `tools/bus_pages.py`、`tools/validate_bus.py`、`tools/verify_bus_evidence.py`、`assets/bus.css` | バス比較の画面生成、全市町村と必須項目の検証、非公開の根拠原文の照合、比較ページ専用の見た目 |
 | `data/<県>-menkyo-henno.json` の `pref` | 県の名前・単位（市町／市町村）・県内共通の割引。`draft: true` の県は下書き（検索に出さず、サイトマップにも載せない）。ほかの県も同じ形のファイルを置けば、`<県>-menkyo-henno.html`・`<県>-taxi.html` ができる |
 | `tools/check_quotes.py` | 調べたときの抜き書きが、いまの公式ページに載っているかを確かめる |
+| `data/noindex-municipal-pages.json` | 公式情報が見つからず解説文を書けなかった市町村ページの一覧。ページに `noindex, follow` を入れ、サイトマップから外す（検索に出さない）。`tools/build.py` が読む。情報が見つかったら、その自治体のエントリを消す。理由と確認した資料は `調査/2026-12-05_公式情報が見つからない市町村ページの検索対象外/` |
 | `data/hanashikata.json` | 「親に運転の話をはじめる、最初のひと言」（`henno-hanashikata.html`）の質問・タイプ・ひと言の例と、出典（警察庁の返納件数・支援マニュアル・#8080）。ひと言はサイトが書いた例で、事実ではない。数字と出典は確かめた日を `checked` に書く |
 | `data/east-harima-mobility.json` | 東播磨5市町と周辺4市区の地域交通と運賃助成。`east-harima-mobility.html` の元データ。公式ページの確認日は `checked` に書く |
 | `data/mobility-coverage.json` | 東播磨と周辺の交通情報を市町村に対応付ける。市区町村の一部だけを扱う場合は `partial` と対象地区を明記する |

@@ -9,6 +9,7 @@ import hashlib
 import json
 import re
 import shutil
+import xml.etree.ElementTree as ET
 from html import escape
 from pathlib import Path
 from urllib.parse import quote
@@ -2719,6 +2720,60 @@ def municipal_mobility_coverage(data, prefs):
     return entries
 
 
+def noindex_pages():
+    """公式情報が見つからず検索対象から外す市町村ページ（data/noindex-municipal-pages.json）。
+    情報が見つかったら、そのページのエントリを消せば通常に戻る。"""
+    data = json.loads((ROOT / "data/noindex-municipal-pages.json").read_text(encoding="utf-8"))
+    pages = [entry["page"] for entry in data["entries"]]
+    if len(pages) != len(set(pages)):
+        raise ValueError("noindex の対象ページが重複しています")
+    return set(pages)
+
+
+def add_noindex_follow(html):
+    """検索に出さないが、リンクはたどってよいという指示をページの head に入れる。
+    市町村ページは national_pages.py が BeautifulSoup で書き直すため、同じ方法で入れる。"""
+    from bs4 import BeautifulSoup
+    soup = BeautifulSoup(html, "html.parser")
+    robots = soup.select('meta[name="robots"]')
+    if robots:
+        if len(robots) == 1 and "noindex" in robots[0].get("content", ""):
+            return html  # 下書きの確認用ページは、すでに noindex が入っている
+        raise ValueError("robots の指定がすでにあるため、noindex を入れられません")
+    canonical = soup.select('link[rel="canonical"]')
+    if len(canonical) != 1:
+        raise ValueError("canonical が1つではないため、noindex を入れられません")
+    canonical[0].insert_before(soup.new_tag("meta", attrs={"name": "robots", "content": "noindex, follow"}))
+    return str(soup)
+
+
+def apply_noindex(out, pages):
+    """検索対象から外すページに noindex を入れ、サイトマップからも外す。
+    市町村ページは build.py と national_pages.py の2つから作られ、サイトマップも両方が書くため、
+    すべて作り終えた最後にまとめて直す。"""
+    for relative in sorted(pages):
+        path = out / relative
+        if not path.is_file():
+            raise ValueError(f"noindex の対象ページがありません: {relative}")
+        path.write_text(add_noindex_follow(path.read_text(encoding="utf-8")), encoding="utf-8")
+    sitemap = out / "sitemap.xml"
+    if not sitemap.exists():
+        return 0
+    ns = "http://www.sitemaps.org/schemas/sitemap/0.9"
+    ET.register_namespace("", ns)
+    tree = ET.parse(sitemap)
+    root = tree.getroot()
+    hidden_urls = {SITE + relative for relative in pages}
+    removed = 0
+    for url in list(root):
+        loc = url.find(f"{{{ns}}}loc")
+        if loc is not None and loc.text in hidden_urls:
+            root.remove(url)
+            removed += 1
+    tree.write(sitemap, encoding="utf-8", xml_declaration=True)
+    return removed
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--out", default=str(ROOT))
@@ -2860,6 +2915,9 @@ def main():
         path = out / old
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(mobility_redirect_page(destination), encoding="utf-8")
+    noindex = noindex_pages()
+    removed = apply_noindex(out, noindex)
+    print(f"noindex: {len(noindex)}件（サイトマップから{removed}件除外）")
     print("built:", ", ".join(pages), "| draft" if a.draft else "")
 
 
