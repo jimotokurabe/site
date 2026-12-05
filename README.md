@@ -15,6 +15,7 @@ GitHub Pages（main ブランチの直下）で公開しています。
 | `tools/bus_pages.py`、`tools/validate_bus.py`、`tools/verify_bus_evidence.py`、`assets/bus.css` | バス比較の画面生成、全市町村と必須項目の検証、非公開の根拠原文の照合、比較ページ専用の見た目 |
 | `data/<県>-menkyo-henno.json` の `pref` | 県の名前・単位（市町／市町村）・県内共通の割引。`draft: true` の県は下書き（検索に出さず、サイトマップにも載せない）。ほかの県も同じ形のファイルを置けば、`<県>-menkyo-henno.html`・`<県>-taxi.html` ができる |
 | `tools/check_quotes.py` | 調べたときの抜き書きが、いまの公式ページに載っているかを確かめる |
+| `data/municipality-neighbors.json`、`tools/build_neighbors.py`、`tools/neighbor_band.py`、`assets/neighbor-band.css` | 市町村ページの「お隣の市町村とくらべる」帯。隣り合う市町村を事前に計算したデータ（元は国土交通省の国土数値情報・行政区域データ2025年版、CC BY 4.0）と、帯を作る処理、見た目。隣は共有する境界が長い順に3件まで。離島などで隣がない48市町村は同じ県の近い市町村で代える。境界データを取り直すときだけ `build_neighbors.py`（`shapely` が必要）を手で実行する。ふだんの build はこのファイルを読むだけ |
 | `data/noindex-municipal-pages.json` | 公式情報が見つからず解説文を書けなかった市町村ページの一覧。ページに `noindex, follow` を入れ、サイトマップから外す（検索に出さない）。`tools/build.py` が読む。情報が見つかったら、その自治体のエントリを消す。理由と確認した資料は `調査/2026-12-05_公式情報が見つからない市町村ページの検索対象外/` |
 | `data/hanashikata.json` | 「親に運転の話をはじめる、最初のひと言」（`henno-hanashikata.html`）の質問・タイプ・ひと言の例と、出典（警察庁の返納件数・支援マニュアル・#8080）。ひと言はサイトが書いた例で、事実ではない。数字と出典は確かめた日を `checked` に書く |
 | `data/east-harima-mobility.json` | 東播磨5市町と周辺4市区の地域交通と運賃助成。`east-harima-mobility.html` の元データ。公式ページの確認日は `checked` に書く |
@@ -108,3 +109,9 @@ python3 tools/validate_bus.py
 `assets/benefit-integration.css` と `assets/benefit-integration.js` が表示切替、既存のページ内リンクの展開、家族用メモへの支援選択を担当します。選択した項目IDは市町村ごとにブラウザ内へ保存します。共有メモには選んだ掲載記録の条件・注意点・出典URL・確認日を保持し、金額は合算しません。JavaScriptが使えない場合と印刷時は全4項目を表示します。プライバシーポリシーにも保存内容を記載しています。
 
 通常の `python3 tools/build.py` で再生成してください。`python3 tools/check_benefit_integration.py` は短文化済みの `8765f097` と全市町村の4記録を比較し、原文・リンク・確認日とデータファイルの不変を検証します。旧HTMLで他の支援欄が入れ子になっていた場合は、各支援の原文を個別に一度ずつ比較します。従来の `check_compact_city.py` と `check_publication.py` も併用します。
+
+## お隣の市町村とくらべる帯（2026-12-05）
+
+`tools/national_city.py` が、全1,741市町村ページの「支援一覧」の下（地域の確認日の下）に帯を入れます。自分の市町村と、隣り合う市町村を3件まで並べ、4種類の支援の掲載状況を示します。違いのある項目は色と「違い：◯◯は…」の文字で示し、相手の列から相手のページへ移れます。表に出すのは各ページがすでに載せている要約（公式出典付き）だけで、長い条件は載せず相手のページへ案内します。「掲載なし」は制度がないという意味ではなく、既存の方針どおりです。
+
+隣接関係は `data/municipality-neighbors.json` に事前計算して置き、ページを開いたときに外部のサーバーやAPIは使いません。出典と利用条件は同ファイルの `source`、各ページの帯の下、運営者情報（`about.html`）に書いています。`python3 -m unittest tools/test_neighbor_band.py` で、全市町村にデータがあること、隣の判定が往復で合うこと、全ページに帯があることを確かめます。

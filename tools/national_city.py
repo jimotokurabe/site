@@ -671,6 +671,8 @@ def build_all(root:Path,out:Path,draft:bool=False)->dict:
     from benefit_integration import apply_benefit_integration
     from outing_supports import write_catalog, city_links
     from transport_cost import load_estimates
+    from neighbor_band import load_neighbors, summarize, band_html, PLACEHOLDER
+    from bs4 import Comment
     import shutil
     root=Path(root);out=Path(out);out.mkdir(parents=True,exist_ok=True)
     reference=Path(__file__).resolve().parent/'templates'/'national'
@@ -686,7 +688,7 @@ button,.city-switch a,.crumb a,footer a{min-height:48px}.sources a,.facts a,.rec
     (assets/'national-city.css').write_text(base_css+css_add,encoding='utf-8')
     js=city_js(kobe.find_all('script')[-1].string)
     (assets/'national-city.js').write_text(js,encoding='utf-8')
-    for name in ('warm-shared.css', 'warm-city.css', 'visual-city.css', 'warm-experience.js', 'family-guide.webp', 'compact-city.css', 'benefit-integration.css', 'benefit-integration.js'):
+    for name in ('warm-shared.css', 'warm-city.css', 'visual-city.css', 'warm-experience.js', 'family-guide.webp', 'compact-city.css', 'benefit-integration.css', 'benefit-integration.js', 'neighbor-band.css'):
         if (root/'assets'/name).resolve() != (assets/name).resolve():
             shutil.copy2(root/'assets'/name, assets/name)
     prefs,bus,taxi,supp,mobility=gather(root)
@@ -700,6 +702,9 @@ button,.city-switch a,.crumb a,footer a{min-height:48px}.sources a,.facts a,.rec
     assert len(wanted)==1741 and len(set(wanted))==1741
     assert set(wanted)==set(indexed),'City enumeration differs between supplements and return records'
     grouped_count=0
+    neighbors=load_neighbors(root)
+    neighbor_names={f'{p}:{s}':(d['pref']['name'],c['n']) for p,d in prefs.items() for c in d['cities'] for s in [c['slug']]}
+    neighbor_summaries={};pending={}
     (assets/"seo.css").write_text((root/"assets/seo.css").read_text(encoding="utf-8"),encoding="utf-8")
     for pid,slug in wanted:
         c,d=indexed[(pid,slug)];a=adopted(pid,c,d,bus,taxi,supp,mobility)
@@ -737,8 +742,13 @@ button,.city-switch a,.crumb a,footer a{min-height:48px}.sources a,.facts a,.rec
         apply_warm_city(soup)
         apply_visual_city(soup, a)
         apply_compact_city(soup, pid, slug, a)
+        neighbor_summaries[f'{pid}:{slug}']=summarize(soup, a)
         city_links(soup, pid, slug, outing_cities.get((pid, slug)))
         apply_benefit_integration(soup, pid, slug, estimate_available=f'{pid}:{slug}' in estimate_cities)
+        soup.head.append(soup.new_tag('link',rel='stylesheet',href='../assets/neighbor-band.css?v=neighbors-20261205'))
+        layout_box=soup.select_one('main > .layout')
+        assert layout_box is not None,f'No place for the neighbor band: {pid}:{slug}'
+        layout_box.insert_before(Comment(PLACEHOLDER[4:-3]))
         if any(item.get('legacy_page') for item in a['mobility']):
             alias = soup.new_tag('span', id='return-h', attrs={'class': 'legacy-anchor'})
             soup.select_one('#benefit').insert(0, alias)
@@ -758,8 +768,13 @@ button,.city-switch a,.crumb a,footer a{min-height:48px}.sources a,.facts a,.rec
         for note in soup.select('.print-only'):
             note.string='申請・利用前には、各制度の公式案内と窓口で最新の条件をご確認ください。'
         doc=str(soup)
-        target=out/f'{pid}-menkyo-henno/{slug}.html';target.parent.mkdir(exist_ok=True);target.write_text(doc,encoding='utf-8')
+        target=out/f'{pid}-menkyo-henno/{slug}.html';target.parent.mkdir(exist_ok=True)
+        pending[f'{pid}:{slug}']=(target,doc)
         if a['bus']:grouped_count+=sum(aligned(c,p) for p in a['bus'].get('programs',[]))
+    # Neighbours' summaries are only known once every page is rendered.
+    for key,(target,doc) in pending.items():
+        assert doc.count(PLACEHOLDER)==1,key
+        target.write_text(doc.replace(PLACEHOLDER,band_html(key,neighbors,neighbor_summaries,neighbor_names)),encoding='utf-8')
     return {'cities':len(wanted),'handcrafted':len(HAND),'generic':len(wanted)-len(HAND),'bus_prefectures':len(bus),'unlisted_bus_cities':sum(pid not in bus for pid,slug in wanted),'mobility_cities':len(mobility),'return_bus_display_groups':grouped_count,'draft':draft}
 
 if __name__=='__main__':
