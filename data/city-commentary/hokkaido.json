@@ -206,7 +206,7 @@
   },
   "hokkaido:furubira": {
     "status": "approved",
-    "checked": "2026-11-29",
+    "checked": "2026-12-05",
     "scope": "2026年4月の有償化、運行日、11月末と12月以降の時刻表、富沢8丁目の降車条件",
     "paragraphs": [
       {
@@ -220,6 +220,12 @@
         "sources": [
           1
         ]
+      },
+      {
+        "text": "古平町の町内コミュニティバスは、65歳以上なら運賃が無料です。乗車時に年齢が分かるものの提示を求められる場合があります。",
+        "sources": [
+          2
+        ]
       }
     ],
     "sources": [
@@ -227,6 +233,11 @@
         "label": "古平町「町外便バス」",
         "url": "https://www.town.furubira.lg.jp/life/detail.php?id=406",
         "location": "2026年4月の有償化、運行日、11月末と12月以降の時刻表、富沢8丁目の降車条件"
+      },
+      {
+        "label": "古平町・コミュニティバス料金",
+        "url": "https://www.town.furubira.lg.jp/life/detail.php?id=18",
+        "location": "町内コミュニティバスでの年齢確認"
       }
     ]
   },
@@ -690,6 +701,386 @@
         "label": "美唄市・市民バス",
         "url": "https://www.city.bibai.hokkaido.jp/soshiki/6/832.html",
         "location": "学校休業期間の最終便の予約"
+      }
+    ]
+  },
+  "hokkaido:bifuka": {
+    "status": "approved",
+    "checked": "2026-12-05",
+    "scope": "仁宇布線の方面別の予約締切",
+    "paragraphs": [
+      {
+        "text": "美深町の仁宇布線デマンドバスは、仁宇布方面なら発車30分前、美深方面なら発車1時間前までに名士バスへ予約します。町の案内では、高齢者敬老バス乗車証でも利用できます。",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "仁宇布デマンドバスの利用",
+        "url": "https://www.town.bifuka.hokkaido.jp/cms/section/jyuuminn/nuv41p000000c8pn.html",
+        "location": "仁宇布線の方面別の予約締切"
+      }
+    ]
+  },
+  "hokkaido:bihoro": {
+    "status": "approved",
+    "checked": "2026-12-05",
+    "scope": "返納・失効時の申請期限と券の有効期間",
+    "paragraphs": [
+      {
+        "text": "美幌町の共通助成券は、自主返納日または免許の有効期限が切れた日から1年以内に申請します。有効期限切れで申請する場合は期限の切れた免許証を持参し、交付された券は交付日から3年間使えます。",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "運転免許自主返納等支援",
+        "url": "https://www.town.bihoro.hokkaido.jp/site/koukyoukoutu/2546.html",
+        "location": "返納・失効時の申請期限と券の有効期間"
+      }
+    ]
+  },
+  "hokkaido:biratori": {
+    "status": "approved",
+    "checked": "2026-12-05",
+    "scope": "令和8年度の老人福祉バスの負担金",
+    "paragraphs": [
+      {
+        "text": "平取町の老人福祉バス無料乗車身分証は、令和8年度の負担金が年3,600円で、豊糠地区は1,800円です。年度途中から申請する場合は月割で、新規申請には縦3cm・横2.5cmの顔写真が必要です。",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "まちだより令和8年3月27日",
+        "url": "https://www.town.biratori.hokkaido.jp/material/files/group/11/matidayori260327.pdf",
+        "location": "令和8年度の老人福祉バスの負担金"
+      }
+    ]
+  },
+  "hokkaido:chippubetsu": {
+    "status": "approved",
+    "checked": "2026-12-05",
+    "scope": "深川市内までの高齢者利用券と対象バス",
+    "paragraphs": [
+      {
+        "text": "秩父別町に住む65歳以上の方は、町が発行する利用券で深川市内まで片道200円で移動できます。対象は、きたそライナー号、道北バス、沿岸バスです。",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "秩父別町・きたそライナー／高齢者バス利用",
+        "url": "https://town.chippubetsu.hokkaido.jp/category/detail.html?category=life&content=645",
+        "location": "深川市内までの高齢者利用券と対象バス"
+      }
+    ]
+  },
+  "hokkaido:enbetsu": {
+    "status": "approved",
+    "checked": "2026-12-05",
+    "scope": "返納支援の回数券と対象外の便",
+    "paragraphs": [
+      {
+        "text": "遠別町の自主返納支援では、対象者に上限3万円分の沿岸バス回数券か北星ハイヤー乗車券を交付します。沿岸バス回数券は特急はぼろ号・ましけ号・あさひかわ号や臨時便などには使えません。回数券・乗車券に有効期限はなく、紛失時の再交付はありません。",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "遠別町・高齢者運転免許返納支援事業",
+        "url": "https://www.town.embetsu.hokkaido.jp/docs/4206.html",
+        "location": "返納支援の回数券と対象外の便"
+      }
+    ]
+  },
+  "hokkaido:engaru": {
+    "status": "approved",
+    "checked": "2026-12-05",
+    "scope": "のりもの助成券の枚数と旧年度券",
+    "paragraphs": [
+      {
+        "text": "遠軽町の高齢者のりもの助成では、バスまたはハイヤーの1乗車につき100円分の券1枚が使え、1人に年72枚が交付されます。令和7年度以前の助成証と券は2026年4月から使えません。",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "高齢者のりもの助成サービス",
+        "url": "https://engaru.jp/information/page.php?id=199",
+        "location": "のりもの助成券の枚数と旧年度券"
+      }
+    ]
+  },
+  "hokkaido:esashi-hiyama": {
+    "status": "approved",
+    "checked": "2026-12-05",
+    "scope": "半額乗車証の申請と再交付",
+    "paragraphs": [
+      {
+        "text": "檜山の江差町では、町内を運行する路線バスの半額乗車証を役場窓口で申請できます。すでに発行された乗車証に有効期限はなく、紛失や汚損の際は申請で再交付を受けられます。",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "広報えさし令和8年4月号",
+        "url": "https://www.hokkaido-esashi.jp/files/uid000001_2026-4_web.pdf",
+        "location": "半額乗車証の申請と再交付"
+      }
+    ]
+  },
+  "hokkaido:esashi-soya": {
+    "status": "approved",
+    "checked": "2026-12-05",
+    "scope": "無料パスの利用区間と町外の運賃",
+    "paragraphs": [
+      {
+        "text": "枝幸町の定期路線バス無料パスは、宗谷バス浜頓別線と音標・雄武線のうち枝幸町内の区間で利用できます。町外区間は有料です。",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "広報えさし令和8年4月号",
+        "url": "https://www.esashi.jp/files/koho/pdf/129_47228628.pdf",
+        "location": "無料パスの利用区間と町外の運賃"
+      }
+    ]
+  },
+  "hokkaido:fukushima": {
+    "status": "approved",
+    "checked": "2026-12-05",
+    "scope": "デマンドバスの予約と運行条件",
+    "paragraphs": [
+      {
+        "text": "北海道福島町のデマンドバスは、予約が入った場合に運行します。利用する際は山崎ハイヤーへ予約し、一般運賃は片道300円です。",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "福島町デマンドバス",
+        "url": "https://www.town.fukushima.hokkaido.jp/kurasi/kotsu/demandbus/",
+        "location": "デマンドバスの予約と運行条件"
+      }
+    ]
+  },
+  "hokkaido:furano": {
+    "status": "approved",
+    "checked": "2026-12-05",
+    "scope": "ふらのりの初回登録と運賃の支払い",
+    "paragraphs": [
+      {
+        "text": "富良野市の「ふらのり」は75歳以上が1回200円で、初回は会員登録が必要です。支払いには現金か、ふらのりの車内で販売している回数券を使います。",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "公式案内",
+        "url": "https://www.city.furano.hokkaido.jp/life/docs/239200.html",
+        "location": "ふらのりの初回登録と運賃の支払い"
+      }
+    ]
+  },
+  "hokkaido:haboro": {
+    "status": "approved",
+    "checked": "2026-12-05",
+    "scope": "ほっと号で使う無料パス",
+    "paragraphs": [
+      {
+        "text": "羽幌町の町内循環バス「ほっと号」は、中学生以上の普通運賃が1乗車100円で、町のパスを提示すると運賃が無料になります。祝日と年末年始を除く月曜から金曜に運行します。",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "町内循環バスほっと号",
+        "url": "https://www.town.haboro.lg.jp/kurashi/kankyo/traffic/hot-go.html",
+        "location": "ほっと号で使う無料パス"
+      }
+    ]
+  },
+  "hokkaido:hamanaka": {
+    "status": "approved",
+    "checked": "2026-12-05",
+    "scope": "共通回数券の交通機関と交付案内",
+    "paragraphs": [
+      {
+        "text": "浜中町で4月1日時点に70歳以上の対象者には、4月に申請書兼受領書が郵送されます。年1万円分の共通回数券は、町営バスやくしろバスのほか、霧多布中央ハイヤーやJR花咲線などでも使えます。",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "高齢者バス等利用助成",
+        "url": "https://www.townhamanaka.jp/kenkou_fukushi_iryou/fukushi/2017-0322-bus.html",
+        "location": "共通回数券の交通機関と交付案内"
+      }
+    ]
+  },
+  "hokkaido:hamatonbetsu": {
+    "status": "approved",
+    "checked": "2026-12-05",
+    "scope": "無料乗車証の対象と利用区間",
+    "paragraphs": [
+      {
+        "text": "浜頓別町に住民登録がある満70歳以上の方は、無料乗車証を申請できます。宗谷バスと中頓別・浜頓別デマンドバスで、乗る場所と降りる場所がいずれも町内の対象路線を利用する際、乗務員に乗車証を提示します。",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www1.g-reiki.net/hamatonbetsu/reiki_honbun/a132RG00000286.html",
+        "label": "浜頓別町高齢者無料バス乗車助成事業実施要綱",
+        "location": "第2条から第5条、第7条"
+      }
+    ]
+  },
+  "hokkaido:hidaka": {
+    "status": "approved",
+    "checked": "2026-12-05",
+    "scope": "12月からのすこバスと高齢者バス乗車証",
+    "paragraphs": [
+      {
+        "text": "日高町の予約制乗合バス「すこバス」は2026年12月から門別地区で運行区域を拡大し、日高地区で本格運行しています。町の高齢者バス乗車証を持っている方は、門別地区と日高地区の対象便を無料で利用できます。利用には事前登録が必要です。",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "日高町・すこバスの運行について",
+        "url": "https://www.town.hidaka.hokkaido.jp/life/?content=4571",
+        "location": "12月からのすこバスと高齢者バス乗車証"
+      }
+    ]
+  },
+  "hokkaido:higashikagura": {
+    "status": "approved",
+    "checked": "2026-12-05",
+    "scope": "かぐらいどの高齢者割引カード",
+    "paragraphs": [
+      {
+        "text": "東神楽町に住民登録がある満70歳以上の方は、「かぐらいど」の高齢者割引カードを提示すると1回200円で年度内10回まで利用できます。カードは複合施設はなのわの健康ふくし課か、ふれあい交流館で申請します。",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "東神楽町・かぐらいど実証運行",
+        "url": "https://www.town.higashikagura.lg.jp/docs/14943.html",
+        "location": "かぐらいどの高齢者割引カード"
+      }
+    ]
+  },
+  "hokkaido:honbetsu": {
+    "status": "approved",
+    "checked": "2026-12-05",
+    "scope": "ハイヤー利用券の交付額と年度末期限",
+    "paragraphs": [
+      {
+        "text": "本別町の要件を満たす方には、500円券30枚で計1万5,000円分のハイヤー利用券が交付されます。令和8年度分は2027年3月31日まで有効で、町はオンラインでも試験的に申請を受け付けています。",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "令和8年度ハイヤー利用券",
+        "url": "https://www.town.honbetsu.hokkaido.jp/web/news/details/post_517.html",
+        "location": "ハイヤー利用券の交付額と年度末期限"
+      }
+    ]
+  },
+  "hokkaido:horokanai": {
+    "status": "approved",
+    "checked": "2026-12-05",
+    "scope": "深名線の助成回数券の額面と購入額",
+    "paragraphs": [
+      {
+        "text": "幌加内町に住所がある65歳以上の方は、JR北海道バス深名線の1,100円分の回数券を500円で購入できます。同じ路線には、対象者向けの定期券助成もあります。",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "地域活性化・路線バス助成",
+        "url": "https://www.town.horokanai.hokkaido.jp/kurasu/testuduki-zei-hojo/chiiki-kasseika",
+        "location": "深名線の助成回数券の額面と購入額"
+      }
+    ]
+  },
+  "hokkaido:horonobe": {
+    "status": "approved",
+    "checked": "2026-12-05",
+    "scope": "ハイヤー助成カードの家族利用と期限",
+    "paragraphs": [
+      {
+        "text": "幌延町のハイヤー助成では、電子チケットの入ったカードを年度ごとに交付します。同じ世帯の対象者でチケットを共有でき、カードは年度末で使えなくなります。",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "公式案内",
+        "url": "https://www.town.horonobe.lg.jp/www4/section/jumin/le009f000001m9ff.html",
+        "location": "ハイヤー助成カードの家族利用と期限"
+      }
+    ]
+  },
+  "hokkaido:ikeda": {
+    "status": "approved",
+    "checked": "2026-12-05",
+    "scope": "定期券を使ったあいバスへの乗り継ぎ",
+    "paragraphs": [
+      {
+        "text": "池田町の「あいバス」では、JRまたは十勝バスの定期券を運転手に提示すると、運賃が無料になります。十勝バスへの乗り継ぎには別に乗継割引があり、利用時は双方の運転手に申し出ます。",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "あいバス・返納者無料",
+        "url": "https://www.town.hokkaido-ikeda.lg.jp/kurashi/kokyokotu/tetudo-basu/unko.html",
+        "location": "定期券を使ったあいバスへの乗り継ぎ"
       }
     ]
   }
