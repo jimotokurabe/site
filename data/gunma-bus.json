@@ -122,7 +122,7 @@
           "kind": "discount",
           "age_min": null,
           "eligibility": "渋川市内在住の65歳以上（令和9年3月31日までに65歳になる方を含む）。免許の有無にかかわらず対象。登録ICが必要。",
-          "benefit": "対象バス運賃の50%割引。",
+          "benefit": "対象バス運賃を原則50%割引。関越交通の対象路線では割引後の端数を10円単位に切り上げます。",
           "fare": "登録ICで割引後運賃を精算。関越交通は10円未満を10円単位に切上げ。",
           "routes": "市内運行の関越交通・群馬バス・日本中央交通路線バス、予約型デマンドバス含む。市外乗降も対象。高崎駅～原美術館ARC線・高崎駅～伊香保温泉直通は除外。",
           "apply": "GunMaaSでIC・マイナンバーカードを登録。スマホなしは市交通政策課（第二庁舎）又は行政センターで登録、マイナンバーカードなしでもICのみ年度ごと登録可。行政センターは事前連絡。高齢者パスを使用開始して利用。",
@@ -132,7 +132,7 @@
               "url": "https://www.city.shibukawa.lg.jp/kurashi/000054/000055/p010585.html",
               "label": "バス・タクシー高齢者割引について | 渋川市公式ホームページ",
               "updated": "2026-09-16",
-              "checked": "2026-10-07"
+              "checked": "2026-12-05"
             }
           ],
           "current": "document_checked"
@@ -143,7 +143,7 @@
           "url": "https://www.city.shibukawa.lg.jp/kurashi/000054/000055/p010585.html",
           "label": "バス・タクシー高齢者割引について | 渋川市公式ホームページ",
           "updated": "2026-09-16",
-          "checked": "2026-10-07"
+          "checked": "2026-12-05"
         },
         {
           "url": "https://www.city.shibukawa.lg.jp/kurashi/000054/000055/p010659.html",
@@ -165,7 +165,7 @@
           "url": "https://www.vill.shinto.gunma.jp/life/100085/000190/000194/p000037.html",
           "label": "運転免許証自主返納者支援事業について | 榛東村公式ホームページ",
           "updated": "2022-07-06",
-          "checked": "2026-10-07"
+          "checked": "2026-12-05"
         },
         {
           "url": "https://www.vill.shinto.gunma.jp/helth/000443/p000155.html",
@@ -240,7 +240,7 @@
               "url": "https://www.town.tamamura.lg.jp/docs/2025072500010/",
               "label": "運転免許のない６５歳以上の方に交通系ICカードを配布します | 玉村町",
               "updated": "2026-03-30",
-              "checked": "2026-10-07"
+              "checked": "2026-12-05"
             }
           ],
           "current": "needs_confirmation"
@@ -251,7 +251,7 @@
           "url": "https://www.town.tamamura.lg.jp/docs/2025072500010/",
           "label": "運転免許のない６５歳以上の方に交通系ICカードを配布します | 玉村町",
           "updated": "2026-03-30",
-          "checked": "2026-10-07"
+          "checked": "2026-12-05"
         },
         {
           "url": "https://www.town.tamamura.lg.jp/docs/2018040100602/",
@@ -547,6 +547,12 @@
           "label": "高齢者の運転免許証自主返納サポート - 群馬県ホームページ(道路管理課)",
           "updated": "2026-07-02",
           "checked": "2026-10-07"
+        },
+        {
+          "url": "https://www.city.tomioka.lg.jp/www/contents/1555568319243/index.html",
+          "label": "富岡市の予約型乗合タクシー「愛タク」",
+          "updated": "",
+          "checked": "2026-12-05"
         }
       ],
       "flag": "現在のバス助成の有無は確認できていません。高齢介護課0274-62-1511へ確認してください。"
@@ -583,7 +589,7 @@
       "slug": "ueno",
       "name": "上野村",
       "status": "notfound",
-      "summary": "確認した村交通は乗合タクシーの65歳以上回数券です。バス独自助成は未発見。奥多野線の返納者半額は広域組合の共通制度です。",
+      "summary": "村の下仁田・富岡方面の乗合タクシーは、65歳以上向けの割引回数券があります。村独自のバス助成は未確認です。奥多野線の返納者半額は広域組合の制度です。",
       "programs": [],
       "sources": [
         {
@@ -596,7 +602,7 @@
           "url": "https://www.uenomura.jp/admin/life/seikatsu/traffic/taxi.html",
           "label": "乗合タクシー（上野村～下仁田・富岡方面） | 上野村",
           "updated": "",
-          "checked": "2026-10-07"
+          "checked": "2026-12-05"
         }
       ],
       "flag": "村交通案内は更新日なし。現行のバス敬老支援は振興課0274-59-2111へ確認してください。"
@@ -639,7 +645,7 @@
           "url": "https://www.town.kanna.gunma.jp/iryou_kennkou_fukushi/koureisyahukusi_kaigo/573.html",
           "label": "高齢者福祉／神流町",
           "updated": "2025-02-27",
-          "checked": "2026-10-07"
+          "checked": "2026-12-05"
         }
       ],
       "flag": "案内は2025年2月。現在の区間運賃・証明書期限は保健福祉課0274-57-2111へ確認してください。返納半額は別の広域組合共通制度。"
@@ -762,7 +768,7 @@
           "url": "https://nanmoku.ne.jp/lifehealth/koutsu/charge_timeline/",
           "label": "南牧バス　料金・時刻表 - 群馬県なんもく村",
           "updated": "",
-          "checked": "2026-10-07"
+          "checked": "2026-12-05"
         },
         {
           "url": "https://nanmoku.ne.jp/wp-content/uploads/2026/08/時刻表_バス.pdf",
@@ -796,7 +802,7 @@
           "url": "https://www.town.kanra.lg.jp/kikaku/chousei/traffic/20260708160828.html",
           "label": "甘楽町 | 甘楽町の観光スポット巡りに「愛のりくん」をご利用ください！",
           "updated": "2026-10-01",
-          "checked": "2026-10-07"
+          "checked": "2026-12-05"
         }
       ],
       "flag": "バス独自助成の現行有無は企画課0274-74-3133へ確認してください。"
@@ -812,7 +818,7 @@
           "url": "https://www.town.nakanojo.gunma.jp/soshiki/4/1487.html",
           "label": "中之条町デマンドバスの運行について - 中之条町公式サイト",
           "updated": "2022-08-20",
-          "checked": "2026-10-07"
+          "checked": "2026-12-05"
         },
         {
           "url": "https://www.town.nakanojo.gunma.jp/soshiki/16/1159.html",
@@ -838,13 +844,15 @@
           "fare": "無料。",
           "routes": "地区別4コース、西吾妻福祉病院・櫻井医院・萩原歯科・長野原草津口駅等。",
           "apply": "健康福祉課へ登録申請。町から指定乗車場所・時刻と日程を郵送。毎回3日前まで委託業者草津観光自動車0120-37-2450へ電話予約。",
-          "notes": [],
+          "notes": [
+            "住む地区に応じてコースと運行日が決まります。"
+          ],
           "sources": [
             {
               "url": "https://www.town.naganohara.gunma.jp/welfare/?content=113",
               "label": "福祉バスについて｜移動支援｜群馬県長野原町",
               "updated": "2026-04-01",
-              "checked": "2026-10-07"
+              "checked": "2026-12-05"
             }
           ],
           "current": "needs_confirmation"
@@ -855,7 +863,7 @@
           "url": "https://www.town.naganohara.gunma.jp/welfare/?content=113",
           "label": "福祉バスについて｜移動支援｜群馬県長野原町",
           "updated": "2026-04-01",
-          "checked": "2026-10-07"
+          "checked": "2026-12-05"
         },
         {
           "url": "https://www.town.naganohara.gunma.jp/life/?content=231",
@@ -877,7 +885,7 @@
           "url": "https://www.vill.tsumagoi.gunma.jp/reiki_int/reiki_honbun/e246RG00000640.html",
           "label": "嬬恋村高齢者運転免許証自主返納支援事業実施要綱",
           "updated": "",
-          "checked": "2026-10-07"
+          "checked": "2026-12-05"
         },
         {
           "url": "https://www.vill.tsumagoi.gunma.jp/www/contents/1000000000496/index.html",
@@ -915,7 +923,7 @@
               "url": "https://www.town.kusatsu.gunma.jp/s001/010/010/1756360299460/youkou.pdf",
               "label": "草津町高齢者運転免許証自主返納支援事業実施要綱（令和3年8月1日）",
               "updated": "",
-              "checked": "2026-10-07"
+              "checked": "2026-12-05"
             },
             {
               "url": "https://www.town.kusatsu.gunma.jp/s007/010/020/1485418959224/rosenzikokuhyou.pdf",
@@ -938,7 +946,7 @@
           "url": "https://www.town.kusatsu.gunma.jp/s001/010/010/1756360299460/youkou.pdf",
           "label": "草津町高齢者運転免許証自主返納支援事業実施要綱（令和3年8月1日）",
           "updated": "",
-          "checked": "2026-10-07"
+          "checked": "2026-12-05"
         },
         {
           "url": "https://www.town.kusatsu.gunma.jp/s007/010/020/1485418959224/index.html",
@@ -1069,7 +1077,7 @@
           "url": "https://vill.takayama.gunma.jp/08hokenmirai/fureai-bus/fureai-bus.html",
           "label": "福祉バス「事前予約制」｜高山村公式サイト｜群馬県",
           "updated": "",
-          "checked": "2026-10-07"
+          "checked": "2026-12-05"
         },
         {
           "url": "https://www.pref.gunma.jp/page/3211.html",
@@ -1249,7 +1257,7 @@
               "url": "https://www.vill.katashina.gunma.jp/gaiyou/kakuka/hoken/files/koureibus.pdf",
               "label": "敬老者路線バス割引補助制度について（2023年3月版）",
               "updated": "",
-              "checked": "2026-10-07"
+              "checked": "2026-12-05"
             },
             {
               "url": "https://www.vill.katashina.gunma.jp/gaiyou/kakuka/hoken/files/service_pamphlet_r7.pdf",
@@ -1272,7 +1280,7 @@
           "url": "https://www.vill.katashina.gunma.jp/gaiyou/kakuka/hoken/files/koureibus.pdf",
           "label": "敬老者路線バス割引補助制度について（2023年3月版）",
           "updated": "",
-          "checked": "2026-10-07"
+          "checked": "2026-12-05"
         },
         {
           "url": "https://www.vill.katashina.gunma.jp/gaiyou/kakuka/hoken/files/service_pamphlet_r7.pdf",
@@ -1304,7 +1312,7 @@
               "url": "https://www.vill.kawaba.gunma.jp/kurashi/fukushi/fukushi/post_26.html",
               "label": "高齢者（６５歳以上）のバス路線利用促進事業補助金｜川場村",
               "updated": "2026-08-20",
-              "checked": "2026-10-07"
+              "checked": "2026-12-05"
             },
             {
               "url": "https://kan-etsu.net/publics/index/114/",
@@ -1321,7 +1329,7 @@
           "url": "https://www.vill.kawaba.gunma.jp/kurashi/fukushi/fukushi/post_26.html",
           "label": "高齢者（６５歳以上）のバス路線利用促進事業補助金｜川場村",
           "updated": "2026-08-20",
-          "checked": "2026-10-07"
+          "checked": "2026-12-05"
         },
         {
           "url": "https://www.vill.kawaba.gunma.jp/kurashi/tetsuzuki/folder/post_12.html",
@@ -1342,15 +1350,15 @@
       "slug": "showa",
       "name": "昭和村",
       "status": "active",
-      "summary": "65歳以上の村民は登録証とカード型ICで対象路線バスが半額。デマンドバスは通常400円を200円です。",
+      "summary": "65歳以上の村民は登録証とカード型ICで対象路線バス運賃が半額。村のデマンドバスにも65歳以上の割引案内があります。",
       "programs": [
         {
           "name": "デマンドバス65歳以上割引",
           "kind": "discount",
           "age_min": 65,
           "eligibility": "昭和村在住の65歳以上。登録したカード型ICと敬老割引乗車登録証が必要。モバイルIC不可。",
-          "benefit": "対象路線運賃5割引。",
-          "fare": "デマンドバス通常400円を200円。登録証提示し設定後、登録ICで支払。一般路線バスの端数処理は記載なし。",
+          "benefit": "関越交通の北部地区対象路線は5割引。村のデマンドバスは65歳以上の割引あり。",
+          "fare": "村のデマンドバスは大人通常400円。村案内に割引後の金額の明記なし。",
           "routes": "昭和村デマンドバス（ベジバス）：村内全域及び沼田市一部、市内バス停間のみ不可。登録ICによる北部地区路線バス割引もあり、沼田市・利根郡・高山村一部（高速除く）。",
           "apply": "関越交通沼田営業所で敬老割引乗車登録証を発行。乗車1時間前までに電話又はMONETアプリで予約。",
           "notes": [],
@@ -1359,7 +1367,7 @@
               "url": "https://www.vill.showa.gunma.jp/kurashi/kurashi/bus/2022-1209-1651-21.html",
               "label": "デマンドバスの運行について｜くらし・手続き ｜群馬県昭和村公式ホームページ",
               "updated": "",
-              "checked": "2026-10-07"
+              "checked": "2026-12-05"
             },
             {
               "url": "https://kan-etsu.net/publics/index/114/",
@@ -1376,7 +1384,7 @@
           "url": "https://www.vill.showa.gunma.jp/kurashi/kurashi/bus/2022-1209-1651-21.html",
           "label": "デマンドバスの運行について｜くらし・手続き ｜群馬県昭和村公式ホームページ",
           "updated": "",
-          "checked": "2026-10-07"
+          "checked": "2026-12-05"
         },
         {
           "url": "https://www.vill.showa.gunma.jp/kurashi/kurashi/bus/2017-0224-1350-29.html",
@@ -1403,7 +1411,7 @@
           "checked": "2026-10-07"
         }
       ],
-      "flag": "資料は更新日なし。対象路線・現行端数処理は企画課0278-25-3442又は関越交通沼田営業所0278-23-1111へ確認してください。"
+      "flag": "デマンドバスの割引後運賃と路線バスの端数処理は企画課0278-25-3442又は関越交通沼田営業所0278-23-1111へ確認してください。"
     },
     {
       "slug": "minakami",
@@ -1526,13 +1534,15 @@
           "fare": "回数券で乗車料金に充当。おうかがい市バス通常200～300円。券期限・枚数・不足額精算は記載なし。",
           "routes": "シティライナーおおた・おうかがい市バス。おうかがいは70歳以上等、利用登録・自力乗降が別途必要。",
           "apply": "取消通知書原本・無効免許証・申請書を市役所5階地域モビリティ戦略課へ90日以内提出。代理人は委任欄記載押印・本人確認書類。",
-          "notes": [],
+          "notes": [
+            "交付された公共バス回数券の再交付・払い戻しはできません。"
+          ],
           "sources": [
             {
               "url": "https://www.city.ota.gunma.jp/page/1043261.html",
               "label": "運転免許証自主返納支援事業 - 太田市ホームページ（地域モビリティ戦略課）",
               "updated": "2026-08-18",
-              "checked": "2026-10-07"
+              "checked": "2026-12-05"
             },
             {
               "url": "https://www.city.ota.gunma.jp/page/2270.html",
@@ -1549,7 +1559,7 @@
           "url": "https://www.city.ota.gunma.jp/page/1043261.html",
           "label": "運転免許証自主返納支援事業 - 太田市ホームページ（地域モビリティ戦略課）",
           "updated": "2026-08-18",
-          "checked": "2026-10-07"
+          "checked": "2026-12-05"
         },
         {
           "url": "https://www.city.ota.gunma.jp/page/2270.html",
@@ -1797,7 +1807,7 @@
               "url": "https://www.town.itakura.gunma.jp/cont/s002000/d002010/20160331123926.html",
               "label": "路線バス運賃 - 板倉町",
               "updated": "2025-07-23",
-              "checked": "2026-10-07"
+              "checked": "2026-12-05"
             }
           ],
           "current": "needs_confirmation"
@@ -1817,7 +1827,7 @@
               "url": "https://www.town.itakura.gunma.jp/cont/s002000/d002010/20160331123926.html",
               "label": "路線バス運賃 - 板倉町",
               "updated": "2025-07-23",
-              "checked": "2026-10-07"
+              "checked": "2026-12-05"
             }
           ],
           "current": "needs_confirmation"
@@ -1837,7 +1847,7 @@
               "url": "https://www.town.itakura.gunma.jp/cont/s002000/d002010/20160331123926.html",
               "label": "路線バス運賃 - 板倉町",
               "updated": "2025-07-23",
-              "checked": "2026-10-07"
+              "checked": "2026-12-05"
             }
           ],
           "current": "needs_confirmation"
@@ -1848,7 +1858,7 @@
           "url": "https://www.town.itakura.gunma.jp/cont/s002000/d002010/20160331123926.html",
           "label": "路線バス運賃 - 板倉町",
           "updated": "2025-07-23",
-          "checked": "2026-10-07"
+          "checked": "2026-12-05"
         },
         {
           "url": "https://www.town.itakura.gunma.jp/cont/s016000/d016010/20211215115007.html",
@@ -2064,7 +2074,7 @@
               "url": "https://www.town.oizumi.gunma.jp/s014/kurashi/010/010/060/20220630165213.html",
               "label": "デマンド交通「ほほえみ」の運賃を補助します｜大泉町",
               "updated": "2026-02-10",
-              "checked": "2026-10-07"
+              "checked": "2026-12-05"
             }
           ],
           "current": "document_checked"
@@ -2090,7 +2100,7 @@
               "url": "https://www.town.oizumi.gunma.jp/s014/kurashi/010/010/060/20220630165213.html",
               "label": "デマンド交通「ほほえみ」の運賃を補助します｜大泉町",
               "updated": "2026-02-10",
-              "checked": "2026-10-07"
+              "checked": "2026-12-05"
             }
           ],
           "current": "needs_confirmation"
@@ -2101,7 +2111,7 @@
           "url": "https://www.town.oizumi.gunma.jp/s014/kurashi/010/010/060/20220630165213.html",
           "label": "デマンド交通「ほほえみ」の運賃を補助します｜大泉町",
           "updated": "2026-02-10",
-          "checked": "2026-10-07"
+          "checked": "2026-12-05"
         },
         {
           "url": "https://www.town.oizumi.gunma.jp/s014/kurashi/010/010/010/20200730120027.html",
