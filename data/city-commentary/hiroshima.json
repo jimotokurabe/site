@@ -1,7 +1,7 @@
 {
   "hiroshima:saka": {
     "status": "approved",
-    "checked": "2026-11-28",
+    "checked": "2026-12-05",
     "scope": "2026年11月9日更新、3路線、臨時便、運賃、経路検索、減免。重度障害者福祉タクシーの対象者案内。高齢者対象サービスの一覧。",
     "paragraphs": [
       {
@@ -16,6 +16,12 @@
           1,
           2,
           3
+        ]
+      },
+      {
+        "text": "坂町循環バスの中学生以上の普通運賃は全区間150円です。150円券11枚つづりの回数券は1,500円で、バス車内や役場出納室、横浜・小屋浦の出張所などで買えます。",
+        "sources": [
+          1
         ]
       }
     ],
@@ -106,6 +112,186 @@
         "label": "町内公共交通「もりカー」",
         "url": "https://www.akiota.jp/soshiki/5/12169.html",
         "location": "もりカーの乗合割引"
+      }
+    ]
+  },
+  "hiroshima:etajima": {
+    "status": "approved",
+    "checked": "2026-12-05",
+    "scope": "交通系ICカードと定期券の購入",
+    "paragraphs": [
+      {
+        "text": "江田島バスは全路線でICOCAを利用できます。定期券は通用開始日の14日前から購入でき、本社以外の取扱窓口に申し込んだ場合は指定日時に受け取ります。",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "江田島バスの路線バス案内",
+        "url": "https://etajimabus.jp/pages/30/",
+        "location": "交通系ICカードと定期券の購入"
+      }
+    ]
+  },
+  "hiroshima:fuchu": {
+    "status": "approved",
+    "checked": "2026-12-05",
+    "scope": "通院用タクシー券の窓口交付",
+    "paragraphs": [
+      {
+        "text": "広島県府中市のおでかけタクシー券は、交通機関の利用が難しく定期的に通院する、おおむね65歳以上の市民税非課税世帯の方などが対象です。令和8年度から、福祉課または上下支所の申請窓口で即日交付されます。",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "府中市・外出支援サービス",
+        "url": "https://www.city.fuchu.hiroshima.jp/fukushi_kenko/koureisha_fukushi/koresya_seikatu_kazoku_sien/10506.html",
+        "location": "通院用タクシー券の窓口交付"
+      }
+    ]
+  },
+  "hiroshima:kumano": {
+    "status": "approved",
+    "checked": "2026-12-05",
+    "scope": "おでかけ号の運行区域と料金",
+    "paragraphs": [
+      {
+        "text": "熊野町のおでかけ号は、役場を中心に東部・中央・西部の3地域を曜日ごとに回る無料の循環交通です。9人乗りの車両で、満車の場合は次の便などを利用します。",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "熊野町のおでかけ号の運行区域と料金",
+        "url": "https://www.town.kumano.lg.jp/8/9/2/1/3871.html",
+        "location": "おでかけ号の運行区域と料金"
+      }
+    ]
+  },
+  "hiroshima:kure": {
+    "status": "approved",
+    "checked": "2026-12-05",
+    "scope": "敬老優待の運賃と入金方法",
+    "paragraphs": [
+      {
+        "text": "呉市で敬老優待の登録を受けると、市内の対象バスを1乗車100円で利用できます。モビリーデイズへの現金チャージは、バス車内か広島電鉄の営業所で行えます。",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "バス優待制度・敬老優待",
+        "url": "https://www.city.kure.lg.jp/soshiki/150/kourei-ikiikipas.html",
+        "location": "敬老優待の運賃と入金方法"
+      }
+    ]
+  },
+  "hiroshima:onomichi": {
+    "status": "approved",
+    "checked": "2026-12-05",
+    "scope": "敬老優待共通券の使い方と交換",
+    "paragraphs": [
+      {
+        "text": "尾道市の敬老優待共通券は、契約事業者のバスや船では料金の範囲内で使い、タクシーでは1乗車につき5枚（500円分）まで使えます。未使用の共通券は窓口交付期間内に、おのみちバス優待乗車証と交換できます。",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "尾道市・敬老優待乗車証等",
+        "url": "https://www.city.onomichi.hiroshima.jp/soshiki/22/1932.html",
+        "location": "敬老優待共通券の使い方と交換"
+      }
+    ]
+  },
+  "hiroshima:osakikamijima": {
+    "status": "approved",
+    "checked": "2026-12-05",
+    "scope": "おと姫バスの事前登録と早朝予約",
+    "paragraphs": [
+      {
+        "text": "大崎上島町の予約型おと姫バスは、初回に利用者登録が必要です。予約は通常、利用の3日前から当日30分前まで受け付けますが、午前7時から7時30分までに乗る場合は前日に予約します。",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "大崎上島町のおと姫バスの事前登録と早朝予約",
+        "url": "https://www.town.osakikamijima.hiroshima.jp/soshiki/kikaku/1_1/rikuzyoukoutu/7009.html",
+        "location": "おと姫バスの事前登録と早朝予約"
+      }
+    ]
+  },
+  "hiroshima:otake": {
+    "status": "approved",
+    "checked": "2026-12-05",
+    "scope": "地区ごとの乗合タクシー案内",
+    "paragraphs": [
+      {
+        "text": "大竹市のデマンド型乗合タクシーは、2026年10月1日から全地区で現金でも支払えます。運行日や乗降場所は、三ツ石や白石など、利用する地区のガイドで確認できます。",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "大竹市のデマンド型乗合タクシー",
+        "url": "https://www.city.otake.hiroshima.jp/soshiki/shiminseikatsu/shimin/gyomu/1/1/7368.html",
+        "location": "地区ごとの乗合タクシー案内"
+      }
+    ]
+  },
+  "hiroshima:sera": {
+    "status": "approved",
+    "checked": "2026-12-05",
+    "scope": "町外の福祉・介護タクシーの支払い",
+    "paragraphs": [
+      {
+        "text": "世羅町のせらたすきーポイントは、町内の福祉タクシーの運賃に直接使えます。町外の福祉・介護タクシーで利用する場合は、先に運賃を現金で支払い、払い戻しの手続きをします。",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "世羅町・せらたすきーポイント",
+        "url": "https://www.town.sera.hiroshima.jp/site/hukushi-kaigo/414.html",
+        "location": "町外の福祉・介護タクシーの支払い"
+      }
+    ]
+  },
+  "hiroshima:takehara": {
+    "status": "approved",
+    "checked": "2026-12-05",
+    "scope": "仁賀・吉名コースの運賃と予約締切",
+    "paragraphs": [
+      {
+        "text": "竹原市中心部と地区を結ぶデマンド型乗合タクシーは、仁賀コースが500円、吉名コースが300円です。前日の午後6時までに、利用するコースのタクシー会社へ予約します。",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "竹原市の仁賀・吉名コースの運賃と予約締切",
+        "url": "https://www.city.takehara.lg.jp/soshikikarasagasu/kikakuseisakuka/gyomuannai/17/1/2019.html",
+        "location": "仁賀・吉名コースの運賃と予約締切"
       }
     ]
   }
