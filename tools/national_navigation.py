@@ -14,6 +14,7 @@ e=lambda s:html.escape(str(s),quote=True)
 PREVIEW=set()
 from build import REGIONS
 from support_labels import support_labels
+from recent_changes import load_changes, render_changes
 from warm_components import family_hero, family_strip, family_dialog
 bus_data = {p.stem.removesuffix("-bus"): {c["slug"]: c for c in json.loads(p.read_text())["cities"]} for p in (ROOT/"data").glob("*-bus.json")}
 taxi_data = {p.stem.removesuffix("-taxi"): json.loads(p.read_text())["cities"] for p in (ROOT/"data").glob("*-taxi.json")}
@@ -31,6 +32,8 @@ for p,d in prefs.items():
  for c in d['cities']:
   path=f"{p}-menkyo-henno/{c['slug']}.html"
   records.append(dict(name=c['n'],kana=c.get('y',''),pref=d['pref']['name'],pid=p,region=c.get('r',''),url=path if p+':'+c['slug'] in PREVIEW else 'https://jimotokurabe.jp/'+path,preview=p+':'+c['slug'] in PREVIEW, labels=support_labels(c, bus_data.get(p,{}).get(c['slug']), taxi_data.get(p,{}).get(c['slug']))))
+
+recent_changes = load_changes(ROOT, records)
 
 SIZEJS="""function applySize(size){const big=size==='large';document.documentElement.classList.toggle('large',big);document.querySelectorAll('[data-size]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.size===(big?'large':'normal'))));}try{applySize(sessionStorage.getItem('jk-national-size')||'normal');}catch(e){}document.querySelectorAll('[data-size]').forEach(b=>b.addEventListener('click',()=>{applySize(b.dataset.size);try{sessionStorage.setItem('jk-national-size',b.dataset.size);}catch(e){}}));"""
 
@@ -72,6 +75,7 @@ search=BeautifulSoup('<details class="secondary-search" id="search"><summary>市
 finder.attrs.pop('id',None)
 search.append(finder)
 directory=home.select_one('#prefectures')
+directory.append(BeautifulSoup(render_changes(recent_changes), 'html.parser'))
 directory['class']=['directory'];directory['id']='prefectures'
 directory.select_one('h2').string='お住まいの地域を選ぶ'
 directory.select_one('.region-jump').decompose()
@@ -103,6 +107,9 @@ for p,d in prefs.items():
  body+=family_strip()
  from prefecture_comparison import enhance_prefecture
  body=enhance_prefecture(body,ROOT,p)
+ page_body=BeautifulSoup(body,'html.parser')
+ page_body.select_one('.pref-layout').insert_after(BeautifulSoup(render_changes(recent_changes, p), 'html.parser'))
+ body=str(page_body)
  unit=d['pref'].get('unit','市区町村')
  title=name+str(len(cs))+unit+'の免許返納特典・交通支援を比較｜金額・対象条件'
  description=name+str(len(cs))+unit+'の免許返納特典、バス助成・敬老パス、タクシー支援を比較。金額・本人負担・対象条件・出典と確認日を一覧で確認し、名前や地域で絞り込めます。'
