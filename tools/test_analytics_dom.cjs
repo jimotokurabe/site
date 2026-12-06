@@ -7,6 +7,16 @@ const tick=()=>new Promise(r=>setTimeout(r,10));
 async function page(file,opts={}) {
  const dom=new JSDOM(fs.readFileSync(path.join(root,file),'utf8'),{url:(opts.local?'http://127.0.0.1:8847/':'https://jimotokurabe.jp/')+file+(opts.query||''),runScripts:'outside-only',pretendToBeVisual:true});
  const w=dom.window;let copyOK=true,legacyOK=false,copied='';
+ if(opts.disabled)w.localStorage.setItem('jk-analytics-disabled','1');
+ if(opts.neighbors)w.IntersectionObserver=class {
+  constructor(callback){this.callback=callback;}
+  observe(target){
+   if(target.id!=='neighbors')return;
+   this.neighborBand=true;
+   w.showNeighborBand=ratio=>this.callback([{isIntersecting:ratio>0,intersectionRatio:ratio}]);
+  }
+  disconnect(){if(this.neighborBand)w.showNeighborBand=undefined;}
+ };
  w.performance.getEntriesByType=()=>[];w.scrollTo=()=>{}; w.print=()=>{};w.HTMLElement.prototype.scrollIntoView=()=>{};w.HTMLDialogElement.prototype.showModal=function(){this.open=true};w.HTMLDialogElement.prototype.close=function(){this.open=false};
  Object.defineProperty(w,'isSecureContext',{value:true});
  w.navigator.clipboard={writeText:async text=>{if(!copyOK)throw Error('denied');copied=text;}};
@@ -22,6 +32,35 @@ async function page(file,opts={}) {
  click:async selector=>{const el=w.document.querySelector(selector);assert.ok(el,selector);el.click();await tick();},deny(){copyOK=false;},legacy(){legacyOK=true;},copied:()=>copied};
 }
 (async()=>{
+ const cityFile='hyogo-menkyo-henno/nishinomiya.html';
+ const neighbors=await page(cityFile,{neighbors:true,query:'?q=PRIVATE_SEARCH#PRIVATE_HASH'});
+ assert.equal(neighbors.events('neighbor_band_view').length,0);
+ neighbors.w.showNeighborBand(0);
+ assert.equal(neighbors.events('neighbor_band_view').length,0);
+ neighbors.w.showNeighborBand(0.01);
+ assert.equal(neighbors.w.showNeighborBand,undefined);
+ assert.deepEqual(JSON.parse(JSON.stringify(neighbors.events('neighbor_band_view'))),[['event','neighbor_band_view',{}]]);
+ neighbors.w.document.addEventListener('click',event=>event.preventDefault());
+ for(const position of ['1','2','3']){
+  await neighbors.click('.nb-name [data-neighbor-position="'+position+'"]');
+  await neighbors.click('.nb-go[data-neighbor-position="'+position+'"]');
+ }
+ await neighbors.click('.nb-credit a');
+ neighbors.w.document.querySelector('.nb-go').dataset.neighborPosition='PRIVATE_CITY';
+ await neighbors.click('.nb-go');
+ assert.deepEqual(JSON.parse(JSON.stringify(neighbors.events('neighbor_band_click'))),
+  ['1','1','2','2','3','3'].map(neighbor_position=>['event','neighbor_band_click',{neighbor_position}]));
+ neighbors.dom.window.close();
+ for(const [file,opts] of [[cityFile,{local:true}],[cityFile,{disabled:true}],['aomori-menkyo-henno/inakadate.html',{}]]){
+  const excluded=await page(file,{neighbors:true,...opts});
+  excluded.w.document.addEventListener('click',event=>event.preventDefault());
+  await excluded.click('.nb-go');
+  assert.equal(excluded.w.showNeighborBand,undefined);
+  assert.equal(excluded.w.jkAnalytics,undefined);
+  assert.equal(excluded.events().length,0);
+  assert.equal(excluded.w.document.querySelector('script[src*="googletagmanager"]'),null);
+  excluded.dom.window.close();
+ }
  // Every copy implementation is exercised through its real DOM handler, both outcomes.
  const cases=[['hyogo-menkyo-henno/nishinomiya.html','#selection-copy','selected_supports'],['hyogo-gomi-support/kobe.html','[data-gomi-copy]','gomi_consultation'],['outing-plan.html','#outing-copy','outing_plan'],['transport-cost.html','#tc-copy','transport_cost']];
  for(const [file,selector,feature] of cases){

@@ -41,6 +41,16 @@
         send('transport_estimate_view', {...region}, 'estimate:' + region.city_id);
     }
   });
+  function observeNeighborBand() {
+    const band = document.querySelector('#neighbors.neighbor-band');
+    if (!band || !('IntersectionObserver' in window)) return;
+    const observer = new IntersectionObserver(entries => {
+      if (!entries.some(entry => entry.isIntersecting && entry.intersectionRatio > 0)) return;
+      observer.disconnect();
+      window.gtag('event', 'neighbor_band_view', {});
+    });
+    observer.observe(band);
+  }
   function boot() {
     const canonical = document.querySelector('link[rel="canonical"]');
     let page;
@@ -71,12 +81,19 @@
     const script = document.createElement('script');
     script.async = true; script.src = 'https://www.googletagmanager.com/gtag/js?id=' + id;
     document.head.append(script);
+    observeNeighborBand();
   }
   document.addEventListener('click', event => {
     const control = event.target?.closest?.('a, button');
     if (!control) return;
     if (control.matches('[data-print], [data-gomi-print], #tc-print, #outing-print')) { send('print_request'); return; }
     if (control.tagName !== 'A' || !control.closest('main')) return;
+    if (control.matches('[data-neighbor-position]') && control.closest('#neighbors.neighbor-band')) {
+      const position = control.getAttribute('data-neighbor-position');
+      if (ready && ['1', '2', '3'].includes(position))
+        window.gtag('event', 'neighbor_band_click', {neighbor_position: position});
+      return;
+    }
     const href = control.getAttribute('href') || '';
     if (href.startsWith('tel:')) { send('phone_click'); return; }
     let url; try { url = new URL(href, location.href); } catch (_) { return; }

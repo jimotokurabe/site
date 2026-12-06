@@ -17,6 +17,7 @@ async function page(file, options={}) {
     constructor(callback){this.callback=callback;this.targets=[];observers.push(this);}
     observe(target){this.targets.push(target);}
     unobserve(){}
+    disconnect(){this.targets=[];}
   };
   if(options.saved)w.localStorage.setItem('jimoto-benefit-selection:https://jimotokurabe.jp/'+file,JSON.stringify(options.saved));
   if(options.blockStorage)Object.defineProperty(w,'localStorage',{get(){throw Error('blocked');}});

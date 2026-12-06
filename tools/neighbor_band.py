@@ -104,7 +104,7 @@ def band_html(key, neighbors, summaries, names):
     near_mode = entry['mode'] == 'near'
     own = summaries[key]
     columns = []
-    for col_key in [key] + chosen:
+    for position, col_key in enumerate([key] + chosen):
         is_home = col_key == key
         label = home_name if is_home else _name(col_key, names, home_pref)
         pid, slug = col_key.split(':')
@@ -124,8 +124,9 @@ def band_html(key, neighbors, summaries, names):
             go = ''
         else:
             href = f'../{pid}-menkyo-henno/{slug}.html'
-            head = '<h3 class="nb-name"><a href="' + e(href) + '">' + e(label) + '</a></h3>'
-            go = '<a class="nb-go" href="' + e(href) + '">' + e(label) + 'のページで条件を見る →</a>'
+            tracking = f' data-neighbor-position="{position}"'
+            head = '<h3 class="nb-name"><a' + tracking + ' href="' + e(href) + '">' + e(label) + '</a></h3>'
+            go = '<a class="nb-go"' + tracking + ' href="' + e(href) + '">' + e(label) + 'のページで条件を見る →</a>'
         columns.append('<section class="nb-col' + (' nb-self' if is_home else '') + '" aria-label="' + e(label) + '">'
                        + head + '<dl class="nb-rows">' + ''.join(rows) + '</dl>' + go + '</section>')
     if near_mode:
