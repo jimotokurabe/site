@@ -45774,14 +45774,18 @@
     "hokkaido:kaminokuni": {
       "key": "hokkaido:kaminokuni",
       "status": "complete",
-      "checked": "2026-10-05",
+      "checked": "2026-12-06",
       "sources": [
         {
-          "url": "https://www.town.kaminokuni.lg.jp/hotnews/detail/00002872.html",
+          "url": "https://www.town.kaminokuni.lg.jp/hotnews/detail/00003707.html",
           "fetch_status": 200
         },
         {
           "url": "https://www.town.kaminokuni.lg.jp/hotnews/detail/00003463.html",
+          "fetch_status": 200
+        },
+        {
+          "url": "https://www.town.kaminokuni.lg.jp/hotnews/detail/00003282.html",
           "fetch_status": 200
         }
       ],
@@ -45790,7 +45794,7 @@
           "topic": "高齢者運転免許自主返納支援",
           "field": "eligibility",
           "value": "本人は町内在住75歳以上の返納者。配偶者は免許を持たない場合に対象。",
-          "source": "https://www.town.kaminokuni.lg.jp/hotnews/detail/00002872.html",
+          "source": "https://www.town.kaminokuni.lg.jp/hotnews/detail/00003707.html",
           "evidence": "「町内に住所を有する満75歳以上」「運転免許証を返納した方（配偶者で運転免許証を持っていない方）」",
           "reviewed": true,
           "safety_accepted": true
@@ -45798,9 +45802,9 @@
         {
           "topic": "高齢者運転免許自主返納支援",
           "field": "fare",
-          "value": "函館バス小砂子線・江差木古内線の全区間を利用証提示で100円。乗車地または降車地が町内の場合に限る。",
-          "source": "https://www.town.kaminokuni.lg.jp/hotnews/detail/00002872.html",
-          "evidence": "「全区間」「利用証を提示すると100円」「乗車または降車場所のいずれかが町内」",
+          "value": "カミGO!は町の免許返納者定額バス利用証の提示で1回100円。江差木古内線の現行対象区間は未確認。",
+          "source": "https://www.town.kaminokuni.lg.jp/hotnews/detail/00003282.html",
+          "evidence": "上ノ国町免許返納者定額バス利用証を提示した場合は、運賃が100円に減額されます。",
           "reviewed": true,
           "safety_accepted": true
         },
@@ -45808,7 +45812,7 @@
           "topic": "高齢者運転免許自主返納支援",
           "field": "validity",
           "value": "利用証は年度末ごとに年1回更新が必要。",
-          "source": "https://www.town.kaminokuni.lg.jp/hotnews/detail/00002872.html",
+          "source": "https://www.town.kaminokuni.lg.jp/hotnews/detail/00003707.html",
           "evidence": "「年に1回（年度末）、利用証の更新が必要」",
           "reviewed": true,
           "safety_accepted": true
@@ -45823,7 +45827,9 @@
           "safety_accepted": true
         }
       ],
-      "unresolved": []
+      "unresolved": [
+        "返納案内に廃止した小砂子線が載っているため、江差木古内線の現行対象区間は町へ確認。"
+      ]
     },
     "kumamoto:sagara": {
       "key": "kumamoto:sagara",
