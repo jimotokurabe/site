@@ -50,11 +50,36 @@ async function page(file,opts={}) {
  await neighbors.click('.nb-go');
  assert.deepEqual(JSON.parse(JSON.stringify(neighbors.events('neighbor_band_click'))),
   ['1','1','2','2','3','3'].map(neighbor_position=>['event','neighbor_band_click',{neighbor_position}]));
+ const quick = neighbors.w.document.querySelector('.quickcheck');
+ const age = '.quickcheck [data-question="age"][data-answer="0"]';
+ assert.equal(quick.hidden,false);
+ assert.equal(neighbors.events('quickcheck_use').length,0);
+ const stored = JSON.stringify(neighbors.w.localStorage);
+ const session = JSON.stringify(neighbors.w.sessionStorage);
+ const cookie = neighbors.w.document.cookie;
+ const href = neighbors.w.location.href;
+ await neighbors.click(age);
+ assert.equal(quick.querySelector(age).getAttribute('aria-pressed'),'true');
+ assert.ok(neighbors.w.document.querySelector('[data-quickcheck-result]'));
+ await neighbors.click('.quickcheck [data-question="license"][data-answer="1"]');
+ await neighbors.click('[data-quickcheck-reset]');
+ assert.equal(quick.querySelector('[aria-pressed="true"]'),null);
+ assert.equal(neighbors.w.document.querySelector('[data-quickcheck-result]'),null);
+ await neighbors.click(age);
+ assert.equal(neighbors.events('quickcheck_use').length,1);
+ assert.deepEqual(Object.keys(neighbors.events('quickcheck_use')[0][2]).sort(),
+  ['city_id','memo_available','page_location','page_path','page_referrer','page_title','page_type']);
+ assert.equal(JSON.stringify(neighbors.w.localStorage),stored);
+ assert.equal(JSON.stringify(neighbors.w.sessionStorage),session);
+ assert.equal(neighbors.w.document.cookie,cookie);
+ assert.equal(neighbors.w.location.href,href);
  neighbors.dom.window.close();
  for(const [file,opts] of [[cityFile,{local:true}],[cityFile,{disabled:true}],['aomori-menkyo-henno/inakadate.html',{}]]){
   const excluded=await page(file,{neighbors:true,...opts});
   excluded.w.document.addEventListener('click',event=>event.preventDefault());
   await excluded.click('.nb-go');
+  await excluded.click(age);
+  assert.equal(excluded.w.document.querySelector(age).getAttribute('aria-pressed'),'true');
   assert.equal(excluded.w.showNeighborBand,undefined);
   assert.equal(excluded.w.jkAnalytics,undefined);
   assert.equal(excluded.events().length,0);

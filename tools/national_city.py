@@ -147,8 +147,9 @@ def section(anchor, title, body):
 def details(title, body):
     return f'<details><summary>{e(title)}</summary>{body}</details>'
 
-def card(title, body, anchor=''):
-    return f'<article class="subprogram"'+(f' id="{e(anchor)}"' if anchor else '')+f'><h3>{e(title)}</h3>{body}</article>'
+def card(title, body, anchor='', *, quickcheck_rules=None):
+    rules = f' data-quickcheck-program="{e(json.dumps(quickcheck_rules))}"' if quickcheck_rules is not None else ''
+    return f'<article class="subprogram"'+(f' id="{e(anchor)}"' if anchor else '')+rules+f'><h3>{e(title)}</h3>{body}</article>'
 
 def normalize(s):
     return re.sub(r'[\W_]+','',unicodedata.normalize('NFKC', str(s))).lower()
@@ -389,6 +390,7 @@ def verify_steps(c,d,a):
             '<ol>'+''.join(steps)+'</ol></div>')
 
 def render_generic(pid,c,d,a,prototype):
+    from quickcheck import bus_conditions
     checked=a['return_checked'];g=c.get('guide',{});b=a['bus'];t=a['taxi'];common=a['common']
     grouped=[p for p in unique(b.get('programs',[])) if aligned(c,p)] if b else []
     benefit='<p class="mini-note">市町村独自の支援と、都道府県共通の特典を分けて確認します。</p>'
@@ -418,7 +420,8 @@ def render_generic(pid,c,d,a,prototype):
             else:
                 related=''
                 if p.get('kind')=='henno' and c.get('k')!='notfound':related='<p class="mini-note">免許返納の支援と関連する可能性があります。別々の給付として数えず、対象制度・併用条件を窓口で確認してください。</p>'
-                busbody+=card(p['name'],related+bus_program(p,a['bus_checked']))
+                busbody+=card(p['name'], related+bus_program(p,a['bus_checked']),
+                              quickcheck_rules=[bus_conditions(b, p)])
         if a['bus_common']:
             busbody += '<p>' + link(f'../{pid}-bus.html#bus-scope', '都道府県共通のバス関連案内を確認 →') + '</p>'
             busbody += recursive(a['bus_common'],a['bus_checked'])
@@ -669,6 +672,7 @@ def build_all(root:Path,out:Path,draft:bool=False)->dict:
     from visual_city import apply_visual_city
     from compact_city import apply_compact_city, add_prefecture_procedures
     from benefit_integration import apply_benefit_integration
+    from quickcheck import apply_quickcheck
     from outing_supports import write_catalog, city_links
     from transport_cost import load_estimates
     from neighbor_band import load_neighbors, summarize, band_html, PLACEHOLDER
@@ -688,7 +692,7 @@ button,.city-switch a,.crumb a,footer a{min-height:48px}.sources a,.facts a,.rec
     (assets/'national-city.css').write_text(base_css+css_add,encoding='utf-8')
     js=city_js(kobe.find_all('script')[-1].string)
     (assets/'national-city.js').write_text(js,encoding='utf-8')
-    for name in ('warm-shared.css', 'warm-city.css', 'visual-city.css', 'warm-experience.js', 'family-guide.webp', 'compact-city.css', 'benefit-integration.css', 'benefit-integration.js', 'neighbor-band.css'):
+    for name in ('warm-shared.css', 'warm-city.css', 'visual-city.css', 'warm-experience.js', 'family-guide.webp', 'compact-city.css', 'benefit-integration.css', 'benefit-integration.js', 'neighbor-band.css', 'quickcheck.css', 'quickcheck.js'):
         if (root/'assets'/name).resolve() != (assets/name).resolve():
             shutil.copy2(root/'assets'/name, assets/name)
     prefs,bus,taxi,supp,mobility=gather(root)
@@ -745,6 +749,7 @@ button,.city-switch a,.crumb a,footer a{min-height:48px}.sources a,.facts a,.rec
         neighbor_summaries[f'{pid}:{slug}']=summarize(soup, a)
         city_links(soup, pid, slug, outing_cities.get((pid, slug)))
         apply_benefit_integration(soup, pid, slug, estimate_available=f'{pid}:{slug}' in estimate_cities)
+        apply_quickcheck(soup, a, hand_written=(pid, slug) in HAND)
         soup.head.append(soup.new_tag('link',rel='stylesheet',href='../assets/neighbor-band.css?v=neighbors-20261205'))
         layout_box=soup.select_one('main > .layout')
         assert layout_box is not None,f'No place for the neighbor band: {pid}:{slug}'
