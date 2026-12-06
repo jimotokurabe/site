@@ -1,0 +1,21 @@
+const assert = require('node:assert/strict');
+const {evaluate, summarize} = require('../assets/quickcheck.js');
+
+assert.equal(evaluate({age: 65}, {age: 0}), 'unlikely');
+assert.equal(evaluate({age: 65}, {age: 1}), 'possible');
+assert.equal(evaluate({age: 68}, {age: 1}), 'check');
+assert.equal(evaluate({age: 80}, {age: 3}), 'check');
+assert.equal(evaluate({age: 75}, {age: 3}), 'possible');
+assert.equal(evaluate({returned: true}, {license: 2}), 'unlikely');
+assert.equal(evaluate({returned: true}, {license: 1}), 'possible');
+assert.equal(evaluate({returned: true}, {license: 0}), 'possible');
+assert.equal(evaluate({returned: true}, {age: 2}), 'check');
+assert.equal(evaluate({certified: true}, {care: 0}), 'possible');
+assert.equal(evaluate({certified: true}, {care: 1}), 'check');
+assert.equal(evaluate({care: 3}, {care: 0}), 'check');
+assert.equal(evaluate({}, {age: 0, license: 2, care: 1}), 'check');
+assert.equal(summarize([{age: 65}, {}], {age: 0}), 'check');
+assert.equal(summarize([{age: 65}, {age: 75}], {age: 0}), 'unlikely');
+assert.equal(summarize([{age: 65}, {age: 75}], {age: 1}), 'possible');
+assert.equal(summarize([], {age: 2}), 'check');
+console.log('PASS: quickcheck age bands, return, care, missing rules and multiple programs');

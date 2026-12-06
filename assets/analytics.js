@@ -20,6 +20,7 @@
   }
   // Inputs are internal enums / catalog-validated public IDs, never DOM input values.
   window.jkAnalytics = Object.freeze({
+    quickcheckUsed() { send('quickcheck_use', {}, 'quickcheck-use'); },
     memoCopied(feature) {
       if (features.has(feature)) send('memo_copy', {feature_type: feature});
     },
