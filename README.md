@@ -43,6 +43,8 @@ GitHub Pages（main ブランチの直下）で公開しています。
 2. `python3 tools/build.py` でページを作り直す
 3. 生成されたファイルも含めて main に push する（数分で本番に出る）
 
+毎週の制度データ拡充では、公開済みのPRの差分と `調査/` の記録から、新設・終了・変更が公式出典で確認できた項目を選び、`data/recent-changes.json` に県ID、市町村ID、既存の支援欄のアンカー（`return-record`、`support`、`taxi`、`rides`）、確認日（`YYYY-MM-DD`）、種類、短い内容、公式出典名、PR番号を追記します。確認日のみの更新や未確定の条件は掲載せず、金額や条件は制度データと照合します。通常ビルドでトップと該当の県ページに反映されるので、リンク先の支援欄に公式出典があることを確認します。検索対象外の市町村は生成時に除外されます。
+
 ## 全国の市町村ページ
 
 `python3 tools/build.py` で、トップ → 都道府県 → 1741市町村のページとサイトマップを生成します。`beautifulsoup4` が必要です（`python3 -m pip install beautifulsoup4`）。確認用は `python3 tools/build.py --out preview --draft` で生成します。

@@ -67,3 +67,18 @@ button:hover,a.tile:hover{border-color:#75a07c}
 
 /* Keep the prefecture introduction within the 16px narrow-screen gutter. */
 @media(max-width:380px){.pref-intro{margin-inline:-16px;padding-inline:16px}}
+
+.recent-changes {
+  margin-block: 1rem;
+  padding: .85rem 1rem;
+  border: 1px solid #d2ddd0;
+  border-radius: .65rem;
+  background: #f6f8f2;
+  overflow-wrap: anywhere;
+}
+.recent-changes h2 { margin: 0; font-size: 1.1em; }
+.recent-changes p { margin: .25em 0; }
+.recent-changes ul { list-style: none; margin: .5em 0; padding: 0; }
+.recent-changes li { padding: .45em 0; border-top: 1px solid #d2ddd0; }
+.recent-changes small { display: block; }
+.recent-changes summary { cursor: pointer; }
