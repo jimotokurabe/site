@@ -1,0 +1,43 @@
+# 見守りと配食 第2弾
+
+2026-12-07確認。流入順21〜40位の20自治体。検索対象外の10ページとの重複なし。
+
+◎は公式原文で対象・費用等の詳細を確認、○は制度の存在のみ確認、×は現行の制度を今回確認できなかったもの。自治体の総合判定は、両方に詳細を確認できた場合を◎、片方でも確認できた場合を○、両方未確認を×とした。
+
+調査開始から掲載用の記録を書き終えるまでの実測。時刻は日本時間。検索を並行したため、各行の所要分にはほかの自治体を扱った時間も含む。合計は各行の経過時間の和。
+
+| 順位 | 自治体 | 配食 | 緊急通報 | 総合 | 開始 | 記録完了 | 所要分 |
+|---:|---|---|---|---|---|---|---:|
+| 21 | ふじみ野市 | ◎ [配食サービス](https://www.city.fujimino.saitama.jp/benrinaservice/shinseishodownload/kourei/6029.html) ／ [令和8年度版 みんなのあんしん介護保険](https://www.city.fujimino.saitama.jp/material/files/group/24/R8panhu.pdf#page=17) | ◎ [緊急時連絡システム](https://www.city.fujimino.saitama.jp/soshikiichiran/koreifukushika/chiikishiengakari/fukushi/hitori/2432.html) | ◎ | 13:13:58 | 13:16:20 | 2.37 |
+| 22 | 小諸市 | × [小諸市認知症ケアパス第2版](https://www.city.komoro.lg.jp/soshikikarasagasu/hokenfukushibu/koreifukushika/1/3/nintisyo/8667.html) ／ [介護保険のサービスを利用するには](https://www.city.komoro.lg.jp/soshikikarasagasu/hokenfukushibu/koreifukushika/1/1/1860.html) | × [小諸市認知症ケアパス第2版](https://www.city.komoro.lg.jp/soshikikarasagasu/hokenfukushibu/koreifukushika/1/3/nintisyo/8667.html) ／ [介護保険のサービスを利用するには](https://www.city.komoro.lg.jp/soshikikarasagasu/hokenfukushibu/koreifukushika/1/1/1860.html) | × | 13:13:58 | 13:18:57 | 4.98 |
+| 23 | 島田市 | ◎ [配食サービス事業](https://www.city.shimada.shizuoka.jp/kurashi-docs/kourei_haisyoku.html) | ◎ [ひとり暮らし高齢者等緊急通報システム事業](https://www.city.shimada.shizuoka.jp/kurashi-docs/hitorikurashikinnkyuutuuhou.html) | ◎ | 13:13:58 | 13:18:57 | 4.98 |
+| 24 | 鹿嶋市 | × [鹿嶋市の生活支援サービス一覧](https://city.kashima.ibaraki.jp/uploaded/life/89837_134614_misc.pdf#page=6) | ◎ [鹿嶋市ひとり暮らし高齢者あんしん見守り事業実施要綱](https://city.kashima.ibaraki.jp/13reiki/reiki_honbun/e021RG00001252.html) | ○ | 13:13:58 | 13:18:57 | 4.98 |
+| 25 | 長沼町 | ◎ [配食サービス](https://www.maoi-net.jp/kenko_fukushi/korei/fukushi_service/haishoku.html) ／ [長沼町社会福祉協議会 在宅福祉サービス](https://www.naganuma-syakyo.jp/home_welfare/) | ◎ [緊急通報システム](https://www.maoi-net.jp/kenko_fukushi/shogaishafukushi/kinkyutsuhosystem.html) | ◎ | 13:14:06 | 13:16:20 | 2.23 |
+| 26 | 袖ケ浦市 | × [高齢者福祉サービス「在宅生活を支援するために」](https://www.city.sodegaura.lg.jp/soshiki/koreisha/21-1koufukuzaitakuseikatsu.html) ／ [袖ケ浦市社会福祉協議会 地区社会福祉協議会事業](https://www.sodegaura-shakyo.jp/chiku/) | ◎ [高齢者福祉サービス「在宅生活を支援するために」](https://www.city.sodegaura.lg.jp/soshiki/koreisha/21-1koufukuzaitakuseikatsu.html) | ○ | 13:14:06 | 13:18:57 | 4.85 |
+| 27 | 那智勝浦町 | ◎ [配食サービス事業について](https://www.town.nachikatsuura.wakayama.jp/info/1087) | ◎ [高齢者福祉サービス](https://www.town.nachikatsuura.wakayama.jp/Info/910) | ◎ | 13:14:06 | 13:16:20 | 2.23 |
+| 28 | 根室市 | ◎ [配食サービスを実施しています](https://www.city.nemuro.hokkaido.jp/lifeinfo/kakuka/shiminfukushibu/kaigofukusi/s/984.html) | ◎ [緊急通報サービス](https://www.city.nemuro.hokkaido.jp/lifeinfo/kakuka/shiminfukushibu/kaigofukusi/s/1411.html) | ◎ | 13:14:06 | 13:18:57 | 4.85 |
+| 29 | 白河市 | ◎ [高齢者の福祉サービス一覧](https://www.city.shirakawa.fukushima.jp/page/page001296.html) | ◎ [高齢者の福祉サービス一覧](https://www.city.shirakawa.fukushima.jp/page/page001296.html) ／ [白河市 高齢者福祉サービス概要](https://www.city.shirakawa.fukushima.jp/data/doc/1747807799_doc_57_0.pdf#page=17) | ◎ | 13:14:06 | 13:18:57 | 4.85 |
+| 30 | 愛西市 | ◎ [配食サービス](https://www.city.aisai.lg.jp/0000001210.html) | ◎ [緊急通報システム](https://www.city.aisai.lg.jp/0000001212.html) | ◎ | 13:14:06 | 13:16:20 | 2.23 |
+| 31 | 天草市 | ◎ [天草市配食サービス事業実施要綱](https://www2.city.amakusa.kumamoto.jp/reiki/reiki_honbun/r351RG00000428.html) | ◎ [天草市災害弱者緊急通報システム事業実施要綱](https://www2.city.amakusa.kumamoto.jp/reiki/reiki_honbun/r351RG00000361.html) | ◎ | 13:14:06 | 13:16:20 | 2.23 |
+| 32 | 札幌市 | ◎ [介護保険サービス以外に札幌市が行っている高齢者支援](https://www.city.sapporo.jp/s036/103317.html) | ◎ [介護保険サービス以外に札幌市が行っている高齢者支援](https://www.city.sapporo.jp/s036/103317.html) | ◎ | 13:14:06 | 13:17:29 | 3.38 |
+| 33 | 浜松市 | ◎ [配食サービス](https://www.city.hamamatsu.shizuoka.jp/kourei/welfare/elderly/zaitaku/haishoku.html) | ◎ [緊急通報システムの貸与](https://www.city.hamamatsu.shizuoka.jp/kourei/welfare/elderly/zaitaku/kinkyuu.html) | ◎ | 13:14:06 | 13:17:29 | 3.38 |
+| 34 | 豊田市 | ◎ [配食サービス（「食」の自立支援事業）](https://www.city.toyota.aichi.jp/kenkoiryo/korei/1073713/1073628/1073380/1003166.html) | ◎ [緊急通報システム設置](https://www.city.toyota.aichi.jp/kenkoiryo/korei/1073713/1073717/1003170.html) | ◎ | 13:14:06 | 13:18:57 | 4.85 |
+| 35 | ひたちなか市 | ◎ [在宅福祉の様々なサービスや助成](https://www-source.city.hitachinaka.lg.jp/fukushi/koureisha/1007162/1008541.html) | ◎ [在宅福祉の様々なサービスや助成](https://www-source.city.hitachinaka.lg.jp/fukushi/koureisha/1007162/1008541.html) | ◎ | 13:14:06 | 13:17:29 | 3.38 |
+| 36 | 姫路市 | ◎ [ふれあい食事サービス](https://www.city.himeji.lg.jp/kurashi/0000002827.html) | ◎ [ひとり暮らし高齢者安心コール事業](https://www.city.himeji.lg.jp/kurashi/0000002824.html) | ◎ | 13:14:06 | 13:17:29 | 3.38 |
+| 37 | 金沢市 | ◎ [配食サービス](https://www4.city.kanazawa.lg.jp/soshikikarasagasu/fukushiseisakuka/gyomuannai/3/2/1/9267.html) | ◎ [ひとり暮らし高齢者緊急通報システム（緊急通報装置の貸与）](https://www4.city.kanazawa.lg.jp/soshikikarasagasu/fukushiseisakuka/gyomuannai/3/2/1/9269.html) | ◎ | 13:14:06 | 13:17:29 | 3.38 |
+| 38 | 京都市 | ◎ [高齢者の方への配食サービスについて](https://www.call3755.city.kyoto.lg.jp/faq_p/P200.aspx?FAQID=0101413) ／ [京都市社会福祉協議会 介護保険事業部](https://www.syakyo-kyoto.net/business/care/) | ◎ [あんしんネット119（緊急通報システム）](https://www.city.kyoto.lg.jp/hokenfukushi/page/0000338385.html) | ◎ | 13:14:06 | 13:18:57 | 4.85 |
+| 39 | 小野市 | ◎ [小野市社会福祉協議会 在宅福祉事業](https://www.ono-shakyo.or.jp/elderly/home-welfare.html) | ◎ [緊急通報装置の貸与](https://www.city.ono.hyogo.jp/soshikikarasagasu/shiminfukushibu_koreikaigoka/gyomuannai/7/2/3/3144.html) | ◎ | 13:14:06 | 13:17:29 | 3.38 |
+| 40 | いわき市 | ◎ [いわき市配食サービス事業](https://www.city.iwaki.lg.jp/www/contents/1454474833594/index.html) | ◎ [緊急通報システム事業](https://www.city.iwaki.lg.jp/www/contents/1001000000135/index.html) | ◎ | 13:14:06 | 13:17:29 | 3.38 |
+
+総合は◎17、○2、×1。所要分の合計は74.18分、中央値は3.38分。全国一括よりも次の20自治体に広げ、資料の更新頻度と、自治体を並行調査しない場合の所要分も確かめたい。
+
+## Orca ブラウザーで確認した原文
+
+| 出典 | 抜粋 |
+|---|---|
+| [愛西市・配食](https://www.city.aisai.lg.jp/0000001210.html) | 「補助額」「1食当たり190円」 |
+| [愛西市・緊急通報](https://www.city.aisai.lg.jp/0000001212.html) | 「月額500円です。」 |
+| [豊田市・配食](https://www.city.toyota.aichi.jp/kenkoiryo/korei/1073713/1073628/1073380/1003166.html) | 「1食につき300円から」「週6日から週7日（地域によって異なります。）」 |
+| [豊田市・緊急通報](https://www.city.toyota.aichi.jp/kenkoiryo/korei/1073713/1073717/1003170.html) | 「所得税非課税世帯…無料」「所得税課税世帯…自己負担あり」 |
+
+小諸市認知症ケアパスの検索結果に配食の記載があったが、該当PDFは取得時に404だった。市が現在案内している第2版と介護保険の利用案内を開き、市・社協の制度として掲載できる現行条件は要確認とした。
