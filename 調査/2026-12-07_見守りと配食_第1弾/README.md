@@ -22,7 +22,7 @@
 | 12 | 武豊町 | ◎ [武豊町社会福祉協議会 利用したい（配食サービス）](https://www.taketoyo-shakyo.or.jp/riyousitai/) | ◎ [高齢者福祉サービス（緊急通報装置）](https://www.town.taketoyo.lg.jp/kenkou/1001527/1002139/1002147.html) | ◎ | 0.97秒 |
 | 13 | 習志野市 | ◎ [配食安否確認サービス（「食」の自立支援事業）](https://www.city.narashino.lg.jp/soshiki/koreisha_shien/gyomu/koreisha/shien/shoku.html) | ◎ [高齢者の緊急通報装置を貸与します](https://www.city.narashino.lg.jp/kenkofukushi/koreisha/shien/kinnkyuutuuhou.html) | ◎ | 0.87秒 |
 | 14 | 三条市 | × [生活支援サービスの情報](https://www.city.sanjo.niigata.jp/soshiki/fukushihokembu/houkatsu/center/16980.html) | ◎ [緊急通報装置貸与](https://www.city.sanjo.niigata.jp/soshiki/fukushihokembu/koreikaigoka/kaigohoken/zaitakuderiyoudekiruservice/3427.html) | ○ | 0.35秒 |
-| 15 | 町田市 | ◎ [自立支援・配食ネットワーク事業](https://www.city.machida.tokyo.jp/iryo/old/shiminnokatae/seikatsukurashi/zaitaku/jiritsushienhaishoku.html) / [配食事業所一覧（2026年8月1日現在）](https://www.city.machida.tokyo.jp/iryo/old/shiminnokatae/seikatsukurashi/zaitaku/jiritsushienhaishoku.files/20260801_haishokujigyousho_list.pdf) | ◎ [町田市FAQ 救急通報システムとはどういうものですか](https://www.call-center.jp/faq_machida/faq.asp?faqno=MAC02338&sugtype=3) | ◎ | 0.79秒 |
+| 15 | 町田市 | ◎ [自立支援・配食ネットワーク事業](https://www.city.machida.tokyo.jp/iryo/old/shiminnokatae/seikatsukurashi/zaitaku/jiritsushienhaishoku.html) / [配食事業所一覧（2026年8月1日現在）](https://www.city.machida.tokyo.jp/iryo/old/shiminnokatae/seikatsukurashi/zaitaku/jiritsushienhaishoku.files/20260801_haishokujigyousho_list.pdf) | ◎ [救急通報システム事業](https://www.city.machida.tokyo.jp/iryo/old/shiminnokatae/seikatsukurashi/moshimo/kinkyutuhoshisutemu.html) | ◎ | 0.79秒 |
 | 16 | 稲沢市 | ◎ [給食サービス](https://www.city.inazawa.aichi.jp/0000001471.html) | ◎ [緊急通報システム](https://www.city.inazawa.aichi.jp/0000001472.html) | ◎ | ブラウザー取得のため未計測 |
 | 17 | 田原市 | ◎ [高齢者福祉サービス（在宅生活の支援）](https://www.city.tahara.aichi.jp/fukushi/otoshiryori/1001194/1003707.html) | ◎ [高齢者福祉サービス（緊急通報システムの設置）](https://www.city.tahara.aichi.jp/fukushi/otoshiryori/1001194/1003707.html) | ◎ | ブラウザー取得のため未計測 |
 | 18 | 小牧市 | ◎ [「食」の自立支援事業（配食サービス）](https://www.city.komaki.aichi.jp/admin/life/kourei/shien/15906.html) | ◎ [緊急通報システム装置の設置](https://www.city.komaki.aichi.jp/admin/life/kourei/shien/15909.html) | ◎ | ブラウザー取得のため未計測 |
@@ -44,3 +44,5 @@
 - Python 112件、JavaScriptテストと生成済みDOMの家族メモ・計測等のテストに合格。1,741ページで既存のアンカーをすべて保持し、新欄の対象は指定20件のみ。ローカルChromeで320px・390pxの計40通りに横はみ出しなし。
 - `audit.py` で main と実装コミットを比較し、独自本文は対象20件で増え、減少0件。中央値は1,611字、300字未満は3件。
 - [PR #394](https://github.com/jimotokurabe/site/pull/394) は競合なし。クロードのレビュー待ち。
+
+[公開前検証の追記](公開前検証の追記.md) に、指摘を受けて直した点と Orca ブラウザーで確認した公式原文の抜粋を記録した。
