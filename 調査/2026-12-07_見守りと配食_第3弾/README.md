@@ -8,28 +8,28 @@
 
 | 順位 | 自治体 | 配食 | 緊急通報 | 総合 | 開始 | 記録完了 | 所要分 |
 |---:|---|---|---|---|---|---|---:|
-| 41 | 木更津市 | ◎ [高齢者福祉サービス一覧](https://www.city.kisarazu.lg.jp/iryo_kenko_fukushi/koreishafukushi_kaigo/koreshashien/1/5618.html) | ◎ [高齢者福祉サービス一覧](https://www.city.kisarazu.lg.jp/iryo_kenko_fukushi/koreishafukushi_kaigo/koreshashien/1/5618.html) | ◎ | 18:09:38 | 18:10:00 | 0.37 |
-| 42 | 大垣市 | ◎ [高齢者配食サービス](https://www.city.ogaki.lg.jp/0000000109.html) | ◎ [大垣市ひとり暮らし高齢者等見守りほっとライン事業について](https://www.city.ogaki.lg.jp/0000000110.html) | ◎ | 18:10:00 | 18:10:20 | 0.33 |
+| 41 | 木更津市 | ◎ [高齢者福祉サービス一覧](https://www.city.kisarazu.lg.jp/iryo_kenko_fukushi/koreishafukushi_kaigo/koreshashien/1/5618.html) ／ [高齢者福祉サービス及び施設や団体等の一覧表（令和8年4月版・PDF）](https://www.city.kisarazu.lg.jp/material/files/group/32/20260401-3.pdf) | ◎ [高齢者福祉サービス一覧](https://www.city.kisarazu.lg.jp/iryo_kenko_fukushi/koreishafukushi_kaigo/koreshashien/1/5618.html) ／ [高齢者福祉サービス及び施設や団体等の一覧表（令和8年4月版・PDF）](https://www.city.kisarazu.lg.jp/material/files/group/32/20260401-3.pdf) | ◎ | 18:09:38 | 18:10:00 | 0.37 |
+| 42 | 大垣市 | ◎ [高齢者配食サービス](https://www.city.ogaki.lg.jp/0000000109.html) ／ [令和8年度 高齢者在宅福祉サービス一覧表（PDF）](https://www.city.ogaki.lg.jp/cmsfiles/contents/0000061/61545/chirasi.pdf) | ◎ [大垣市ひとり暮らし高齢者等見守りほっとライン事業について](https://www.city.ogaki.lg.jp/0000000110.html) ／ [令和8年度 高齢者在宅福祉サービス一覧表（PDF）](https://www.city.ogaki.lg.jp/cmsfiles/contents/0000061/61545/chirasi.pdf) | ◎ | 18:10:00 | 18:10:20 | 0.33 |
 | 43 | みどり市 | ◎ [配食サービス](https://www.city.midori.gunma.jp/kenkou/1001637/1001777/1009424.html) | ◎ [緊急通報装置](https://www.city.midori.gunma.jp/kenkou/1001637/1001777/1009423.html) | ◎ | 18:10:20 | 18:10:34 | 0.23 |
-| 44 | 沼津市 | ◎ [配食サービス](https://www.city.numazu.shizuoka.jp/kurashi/fukushi/kaigo/shimin/haishoku.htm) | ◎ [市民福祉部介護保険課](https://city.numazu.shizuoka.jp/shisei/office/ichiran/shiminfuku/kaigohokenn.htm) | ◎ | 18:10:34 | 18:10:50 | 0.27 |
-| 45 | 茨城町 | ◎ [高齢者福祉](https://www.ibarakitown-shakyo.or.jp/service/koureisya) | ◎ [茨城町高齢者等あんしん見守り緊急通報システム事業実施要項](https://www.town.ibaraki.lg.jp/reiki_int/reiki_honbun/e022RG00001124.html) | ◎ | 18:10:50 | 18:11:11 | 0.35 |
-| 46 | 枕崎市 | ◎ [福祉給食サービス](https://www.city.makurazaki.lg.jp/site/shinsei-navi/296.html) | ◎ [緊急通報装置の貸与](https://www.city.makurazaki.lg.jp/soshiki/houkatsu/5334.html) | ◎ | 18:11:11 | 18:11:24 | 0.22 |
-| 47 | 羽曳野市 | × [大阪府藤井寺保健所・富田林保健所圏域 地域高齢者等の健康支援を推進する配食事業者一覧表](https://www.pref.osaka.lg.jp/o100170/tondabayashihoken/kikakuchosei/haisyoku.html) ／ [羽曳野市社会福祉協議会](https://www.hasyakyo.net/) | ◎ [緊急通報システム](https://www.city.habikino.lg.jp/soshiki/hokenfukushi/tiikihoukatsu/koureifukushi/15536.html) | ○ | 18:11:24 | 18:11:45 | 0.35 |
-| 48 | 三笠市 | ○ [三笠市での認知症に関わる取り組み](https://www.city.mikasa.hokkaido.jp/hotnews/files/00008100/00008156/20210126140931.pdf#page=4) | ◎ [三笠市ホットライン119事業](https://www.city.mikasa.hokkaido.jp/hotnews/detail_sp/00010069.html) | ○ | 18:11:45 | 18:12:08 | 0.38 |
-| 49 | 多可町 | ◎ [多可町配食サービス事業（毎日型）](https://www.town.taka.lg.jp/category_guide/detail/id=16346) | ○ [多可町 高齢者福祉計画 第9期介護保険事業計画](https://www.town.taka.lg.jp/files/user/pdf/fukushi/9kaigohokennjigyoukaikaku%28sougou%29.pdf#page=73) | ○ | 18:12:08 | 18:12:35 | 0.45 |
-| 50 | 大阪狭山市 | ◎ [在宅高齢者等「食」の自立支援事業](https://www.city.osakasayama.osaka.jp/kenko_fukushi/kaigo/5/3/4089.html) | ◎ [緊急通報システム](https://www.city.osakasayama.osaka.jp/sosiki/kenkoufukushibu/koureishafukushi/1/4/3/1411364035300.html) | ◎ | 18:12:35 | 18:12:59 | 0.40 |
+| 44 | 沼津市 | ◎ [配食サービス](https://www.city.numazu.shizuoka.jp/kurashi/fukushi/kaigo/shimin/haishoku.htm) | ◎ [その他のサービス（緊急通報装置設置費用の助成）](https://www.city.numazu.shizuoka.jp/kurashi/fukushi/kaigo/shimin/igai.htm) ／ [緊急通報装置設置費用の助成を受けたいとき](https://www.city.numazu.shizuoka.jp/faq/answer/kourei/fukushi_06_09.htm) | ◎ | 18:10:34 | 18:10:50 | 0.27 |
+| 45 | 茨城町 | ○ [高齢者福祉（給食サービス事業）](https://www.ibarakitown-shakyo.or.jp/service/koureisya) ／ [茨城町地域福祉計画・地域福祉活動計画 第4期（PDF）](https://www.town.ibaraki.lg.jp/manage/contents/upload/67a1712a4a085.pdf) | ◎ [茨城町高齢者等あんしん見守り緊急通報システム事業実施要項](https://www.town.ibaraki.lg.jp/reiki_int/reiki_honbun/e022RG00001124.html) | ○ | 18:10:50 | 18:11:11 | 0.35 |
+| 46 | 枕崎市 | ◎ [福祉給食サービス](https://www.city.makurazaki.lg.jp/site/shinsei-navi/296.html) | ○ [緊急通報装置の貸与](https://www.city.makurazaki.lg.jp/soshiki/houkatsu/5334.html) ／ [緊急通報システム利用申請書（PDF）](https://www.city.makurazaki.lg.jp/uploaded/attachment/8249.pdf) | ○ | 18:11:11 | 18:11:24 | 0.22 |
+| 47 | 羽曳野市 | × [地域高齢者等の健康支援を推進する配食事業者一覧表（大阪府）](https://www.pref.osaka.lg.jp/o100170/tondabayashihoken/kikakuchosei/haisyoku.html) ／ [高齢者福祉ガイドブック（令和8年8月発行・PDF）](https://www.city.habikino.lg.jp/material/files/group/11/koureisyahukusireiwahatinenn.pdf) | ◎ [緊急通報システム](https://www.city.habikino.lg.jp/soshiki/hokenfukushi/tiikihoukatsu/koureifukushi/15536.html) ／ [高齢者福祉ガイドブック（令和8年8月発行・PDF）](https://www.city.habikino.lg.jp/material/files/group/11/koureisyahukusireiwahatinenn.pdf) | ○ | 18:11:24 | 18:11:45 | 0.35 |
+| 48 | 三笠市 | ○ [三笠市での認知症に関わる取り組み（2021年1月作成・PDF）](https://www.city.mikasa.hokkaido.jp/hotnews/files/00008100/00008156/20210126140931.pdf#page=4) ／ [福祉の手引き（令和6年10月発刊・PDF）](https://www.city.mikasa.hokkaido.jp/hotnews/files/00014600/00014668/20241028153925.pdf) | ◎ [三笠市ホットライン119事業](https://www.city.mikasa.hokkaido.jp/hotnews/detail_sp/00010069.html) ／ [福祉の手引き（令和6年10月発刊・PDF）](https://www.city.mikasa.hokkaido.jp/hotnews/files/00014600/00014668/20241028153925.pdf) | ○ | 18:11:45 | 18:12:08 | 0.38 |
+| 49 | 多可町 | ◎ [多可町配食サービス事業（毎日型）](https://www.town.taka.lg.jp/category_guide/detail/id=16346) ／ [配食サービス事業所一覧（令和8年10月1日から・PDF）](https://www.town.taka.lg.jp/files/user/pdf/fukushi/R8%E9%85%8D%E9%A3%9F%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E4%BA%8B%E6%A5%AD%E6%89%80%E4%B8%80%E8%A6%A7%EF%BC%88R8.10.1%EF%BC%89.pdf) | ○ [多可町 高齢者福祉計画 第9期介護保険事業計画](https://www.town.taka.lg.jp/files/user/pdf/fukushi/9kaigohokennjigyoukaikaku%28sougou%29.pdf#page=73) | ○ | 18:12:08 | 18:12:35 | 0.45 |
+| 50 | 大阪狭山市 | ○ [在宅高齢者等「食」の自立支援事業](https://www.city.osakasayama.osaka.jp/kenko_fukushi/kaigo/5/3/4089.html) | ◎ [緊急通報システム](https://www.city.osakasayama.osaka.jp/sosiki/kenkoufukushibu/koureishafukushi/1/4/3/1411364035300.html) ／ [緊急通報システム料金表（令和4年1月1日現在・Excel）](https://www.city.osakasayama.osaka.jp/material/files/group/22/ryokinhyo.xlsx) | ○ | 18:12:35 | 18:12:59 | 0.40 |
 | 51 | 常滑市 | ◎ [高齢者支援事業一覧](https://www.city.tokoname.aichi.jp/kurashi/koreisya/1000792/1000793.html) | ◎ [高齢者支援事業一覧](https://www.city.tokoname.aichi.jp/kurashi/koreisya/1000792/1000793.html) | ◎ | 18:12:59 | 18:13:26 | 0.45 |
-| 52 | 太子町 | ◎ [太子町 高齢者保健福祉サービス](https://www.town.hyogo-taishi.lg.jp/material/files/group/40/hukusinosiori2025.pdf#page=16) | ◎ [あんしん見守りコール（高齢者緊急通報装置）事業](https://www.town.hyogo-taishi.lg.jp/soshikikarasagasu/kounenkaigo/koureisyahukusi/mimamoriknnriyougo/1420714917117.html) | ◎ | 18:13:26 | 18:13:46 | 0.33 |
+| 52 | 太子町 | ◎ [高齢者保健福祉サービス（令和8年度版・PDF）](https://www.town.hyogo-taishi.lg.jp/material/files/group/40/r8siori.pdf#page=16) | ◎ [あんしん見守りコール（高齢者緊急通報装置）事業](https://www.town.hyogo-taishi.lg.jp/soshikikarasagasu/kounenkaigo/koureisyahukusi/mimamoriknnriyougo/1420714917117.html) ／ [安心見守りコール事業チラシ（PDF）](https://www.town.hyogo-taishi.lg.jp/material/files/group/40/r7tirasi.pdf) | ◎ | 18:13:26 | 18:13:46 | 0.33 |
 | 53 | 扶桑町 | ◎ [配食サービス事業](https://www.town.fuso.lg.jp/kenkou/1001970/1001974/1001996/1002046.html) | ◎ [緊急通報システム設置事業](https://www.town.fuso.lg.jp/kenkou/1001970/1001974/1001996/1002043.html) | ◎ | 18:13:46 | 18:14:01 | 0.25 |
-| 54 | 柴田町 | × [柴田町医療介護サービスガイド](https://www.town.shibata.miyagi.jp/index.cfm/89,66742,199,html) ／ [社会福祉事業](https://www.s-shakyo.jp/business/social_welfare/) | ◎ [高齢者の暮らしの安全対策](https://www.town.shibata.miyagi.jp/index.cfm/89,26922,216,388,html) | ○ | 18:14:01 | 18:14:19 | 0.30 |
-| 55 | 日野市 | ◎ [高齢者食事宅配サービス（昼食・夕食）](https://hinosuke.org/?page_id=65) | × [高齢者・ご家族様向けの生活支援サービス一覧](https://www.city.hino.lg.jp/fukushi/kourei/1008766.html) ／ [徘徊や見守りに関する取組み](https://www.city.hino.lg.jp/fukushi/kourei/1010675/1010682.html) | ○ | 18:14:19 | 18:14:39 | 0.33 |
+| 54 | 柴田町 | × [柴田町医療介護サービスガイド](https://www.town.shibata.miyagi.jp/index.cfm/89,66742,199,html) ／ [社会福祉事業](https://www.s-shakyo.jp/business/social_welfare/) | ◎ [高齢者の暮らしの安全対策](https://www.town.shibata.miyagi.jp/index.cfm/89,26922,216,388,html) ／ [緊急通報システム事業の説明（PDF）](https://www.town.shibata.miyagi.jp/index.cfm/89,26922,c,html/26922/20240730-163919.pdf) | ○ | 18:14:01 | 18:14:19 | 0.30 |
+| 55 | 日野市 | ◎ [高齢者食事宅配サービス（昼食・夕食）](https://hinosuke.org/?page_id=65) | ○ [高齢者・ご家族向けの生活支援サービス一覧表（令和8年4月1日作成・PDF）](https://www.city.hino.lg.jp/_res/projects/default_project/_page_/001/008/766/koureisyagokazokusabisur8.pdf) ／ [日野市高齢者救急代理通報事業運営要綱](https://www1.g-reiki.net/hino/reiki_honbun/f900RG00000497.html) ／ [高齢者・ご家族様向けの生活支援サービス一覧](https://www.city.hino.lg.jp/fukushi/kourei/1008766.html) | ○ | 18:14:19 | 18:14:39 | 0.33 |
 | 56 | 栗山町 | ◎ [配食サービス・除雪サービス・障がい者移動支援](https://www.kuriyama-shakyo.or.jp/%E4%BA%8B%E6%A5%AD%E7%B4%B9%E4%BB%8B/%E5%9C%B0%E5%9F%9F%E7%94%9F%E6%B4%BB%E3%81%AE%E6%94%AF%E6%8F%B4/%E9%85%8D%E9%A3%9F-%E9%99%A4%E9%9B%AA%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9-%E9%9A%9C%E3%81%8C%E3%81%84%E8%80%85%E7%A7%BB%E5%8B%95%E6%94%AF%E6%8F%B4/) | ◎ [広報くりやま（栗山町緊急通報装置設置事業）](https://www.town.kuriyama.hokkaido.jp/uploaded/attachment/16433.pdf#page=1) | ◎ | 18:14:39 | 18:15:10 | 0.52 |
 | 57 | 越知町 | ◎ [越知町高齢者配食サービス見守り事業実施要綱](https://en3-jg.d1-law.com/ochi/d1w_reiki/H504902500020/H504902500020_j.html) | ◎ [越知町緊急体制等整備事業実施要綱](https://en3-jg.d1-law.com/ochi/d1w_reiki/H412902500031/H412902500031_j.html) | ◎ | 18:15:10 | 18:15:31 | 0.35 |
-| 58 | 大田市 | × [高齢者べんり帳](https://www.city.oda.lg.jp/files/original/202512091128079369611fb5e.pdf) ／ [西田ひまわり会](https://www.ohda-shakyo.jp/category-himawarikai) | × [令和7年告示一覧【上半期】](https://www.city.oda.lg.jp/ohda_city/city_organization/25/34/268/1082/9320) ／ [高齢者べんり帳](https://www.city.oda.lg.jp/files/original/202512091128079369611fb5e.pdf) | × | 18:15:31 | 18:15:56 | 0.42 |
-| 59 | 川越市 | ◎ [在宅高齢者配食サービス事業](https://www.city.kawagoe.saitama.jp/kenko/fukushi/1006679/1006705/1006716.html) | ◎ [緊急通報システム（高齢者福祉）](https://www.city.kawagoe.saitama.jp/kenko/fukushi/1006679/1006705/1006714.html) | ◎ | 18:15:56 | 18:16:17 | 0.35 |
+| 58 | 大田市 | × [令和8年度 高齢者べんり帳（PDF）](https://www.city.oda.lg.jp/files/original/20261014121942608ace3a464.pdf#page=10) ／ [高齢者べんり帳の掲載ページ](https://www.city.oda.lg.jp/ohda_city/city_organization/33/koreishogai/10443) | × [令和8年度 高齢者べんり帳（PDF）](https://www.city.oda.lg.jp/files/original/20261014121942608ace3a464.pdf#page=24) ／ [高齢者べんり帳の掲載ページ](https://www.city.oda.lg.jp/ohda_city/city_organization/33/koreishogai/10443) ／ [大田市緊急通報装置設置費補助金交付要綱の廃止（告示・PDF）](https://www.city.oda.lg.jp/files/original/20250407114353209d3d94f71.pdf) | × | 18:15:31 | 18:15:56 | 0.42 |
+| 59 | 川越市 | ◎ [在宅高齢者配食サービス事業](https://www.city.kawagoe.saitama.jp/kenko/fukushi/1006679/1006705/1006716.html) ／ [令和8年度 配食サービス事業者一覧表（PDF）](https://www.city.kawagoe.saitama.jp/_res/projects/default_project/_page_/001/006/716/r8haisyoku0626.pdf) | ○ [緊急通報システム（高齢者福祉）](https://www.city.kawagoe.saitama.jp/kenko/fukushi/1006679/1006705/1006714.html) | ○ | 18:15:56 | 18:16:17 | 0.35 |
 | 60 | 山形市 | × [山形市 生活お役立ちガイドブック（vol.8）](https://yamagatashishakyo.or.jp/cms/wp-content/uploads/2026/04/256f9f3883eeffffa30ad64d9ea5b059.pdf#page=11) | ◎ [緊急通報システム事業](https://www.city.yamagata-yamagata.lg.jp/kenkofukushi/koureisha/1007266/1005064.html) | ○ | 18:16:17 | 18:16:45 | 0.47 |
 
-総合は◎13、○6、×1。調査と記録は合計7.12分、中央値0.35分。各行の所要分は小数第2位に丸め、合計と中央値は丸め前の秒数から計算しました。
+総合は◎9、○10、×1（指摘修正後の判定と出典。修正前は◎13、○6、×1）。開始・記録完了・所要分は初回調査の実測で、初回は合計7.12分、中央値0.35分。初回は本文の一部の行だけを読んでおり、確認が足りませんでした。各行の所要分は小数第2位に丸め、合計と中央値は丸め前の秒数から計算しました。
 
 ## Orca ブラウザーで確認した原文
 
@@ -37,7 +37,7 @@
 - 扶桑町「配食サービス事業」。「配食にかかる費用から1食につき町負担分の250円を引いた額」。
 - 扶桑町「緊急通報システム設置事業」。「設置・取替・保守費用は町が負担します。」
 
-次の流入上位にも段階的に広げる価値があります。費用や対象の違いを具体的に示せる一方、大田市では助成終了の告示、木更津市では現行案内と旧版の違いを確認する必要がありました。出典の日付と現行条件を照合する時間を見込んで進めます。
+（以下は初回調査時の記述）次の流入上位にも段階的に広げる価値があります。費用や対象の違いを具体的に示せる一方、大田市では助成終了の告示、木更津市では現行案内と旧版の違いを確認する必要がありました。出典の日付と現行条件を照合する時間を見込んで進めます。
 
 ## 公開前検証
 
@@ -46,3 +46,46 @@
 - 全1,741自治体の既存アンカーを保持し、新欄は対象20件のみ。欄へのリンク、7項目、出典URL、確認日を生成HTMLで照合しました。Chromeの幅320px・390pxで各20件を確認し、横はみ出し0件。
 - `audit.py` で main（`cb4e0800`）と掲載コミット（`fb5aea45`）を比較。独自本文は増加20件、減少0件、中央値は1,612字から1,613字、300字未満は3件。
 - 全国の掲載データ照合では、神戸市のバス欄に終了済みICOCAキャンペーンの注記が表示されないという指摘が1件ありました。該当HTMLと元データは main と同一です。
+
+## 指摘修正と全20自治体の再照合（2026年12月7日）
+
+第三者検証（needs_fix、重大9件）を受けて、掲載中の出典を現在のURLから取り直し、本文を通して読み直しました。PDF・Excelは該当ページを読み、表の対応が崩れるものは画像にして確認しました。長い計画書・冊子（多可町・茨城町の計画、太子町・大田市・羽曳野市・三笠市の冊子、山形市のガイドブックなど）は、該当ページと目次を読み、ほかは語の検索で確認したもので、全ページの通読ではありません。「記載を確認できず」は、挙げた資料の範囲の話で、制度がないという意味ではありません。
+
+作業時間（実測、日本時間。指示と検証記録を読む時間は含まない）：開始 18:27:27、記録作成 18:38:30（約11分）。20自治体をまとめて並行して読んだため、自治体ごとの時間は分けて測っていません。
+
+出典55本のうち54本は取得で HTTP 200。常滑市の1本は通常の取得では転送（302）となり、Orca ブラウザーで本文を確認しました。404だった太子町と大田市の旧PDFは外しました。
+
+### 自治体ごとの原文の引用と直した内容
+
+| 自治体 | 確認した原文の短い引用 | 直した内容 |
+|---|---|---|
+| 木更津市 | 一覧PDF「日曜日を除き、週2回以内で昼食を配達します」／ページ「通話料（発信及び、業者への通話）は自己負担」「鍵のお預けが必要」 | 配食の回数を「週2回以内・日曜除く」に。緊急通報の所得税の区分、撤去・移設0円、鍵の預けを追記。申込先を窓口の記載に。更新欄の要約に認定の条件を追記 |
+| 大垣市 | 「元日（1月1日）を除き、年間を通して毎日」／令和8年度一覧「課税世帯 520円／月」「固定電話回線がない場合、別途料金負担で利用可能」 | **重大6**：配食の曜日・回数を記入。緊急通報の月額を市の一覧表で追加。配食の申請書類を記入 |
+| みどり市 | 貸与「生計中心者が前年所得税非課税世帯 0円」…「140,001円以上の世帯 全額」／購入「全額自己負担」／「協力員（親族等）1名以上の登録が必要」 | **重大1**：貸与と購入の取り違えを訂正し、区分と金額を全部記載。「原則無料」を削除。協力員・回線・電源の条件を追記 |
+| 沼津市 | 「民間の緊急通報サービスを利用する際の初期費用を一部助成」「市民税課税世帯は5,000円、市民税非課税世帯は10,000円を限度」「月額利用料は含まれません」／「担当のケアマネジャーを通じて」「地域包括支援センターにご相談ください」 | **重大4**：貸与ではなく初期費用の助成と明記し、出典を差し替え。**重大5**：配食の申込先を訂正。対象を認定の有無で分けて記載 |
+| 茨城町 | 社協「毎月4回手づくりのお弁当」／町の計画「毎週火曜日に配食サービスを実施」／要項「協力員を3人以上確保した上」 | 町の計画を出典に追加。料金は2資料に記載がなく空欄（配食の判定を○に） |
+| 枕崎市 | 「実施回数 365日昼夜2食」／「近隣者(協力員3名)に通報」 | **重大7**：回数を記入。協力員3名を追記。緊急通報の費用はページと申請書に記載なし（判定を○に） |
+| 羽曳野市 | 「基本利用料（月額）500円／1,430円」「鍵預かり 110円／220円」「このボタンは通話料がかかります」 | 令和8年8月のガイドブックを出典に追加。内容を読めていなかった社協トップページを出典から除外。回線の条件を追記 |
+| 三笠市 | 資料「弁当を配達し、安否確認をします」／ページ「設置時に5,000円を自己負担」 | 資料が2021年1月作成と明記。令和6年10月の福祉の手引きに配食の記載を確認できないことを注記。緊急通報の対象を4区分とも反映 |
+| 多可町 | 「事業所により夕食の場合もあります」「※事業所により異なります」／一覧「550円」「600円」／計画「通報装置を貸与し…月1回の定期連絡」 | 夕食・料金の違い・併用不可を追記。事業所一覧を出典に追加。緊急通報は計画の記載であると注記（旧ページ id=16357 は404のため使わない） |
+| 大阪狭山市 | 「現在、本サービスの新規申請等は、休止しております。」／「必ずご来庁のうえご提出」／料金表（令和4年1月1日現在）D〜Gの金額 | **重大2**：休止を欄の先頭と申込先に明記し、作業所の連絡先を削除。緊急通報の料金表を開いて金額を記載。固定電話回線の条件、鍵預かり550円、見守りセンサー1,100円を追記 |
+| 常滑市 | 「ヘルシー弁当1食450円、デラックス弁当1食550円」「利用料等：1カ月500円」（Orcaで本文を再確認） | 値の変更なし。対象と申込方法の表現を原文に合わせた |
+| 太子町 | 令和8年度版「毎週水曜日－昼食」「1食300円（年末ふれあい弁当は500円）」／チラシ「紛失した場合の代金は有料」 | **重大8**：404の出典を r8siori.pdf（16ページ目）に差し替え。緊急通報の対象の条件、紛失時の代金、回線の条件を追記 |
+| 扶桑町 | 「250円以下の場合は、その額を負担します」／「ペンダント型端末の水没等による故障又は紛失については実費」 | 対象の条件を省かず記載（重度身体障害者のひとり暮らしを明記）。回線の注記を追加 |
+| 柴田町 | 「利用料 無料※電話回線の利用に関する費用等は利用者負担」／説明PDF「利用者1名につき３名の協力員登録が必要」 | 協力員の条件と説明PDFを追加。配食は挙げた2資料で記載を確認できず（変更なし） |
+| 日野市 | 一覧表「救急代理通報…専用通報機等を貸し出します」「地域包括支援センターに事前にご相談ください」／要綱別表「階層1〜5 免除」「階層6〜14 機器の設置に要する費用」 | **重大3**：緊急通報を制度ありに書き直し、要綱の別表を表の構造で確認して負担を記載。金額と月額は記載なし（判定を○に） |
+| 栗山町 | 「【配達】月～金曜日（祝日休み）の昼食と夕食」／広報2025年6月号「固定電話に取り付ける場合は、月々のご負担はありません」 | 広報の時点を注記。対象の組み合わせ条件を整理 |
+| 越知町 | 「扶養義務者が近隣に在住しない等環境上の事由」「当分の間、徴収しないものとする」 | 配食の対象の省略を補った |
+| 大田市 | べんり帳（令和8年10月発行）「4.有料宅配弁当事業所」「13.緊急通報装置設置」「令和8年1月現在」／告示第63号「廃止し、令和7年4月1日から施行」 | **重大9**：404の旧PDFを令和8年度版に差し替え。民間事業者の一覧があることと、市の制度の条件は要確認であることに書き直し。通いの場の弁当作りの記述と社協ページを削除 |
+| 川越市 | 「調理すること及び買いに行くことが困難」／事業者一覧「実施日：月曜日～日曜日 年末年始…を除く」／「日中独居高齢者で世帯生計中心者が所得税課税の場合、自己負担が発生」 | 実施日を追加。対象の表現を原文に合わせた。自己負担の金額は記載なしと明記（判定を○に） |
+| 山形市 | 「利用料 無料」「原則として2名以上の協力員が必要」／ガイドブック「（令和8年1月31日時点の情報です）」 | 緊急通報の対象の基準を追記。ガイドブックの時点を注記 |
+
+重大9件はすべて対応しました。軽い指摘（大阪狭山市の申込先と料金、木更津市の曜日、多可町、越知町、みどり市の協力員、沼津市の区分、三笠市・栗山町の時点、扶桑町）も反映しています。
+
+### 再検証
+
+- `python3 tools/build.py` で再生成。公開構成は47都道府県・1,741市町村、公開HTML 2,205件、サイトマップ1,981件でエラー0。SEO検証に合格。
+- Python 112件、JavaScript、DOMのテストに合格。`test_analytics_dom.cjs` は検査用の仮想ブラウザー（jsdom）に `CSS.escape` がないため、その機能だけを検査側で補って合格（サイトのコードは未変更）。
+- 追加20自治体の320px・390pxの計40通りで横はみ出し0件。掲載値と注記が画面の本文にすべて出ることを確認。変更したHTML 24件で既存アンカーの消失なし。新欄は20件。
+- 全国の原文保持チェックの指摘は、神戸市の終了済みICOCA注記の1件のみ（初回と同じ）。
+- 手順ページ用の `check_guide.js` は今回の変更の対象外のため実行していません。
