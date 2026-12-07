@@ -5,7 +5,7 @@ from html import escape
 import json
 
 KINDS = {'新設', '終了', '変更'}
-ANCHORS = {'return-record', 'support', 'taxi', 'rides'}
+ANCHORS = {'return-record', 'support', 'taxi', 'rides', 'watch-meals'}
 
 
 def load_changes(root, records):

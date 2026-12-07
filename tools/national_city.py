@@ -673,6 +673,7 @@ def build_all(root:Path,out:Path,draft:bool=False)->dict:
     from compact_city import apply_compact_city, add_prefecture_procedures
     from benefit_integration import apply_benefit_integration
     from quickcheck import apply_quickcheck
+    from watch_meals import apply_watch_meals
     from outing_supports import write_catalog, city_links
     from transport_cost import load_estimates
     from neighbor_band import load_neighbors, summarize, band_html, PLACEHOLDER
@@ -702,6 +703,7 @@ button,.city-switch a,.crumb a,footer a{min-height:48px}.sources a,.facts a,.rec
     estimate_cities = {rule['key'] for rule in load_estimates(root)}
     indexed={(pid,c['slug']):(c,d) for pid,d in prefs.items() for c in d['cities']}
     commentary = load_commentary(root, indexed)
+    watch_meals = json.loads((root / "data/watch-meals.json").read_text(encoding="utf-8"))
     wanted=[tuple(row['key'].split(':')) for row in supp['municipalities']]
     assert len(wanted)==1741 and len(set(wanted))==1741
     assert set(wanted)==set(indexed),'City enumeration differs between supplements and return records'
@@ -750,6 +752,8 @@ button,.city-switch a,.crumb a,footer a{min-height:48px}.sources a,.facts a,.rec
         city_links(soup, pid, slug, outing_cities.get((pid, slug)))
         apply_benefit_integration(soup, pid, slug, estimate_available=f'{pid}:{slug}' in estimate_cities)
         apply_quickcheck(soup, a, hand_written=(pid, slug) in HAND)
+        if f'{pid}:{slug}' in watch_meals:
+            apply_watch_meals(soup, watch_meals[f'{pid}:{slug}'])
         soup.head.append(soup.new_tag('link',rel='stylesheet',href='../assets/neighbor-band.css?v=neighbors-20261205'))
         layout_box=soup.select_one('main > .layout')
         assert layout_box is not None,f'No place for the neighbor band: {pid}:{slug}'
