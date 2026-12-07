@@ -796,10 +796,10 @@
         {
           "name": "高齢者等交通費助成事業（空知中央バス）",
           "kind": "voucher",
-          "age_min": 65,
-          "eligibility": "本人・配偶者が自家用車を所有しておらず満65歳以上の方がいる世帯。町税等滞納・生活保護世帯は対象外。",
+          "age_min": null,
+          "eligibility": "本人や配偶者が自家用車を持たず、満65歳以上の方、身体障害者手帳1・2級の方、精神障害者保健福祉手帳1級の方、療育手帳A判定の方のいずれかがいる世帯。町税等滞納・生活保護世帯は対象外。",
           "benefit": "年度末までバス・タクシー合計20,000円。当初10,000円、追加5,000円単位最大2回。",
-          "fare": "バス運賃290円以下は200円まで、300円以上は300円まで助成。差額自己負担。各種障がい割引・お買物おもてなし事業と併用不可。",
+          "fare": "バス運賃290円以下は200円まで、300円以上は300円まで助成。差額自己負担。",
           "routes": "空知中央バス運行路線のみ。妹背牛町内の乗降および町外医療機関までの乗降。",
           "apply": "毎年申請。印鑑を保健センター健康福祉課福祉グループへ。来庁困難は電話相談可。登録証・共通券が後日交付（1か月以上の場合あり）。0164-32-2413。",
           "notes": [],
@@ -808,10 +808,10 @@
               "url": "https://www.town.moseushi.hokkaido.jp/kosodate_iryou_fukushi/fukushi_kaigo/2026-0831-1028-58.html",
               "label": "妹背牛町・高齢者等交通費助成",
               "updated": "",
-              "checked": "2026-10-07"
+              "checked": "2026-12-07"
             }
           ],
-          "current": "needs_confirmation"
+          "current": "document_checked"
         }
       ],
       "sources": [
@@ -819,10 +819,10 @@
           "url": "https://www.town.moseushi.hokkaido.jp/kosodate_iryou_fukushi/fukushi_kaigo/2026-0831-1028-58.html",
           "label": "妹背牛町・高齢者等交通費助成",
           "updated": "",
-          "checked": "2026-10-07"
+          "checked": "2026-12-07"
         }
       ],
-      "flag": "本文更新日なし、令和8年度変更を明記。居住詳細・追加交付手順と券の釣銭は健康福祉課に確認してください。"
+      "flag": "令和8年度の案内を確認。追加交付の手順や釣銭の取扱いは保健センター（0164-32-2413）へ確認。"
     },
     {
       "slug": "chippubetsu",
@@ -3612,7 +3612,7 @@
           "age_min": 70,
           "eligibility": "奥尻町民で70歳以上の方。",
           "benefit": "一般200円を100円に軽減。1カ月定期券も一般6,000円に対し割引3,000円。",
-          "fare": "乗車時100円。割引1カ月定期券の購入負担3,000円。",
+          "fare": "乗車時に現金で100円。割引1カ月定期券の購入負担3,000円。",
           "routes": "町有バス北部線・南部線・西海岸線。令和8年10月1日から全線で定時定路線型デマンドバス。",
           "apply": "マイナンバーカード提示なら割引乗車券不要。その他は申請書をバス運行係へ提出し、発行された割引券を提示。役場・青苗支所・車内でも申請可。自宅郵送か次回車内受取。定期券は購入申請書を提出し、原則として年度を超える申請は不可。",
           "notes": [],
@@ -3628,6 +3628,12 @@
               "label": "令和8年10月バス路線再編",
               "updated": "2026-09-10",
               "checked": "2026-10-07"
+            },
+            {
+              "url": "https://www.town.okushiri.lg.jp/hotnews/detail/00008088.html",
+              "label": "町内のバス（バス時刻表・運賃）",
+              "updated": "2026-10-28",
+              "checked": "2026-12-07"
             }
           ],
           "current": "document_checked"
@@ -3645,6 +3651,12 @@
           "label": "令和8年10月バス路線再編",
           "updated": "2026-09-10",
           "checked": "2026-10-07"
+        },
+        {
+          "url": "https://www.town.okushiri.lg.jp/hotnews/detail/00008088.html",
+          "label": "町内のバス（バス時刻表・運賃）",
+          "updated": "2026-10-28",
+          "checked": "2026-12-07"
         }
       ],
       "flag": "令和8年10月路線再編も確認。1カ月定期券の割引額は町の新運賃一覧で確認。申請・乗継割引の詳細は整備交通課バス運行係（01397-2-4111）へ確認。"
@@ -4620,7 +4632,7 @@
           "eligibility": "町内に住所を有する65歳以上で、町税等の滞納がない方。",
           "benefit": "年間30枚のバス乗車券を交付。地区によってバス・タクシー共通券。",
           "fare": "バス券で無料乗車。",
-          "routes": "町内路線バス。鬼鹿地区はタクシー共通券、その他の地区もバスで使用可能。令和8年4月から小平ハイヤーでは使用不可。",
+          "routes": "鬼鹿地区は地区内のタクシーにも共通券を利用可能。小平市街地・大椴・臼谷・桑園・折真布の共通券は令和8年4月以降バスのみ。その他の地区にはバス用の乗車券。",
           "apply": "令和8年4月から受付。印鑑、初回は顔写真（縦3cm×横2.5cm）を用意し保健福祉課福祉係で申請。",
           "notes": [],
           "sources": [
@@ -4628,7 +4640,7 @@
               "url": "https://www.town.obira.hokkaido.jp/kouhou/pdf/4200_77580442.pdf",
               "label": "令和8年度交通費助成乗車券のお知らせ",
               "updated": "",
-              "checked": "2026-10-07"
+              "checked": "2026-12-07"
             },
             {
               "url": "https://www.town.obira.hokkaido.jp/hotnews/detail_sp/00000129.html",
@@ -4665,7 +4677,7 @@
           "url": "https://www.town.obira.hokkaido.jp/kouhou/pdf/4200_77580442.pdf",
           "label": "令和8年度交通費助成乗車券のお知らせ",
           "updated": "",
-          "checked": "2026-10-07"
+          "checked": "2026-12-07"
         },
         {
           "url": "https://www.town.obira.hokkaido.jp/hotnews/detail_sp/00000129.html",
@@ -5624,7 +5636,7 @@
           "eligibility": "置戸町在住75歳以上で北見バスにより訓子府町・北見市の保険診療対象医療機関へ通院する方。町税等未納者は対象外。",
           "benefit": "他の法令等の助成を控除した通院バス運賃の2分の1を助成。",
           "fare": "通常運賃を支払った後、審査・支給決定により口座振込。",
-          "routes": "北見バスの対象医療機関への通院。北見市内の均一運賃区間も対象。",
+          "routes": "北見バスで訓子府町・北見市の対象医療機関に通院する区間。北見市内の均一運賃区間も対象。",
           "apply": "4～7月利用分は8月、8～11月分は12月、12～3月分は4月に申請。医療領収書・振込口座番号・印鑑を地域福祉センター高齢者福祉係へ。町長が必要と認めた場合は随時申請可。",
           "notes": [],
           "sources": [
@@ -5632,7 +5644,7 @@
               "url": "https://www.town.oketo.hokkaido.jp/kenko_fukushi/koureisya/koreisha/kotsuhi_josei/",
               "label": "通院交通費助成事業",
               "updated": "",
-              "checked": "2026-10-07"
+              "checked": "2026-12-07"
             }
           ],
           "current": "needs_confirmation"
@@ -5643,7 +5655,7 @@
           "url": "https://www.town.oketo.hokkaido.jp/kenko_fukushi/koureisya/koreisha/kotsuhi_josei/",
           "label": "通院交通費助成事業",
           "updated": "",
-          "checked": "2026-10-07"
+          "checked": "2026-12-07"
         }
       ],
       "flag": "案内の更新日が不明です。現行の申請期限と対象運賃は地域福祉センター高齢者福祉係（0157-52-3333）へ確認してください。"
@@ -5863,14 +5875,14 @@
       "slug": "omu",
       "name": "雄武町",
       "status": "notfound",
-      "summary": "定期路線バスの町内区間は年齢を問わず町民が無料で、高齢者だけのバス助成は見つかりませんでした。",
+      "summary": "対象の定期路線バスは、町に住所がありマイナンバーカードを持つ方に町内区間を無料化。",
       "programs": [],
       "sources": [
         {
           "url": "https://www.town.oumu.hokkaido.jp/soshiki/koukyoukoutu/doro_kotsu/3809.html",
           "label": "公式案内",
           "updated": "2025-01-23",
-          "checked": "2026-10-07"
+          "checked": "2026-12-07"
         }
       ],
       "flag": "案内は2025年1月更新です。別の高齢者限定バス支援の有無は公共交通対策室（0158-84-2121）へ確認してください。"
@@ -5940,21 +5952,21 @@
           "name": "コミュニティバス運賃割引・免許自主返納者",
           "kind": "henno",
           "age_min": 60,
-          "eligibility": "60歳以上で免許証を自主返納し、運転経歴証明書を持つ方。",
+          "eligibility": "60歳以上で運転免許証を自主返納した人。",
           "benefit": "通常100円の町コミュニティバス運賃を半額50円に割引。",
           "fare": "経歴証明書を提示し50円を支払う。回数券払いは割引対象外。",
           "routes": "音更町コミュニティバス。",
-          "apply": "乗車時に運転経歴証明書を提示。証明書は帯広運転免許試験場で返納手続き後に取得。別の町申請の記載なし。",
+          "apply": "運転経歴証明書を提示。回数券払いには半額割引を適用しない。",
           "notes": [],
           "sources": [
             {
               "url": "https://www.town.otofuke.hokkaido.jp/kurashi/kotsu/sonota/rosenbusuntenwaribikiseido.html",
               "label": "免許自主返納者のコミュニティバス割引",
               "updated": "",
-              "checked": "2026-10-07"
+              "checked": "2026-12-07"
             }
           ],
-          "current": "needs_confirmation"
+          "current": "document_checked"
         }
       ],
       "sources": [
@@ -5962,10 +5974,10 @@
           "url": "https://www.town.otofuke.hokkaido.jp/kurashi/kotsu/sonota/rosenbusuntenwaribikiseido.html",
           "label": "免許自主返納者のコミュニティバス割引",
           "updated": "",
-          "checked": "2026-10-07"
+          "checked": "2026-12-07"
         }
       ],
-      "flag": "令和7年7月開始の案内。更新日の表示がなく、現在の運賃・提示書類は企画課（0155-42-2111 内線212）へ確認。"
+      "flag": "町の現行案内で50円と回数券の扱いを確認。運行の詳細は企画課（0155-42-2111 内線212）へ確認。"
     },
     {
       "slug": "shihoro",
@@ -6348,7 +6360,7 @@
           "age_min": null,
           "eligibility": "70歳以上で村に住民登録がある方。年度内に満70歳になる人を含む。",
           "benefit": "無料で乗車できるバス助成券を交付。申請枚数に制限なし。",
-          "fare": "乗車証と助成券で基本無料。",
+          "fare": "降車時に乗車証を提示し、助成券と整理券を運賃箱に入れる。",
           "routes": "十勝バス広尾線（帯広～広尾）で乗車または降車が村内の区間。",
           "apply": "本人確認書類・印鑑を持ち本人が保健センターへ乗車証申請、顔写真撮影。証は約1週間後に自宅郵送。助成券は申請書提出で即日、なくなり次第随時申請。",
           "notes": [
@@ -6359,10 +6371,10 @@
               "url": "https://www.vill.nakasatsunai.hokkaido.jp/kurashi/hukushi/minnkannbasuunntinnzyosei/",
               "label": "高齢者民間バス運賃助成事業",
               "updated": "",
-              "checked": "2026-10-07"
+              "checked": "2026-12-07"
             }
           ],
-          "current": "needs_confirmation"
+          "current": "document_checked"
         }
       ],
       "sources": [
@@ -6370,7 +6382,7 @@
           "url": "https://www.vill.nakasatsunai.hokkaido.jp/kurashi/hukushi/minnkannbasuunntinnzyosei/",
           "label": "高齢者民間バス運賃助成事業",
           "updated": "",
-          "checked": "2026-10-07"
+          "checked": "2026-12-07"
         },
         {
           "url": "https://www.vill.nakasatsunai.hokkaido.jp/info/2778/",
@@ -6379,7 +6391,7 @@
           "checked": "2026-10-07"
         }
       ],
-      "flag": "更新日表示なし、本文は令和7年6月の券変更を案内。現在使える券と申請は保健センターへ確認。"
+      "flag": "運賃改定前の水色券は回収。新しい券と申請は保健センターへ確認。"
     },
     {
       "slug": "sarabetsu",
