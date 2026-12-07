@@ -112,3 +112,9 @@
  .integrated-city .benefit-list:has(#unlisted-support){display:block!important}
  .integrated-city .benefit-list:has(#unlisted-support)>:not(#unlisted-support){display:none!important}
 }
+
+.integrated-city #watch-meals{grid-column:1/-1;min-width:0}
+.integrated-city .benefit-list>.family-entry:has(a[href="#watch-meals"]){display:block;grid-column:1/-1}
+@media(max-width:680px){
+ .integrated-city .benefit-list:has(#unlisted-support)>.family-entry:has(a[href="#watch-meals"]){display:block!important}
+}
