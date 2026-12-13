@@ -178,5 +178,57 @@
         "location": "自動運転バス"
       }
     ]
+  },
+  "ibaraki:yachiyo": {
+    "status": "approved",
+    "checked": "2026-12-13",
+    "scope": "八菜まゎ～る号の使い方",
+    "paragraphs": [
+      {
+        "text": "返納支援の利用券は八菜まゎ～る号で使えます。利用には事前登録と予約が必要で、自宅と町内の登録停留所を結びます。",
+        "sources": [
+          1,
+          2
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "八千代町「高齢者運転免許自主返納支援事業」",
+        "url": "https://www.town.ibaraki-yachiyo.lg.jp/page/page006047.html",
+        "location": "支援内容"
+      },
+      {
+        "label": "八千代町「八菜まゎ～る号について」",
+        "url": "https://www.town.ibaraki-yachiyo.lg.jp/sp/page/page004900.html",
+        "location": "利用方法・登録・予約"
+      }
+    ]
+  },
+  "ibaraki:yuki": {
+    "status": "approved",
+    "checked": "2026-12-13",
+    "scope": "巡回バスと高齢者タクシー",
+    "paragraphs": [
+      {
+        "text": "結城市の巡回バスは誰でも無料で利用でき、7路線を運行しています。高齢者タクシーは65歳以上の市民が自宅と指定目的地の間を利用する別のサービスです。",
+        "sources": [
+          1,
+          2
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "結城市「市内巡回バス運行事業」",
+        "url": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/kankyou-koutsuu/koutsuu/page003202.html",
+        "location": "運行事業"
+      },
+      {
+        "label": "結城市「高齢者タクシー」",
+        "url": "https://www.city.yuki.lg.jp/kenkou-iryou-fukushi/koureishafukushi/service/page008133.html",
+        "location": "対象者・区間"
+      }
+    ]
   }
 }
