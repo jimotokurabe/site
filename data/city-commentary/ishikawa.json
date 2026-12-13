@@ -156,5 +156,45 @@
         "location": "対象者・必要なもの"
       }
     ]
+  },
+  "ishikawa:suzu": {
+    "status": "approved",
+    "checked": "2026-12-13",
+    "scope": "返納後のタクシー利用券",
+    "paragraphs": [
+      {
+        "text": "珠洲市は、住民基本台帳に記録された70歳以上の人が、有効期限内の全ての免許を自主返納した場合、県内統一タクシー利用券2万円分を1回交付します。",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "珠洲市「運転免許証自主返納支援事業」リーフレット",
+        "url": "https://www.city.suzu.lg.jp/uploaded/attachment/3539.pdf",
+        "location": "対象者・支援内容"
+      }
+    ]
+  },
+  "ishikawa:wajima": {
+    "status": "approved",
+    "checked": "2026-12-13",
+    "scope": "返納後に選べる公共交通利用券",
+    "paragraphs": [
+      {
+        "text": "輪島市では、住民登録があり、有効期限内に全ての免許を自主返納した70歳以上の人に、バス回数券と県内タクシー券を合わせて2万円分交付します。申請は返納日から3か月以内で、券は組み合わせて選べます。",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "輪島市「高齢者運転免許証自主返納支援制度」",
+        "url": "https://www.city.wajima.ishikawa.jp/docs/2014040400049/",
+        "location": "支援対象者・支援内容"
+      }
+    ]
   }
 }

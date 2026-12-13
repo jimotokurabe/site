@@ -62,7 +62,7 @@ def summarize(soup, adopted):
     ret = adopted.get('return') or {}
     ended = {'benefit': ret.get('k') == 'end', 'support': bus.get('status') == 'ended',
              'taxi': taxi.get('k') == 'end', 'rides': False}
-    check = {'benefit': False, 'support': bus.get('status') == 'unknown', 'taxi': False, 'rides': False}
+    check = {'benefit': False, 'support': bus.get('status') == 'unknown', 'taxi': bool(taxi.get('needs_confirmation')), 'rides': False}
     result = {}
     for key, _ in ITEMS:
         node = highlights.get(key)
