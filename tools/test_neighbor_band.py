@@ -82,6 +82,12 @@ class NeighborBand(unittest.TestCase):
         self.assertIn('近くの市町村とくらべる', html)
         self.assertIn('陸続きのとなりがない', html)
 
+    def test_unresolved_taxi_is_shown_as_check(self):
+        from bs4 import BeautifulSoup
+        from neighbor_band import summarize
+        result = summarize(BeautifulSoup("<main></main>", "html.parser"), {"taxi": {"k": "notfound", "needs_confirmation": True}})
+        self.assertEqual(result["taxi"]["state"], "check")
+
     def test_difference_is_marked_with_text(self):
         html = (ROOT / 'hyogo-menkyo-henno/akashi.html').read_text(encoding='utf-8')
         self.assertIn('is-diff', html)
