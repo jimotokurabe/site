@@ -2497,5 +2497,45 @@
         "location": "3ページ おでかけハイヤー"
       }
     ]
+  },
+  "hokkaido:yubari": {
+    "status": "approved",
+    "checked": "2026-12-13",
+    "scope": "敬老乗車証",
+    "paragraphs": [
+      {
+        "text": "夕張市に住む満70歳以上の方は、敬老乗車証を使うと対象区間で乗降1回100円です。市外線デマンド交通は原則対象外ですが、富野に住む方は市内区間で利用できます。",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "敬老乗車証",
+        "url": "https://www.city.yubari.lg.jp/soshiki/11/1618.html",
+        "location": "敬老乗車証"
+      }
+    ]
+  },
+  "hokkaido:yuni": {
+    "status": "approved",
+    "checked": "2026-12-13",
+    "scope": "デマンドバス",
+    "paragraphs": [
+      {
+        "text": "由仁町のデマンドバスは、由仁駅前と三川駅前の間だけでは利用できません。利用は予約制で、予約がない便は運行しません。",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "デマンドバス",
+        "url": "https://www.town.yuni.lg.jp/newstopics/5998",
+        "location": "デマンドバス"
+      }
+    ]
   }
 }
