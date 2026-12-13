@@ -425,5 +425,125 @@
         "location": "対象と選択できる支援"
       }
     ]
+  },
+  "iwate:oshu": {
+    "status": "approved",
+    "checked": "2026-12-13",
+    "scope": "返納者割引の提示と期間",
+    "paragraphs": [
+      {
+        "text": "自主返納後に交付された運転経歴証明書を降車時に提示すると、対象の市コミュニティバスの運賃が半額になります。適用期間は証明書の交付年月日から3年間です。",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "奥州市「運転免許証を自主返納するとコミュニティバスの運賃が半額になります」",
+        "url": "https://www.city.oshu.iwate.jp/kurashi_tetsuzuki/bus/7053.html",
+        "location": "利用方法、対象交通、適用期間"
+      }
+    ]
+  },
+  "iwate:shizukuishi": {
+    "status": "approved",
+    "checked": "2026-12-13",
+    "scope": "予約の方法と締切",
+    "paragraphs": [
+      {
+        "text": "あねっこバスは電話またはLINEで予約する乗合バスで、町の案内では1便は前日まで、その他の便は1時間前までの予約が必要です。LINE登録は町民に限られます。",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "雫石町「雫石で暮らすための移動手段を知ろう」",
+        "url": "https://www.town.shizukuishi.iwate.jp/teijyu/docs/2026082600028/",
+        "location": "あねっこバスの予約"
+      }
+    ]
+  },
+  "iwate:takizawa": {
+    "status": "approved",
+    "checked": "2026-12-13",
+    "scope": "無料実証と翌年度予定",
+    "paragraphs": [
+      {
+        "text": "たきバスは2026年10月から2027年3月末まで、誰でも無料で利用できる実証運行です。市は2027年4月以降、発行から2年以内の運転経歴証明書を提示した人の運賃を大人運賃の半額とする予定を示しています。",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "滝沢市「滝沢市コミュニティバス『たきバス』について」",
+        "url": "https://www.city.takizawa.iwate.jp/kurashi/kokyo-koutsu/p20260716103200",
+        "location": "実証運行期間と予定運賃"
+      }
+    ]
+  },
+  "iwate:tanohata": {
+    "status": "approved",
+    "checked": "2026-12-13",
+    "scope": "くるもん号の返納者無料",
+    "paragraphs": [
+      {
+        "text": "村内に住所があり運転経歴証明書を持つ人は、くるもん号の利用時に証明書を運転手へ提示すると、1日1往復限り、月5回まで運賃が無料になります。",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "田野畑村「運転免許証を返納した方はくるもん号の運賃が無料になります」",
+        "url": "https://www.vill.tanohata.iwate.jp/docs/2024062500023/",
+        "location": "対象者、無料回数、利用方法"
+      }
+    ]
+  },
+  "iwate:yahaba": {
+    "status": "approved",
+    "checked": "2026-12-13",
+    "scope": "のりあい号の利用と運休日",
+    "paragraphs": [
+      {
+        "text": "予約型乗合バス「のりあい号」は、予約に応じて乗降場所間をタクシー車両で乗り合う交通です。町の案内では平日に運行し、12月29日から1月3日までは運休します。",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "矢巾町「矢巾町の公共交通」",
+        "url": "https://www.town.yahaba.iwate.jp/soshiki/kikaku/kurashi/17508400383564/",
+        "location": "のりあい号の運行方法と運休日"
+      }
+    ]
+  },
+  "iwate:otsuchi": {
+    "status": "approved",
+    "checked": "2026-12-13",
+    "scope": "障害条件つき福祉タクシー",
+    "paragraphs": [
+      {
+        "text": "町の福祉タクシー助成券は、在宅の重度障がい者を対象とする制度です。身体障害者手帳の総合等級1・2級などの条件があり、施設入所中の人や自動車税などの減免を受ける人は対象外です。",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "大槌町「大槌町福祉タクシーについて」",
+        "url": "https://www.town.otsuchi.iwate.jp/gyosei/mobile/docs/442612.html",
+        "location": "対象と対象外"
+      }
+    ]
   }
 }
