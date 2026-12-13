@@ -99,9 +99,15 @@
           "label": "滝沢市・福祉バス",
           "updated": "2026-03-26",
           "checked": "2026-10-07"
+        },
+        {
+          "url": "https://www.city.takizawa.iwate.jp/kurashi/kokyo-koutsu/p20260716103200",
+          "label": "滝沢市・たきバス",
+          "updated": "2026-10-16",
+          "checked": "2026-12-13"
         }
       ],
-      "flag": "福祉バスは誰でも乗れる一般運賃（中学生以上200円）。返納相談ドライブカフェ、交通・高齢福祉を検索したが年齢・返納条件のバス助成は未発見。令和8年度福祉バスは上半期のみ運行の表示。 未発見は制度なしという意味ではありません。現行の支援は自治体の公共交通担当・高齢福祉担当に確認してください。"
+      "flag": "たきバスは2026年10月から2027年3月末まで誰でも無料で実証運行。市は2027年4月以降、発行から2年以内の運転経歴証明書提示で大人運賃半額を予定。実施条件は市へ確認。"
     },
     {
       "slug": "shizukuishi",
@@ -512,15 +518,13 @@
           "fare": "通常運賃の半額。Zバス通常200～400円、胆沢水沢線170～500円、市営バス200～500円、衣川衣里線200～300円等。",
           "routes": "市コミュニティバスZバス、胆沢水沢線、奥州市営バス、衣川バス衣里線等。表にはタクシー名の地区交通も含まれるため路線区分を窓口確認。",
           "apply": "降車時運転経歴証明書を乗務員へ提示。証明は免許センター・警察署申請。公共交通対策室0197-34-2383。",
-          "notes": [
-            "2026-10-09の県・県警一覧の当該自治体欄で、支援内容・対象の基本条件を照合。市町の詳細本文・利用時の細則は今回未照合。"
-          ],
+          "notes": [],
           "sources": [
             {
-              "url": "https://www.city.oshu.iwate.jp/soshiki/2/1004/220.html",
+              "url": "https://www.city.oshu.iwate.jp/kurashi_tetsuzuki/bus/7053.html",
               "label": "奥州市・返納者コミュニティバス半額",
               "updated": "2026-04-01",
-              "checked": "2026-10-07"
+              "checked": "2026-12-13"
             },
             {
               "url": "https://www.pref.iwate.jp/kenkei/_res/projects/project_kenkei/_page_/003/000/926/s_081009jichitai.pdf",
@@ -529,16 +533,16 @@
               "checked": "2026-10-31"
             }
           ],
-          "current": "needs_confirmation",
-          "checked": "2026-10-31"
+          "current": "document_checked",
+          "checked": "2026-12-13"
         }
       ],
       "sources": [
         {
-          "url": "https://www.city.oshu.iwate.jp/soshiki/2/1004/220.html",
+          "url": "https://www.city.oshu.iwate.jp/kurashi_tetsuzuki/bus/7053.html",
           "label": "奥州市・返納者コミュニティバス半額",
           "updated": "2026-04-01",
-          "checked": "2026-10-07"
+          "checked": "2026-12-13"
         },
         {
           "url": "https://www.pref.iwate.jp/kenkei/_res/projects/project_kenkei/_page_/003/000/926/s_081009jichitai.pdf",
@@ -547,7 +551,7 @@
           "checked": "2026-10-31"
         }
       ],
-      "flag": "年齢条件は記載なし。居住条件は県警一覧で補足。適用路線を公共交通対策室へ確認してください。 県警一覧は更新日なし・2025年10月時点。 2026-10-09の県・県警公式一覧を再照合しました。PDFの発行・更新日は記載なし（資料の基準日は明記）。市町の詳細条件に関する既存の確認事項は残しています。"
+      "flag": "市の案内で対象交通と証明書の提示・適用期間を確認。居住条件は県警一覧を参照。"
     },
     {
       "slug": "nishiwaga",
