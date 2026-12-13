@@ -130,5 +130,131 @@
         "location": "使用できる路線"
       }
     ]
+  },
+  "kagoshima:kanoya": {
+    "status": "approved",
+    "checked": "2026-12-13",
+    "scope": "返納後の申請とカード",
+    "paragraphs": [
+      {
+        "text": "運転免許を自主返納した市内在住の65歳以上の方は、返納日から1年以内に市役所安全安心課または各総合支所で申請します。タクシー利用券とバスICカードはどちらか一方で、交付は1人1回限りです。",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "鹿屋市「高齢者運転免許自主返納者へのサービス」",
+        "url": "https://www.city.kanoya.lg.jp/bouhan/kurashi/bosai/kotsu/menkyohenno.html",
+        "location": "対象・選択・手続方法"
+      }
+    ]
+  },
+  "kagoshima:kirishima": {
+    "status": "approved",
+    "checked": "2026-12-13",
+    "scope": "いきいきチケットの受取と使い方",
+    "paragraphs": [
+      {
+        "text": "いきいきチケットは、5月以降、市役所長寿介護課や各総合支所などで随時受け取れます。バスなどに使う券はおつりが出ないように使い、不足分は現金などで支払います。",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "霧島市「霧島市いきいきチケット」",
+        "url": "https://www.city-kirishima.jp/kou-shou/kosodate/koresha/koreshashien/ikiki-ticket.html",
+        "location": "交付日・利用について"
+      }
+    ]
+  },
+  "kagoshima:minamiosumi": {
+    "status": "approved",
+    "checked": "2026-12-13",
+    "scope": "バス路線の変更",
+    "paragraphs": [
+      {
+        "text": "町の案内によると、2026年10月1日から根占〜佐多間の路線バスは廃止され、町コミュニティバスが代替交通を運行します。運行時刻や運賃は町の案内を確認してください。",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "南大隅町「バス時刻表」",
+        "url": "https://www.town.minamiosumi.lg.jp/kikaku/kurashi/kotsu/201810bus.html",
+        "location": "令和8年10月1日改正"
+      }
+    ]
+  },
+  "kagoshima:nakatane": {
+    "status": "approved",
+    "checked": "2026-12-13",
+    "scope": "コミュニティバスと乗合タクシー",
+    "paragraphs": [
+      {
+        "text": "町のコミュニティバスは無料で運行しています。予約型乗合タクシーも無料で、指定地域の町民が利用でき、曜日や時間が決まっています。",
+        "sources": [
+          1,
+          2
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "中種子町「中種子町コミュニティバス」",
+        "url": "https://town.nakatane.kagoshima.jp/kikaku/kurashi/kotsu/community-bus.html",
+        "location": "無料運行・運賃"
+      },
+      {
+        "label": "中種子町「中種子町予約型乗合タクシー」",
+        "url": "https://town.nakatane.kagoshima.jp/kikaku/kurashi/kotsu/noriai-taxi.html",
+        "location": "利用対象・料金・運行日"
+      }
+    ]
+  },
+  "kagoshima:nishinoomote": {
+    "status": "approved",
+    "checked": "2026-12-13",
+    "scope": "おでかけ券の受取",
+    "paragraphs": [
+      {
+        "text": "高齢者おでかけ券は温泉入浴料とタクシー運賃に使えます。令和8年度の交付場所は市役所1階の高齢者支援課で、交付期間と券の有効期限は令和9年3月31日までです。",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "西之表市「高齢者おでかけ券交付事業」",
+        "url": "https://www.city.nishinoomote.lg.jp/admin/soshiki/koureisyasien/koureisyashien/koureisha/8708.html",
+        "location": "利用先・交付場所・期間"
+      }
+    ]
+  },
+  "kagoshima:osaki": {
+    "status": "approved",
+    "checked": "2026-12-13",
+    "scope": "おでかけタクシーの申請",
+    "paragraphs": [
+      {
+        "text": "おでかけタクシー利用助成は、対象者または代理の方が必要書類を持って保健福祉課で申請できます。電子申請もでき、その場合は証明書の画像を添付し、利用券などは後日郵送されます。",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "大崎町「大崎町おでかけタクシー利用助成事業」",
+        "url": "https://www.town.kagoshima-osaki.lg.jp/hf_kaigohoken/odekaketaxi.html",
+        "location": "申請方法・電子申請"
+      }
+    ]
   }
 }
