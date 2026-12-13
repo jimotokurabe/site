@@ -84,5 +84,65 @@
         "location": "利用券の利用方法"
       }
     ]
+  },
+  "kagawa:naoshima": {
+    "status": "approved",
+    "checked": "2026-12-13",
+    "scope": "無料バス券の支給窓口",
+    "paragraphs": [
+      {
+        "text": "75歳以上の人が通院などで町内バスを利用するための無料バス券は、役場・総合福祉センター・ふれあい診療所で支給されています。券の枚数や期限は町へ確認してください。",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "直島町「高齢者に関する事業等」",
+        "url": "https://www.town.naoshima.lg.jp/oshirase/care/koreisya.html",
+        "location": "老人無料バス券"
+      }
+    ]
+  },
+  "kagawa:sakaide": {
+    "status": "approved",
+    "checked": "2026-12-13",
+    "scope": "返納後のプリペイドの使い道",
+    "paragraphs": [
+      {
+        "text": "高齢者免許返納プリペイドは、市内のデマンド型乗合タクシーと市が挙げる琴参バスの6路線で利用できます。2回目以降の受け取りは、市危機管理課のほか居住地の各出張所でも受け付けています。",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "坂出市「高齢者運転免許証自主返納支援事業」",
+        "url": "https://www.city.sakaide.lg.jp/soshiki/kikikanrika/menkyohenno.html",
+        "location": "支援内容"
+      }
+    ]
+  },
+  "kagawa:tonosho": {
+    "status": "approved",
+    "checked": "2026-12-13",
+    "scope": "豊島の返納者が選べる組合せ",
+    "paragraphs": [
+      {
+        "text": "町の要綱では、豊島以外に住所がある対象者にはバス・タクシー共通回数券7冊とIruCaカードを交付します。豊島に住所がある対象者は、航路回数券を含むものなど4種類の組合せから選べます。",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "土庄町「運転免許証自主返納支援事業実施要綱」",
+        "url": "https://www.town.tonosho.kagawa.jp/section/reiki_int/reiki_honbun/o116RG00001110.html",
+        "location": "別表"
+      }
+    ]
   }
 }
