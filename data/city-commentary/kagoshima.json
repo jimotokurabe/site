@@ -256,5 +256,171 @@
         "location": "申請方法・電子申請"
       }
     ]
+  },
+  "kagoshima:satsuma": {
+    "status": "approved",
+    "checked": "2026-12-13",
+    "scope": "乗合タクシーの予約",
+    "paragraphs": [
+      {
+        "text": "町の乗合タクシーを利用するときは、運行会社へ前日までに電話で予約します。月曜日に利用する場合は金曜日までに予約し、運行エリアと便、目的地を伝えます。",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "さつま町「乗合タクシー」",
+        "url": "https://www.satsuma-net.jp/soshiki/yakuba/1003/3/kotsu_access/1354.html",
+        "location": "予約の方法及び注意事項"
+      }
+    ]
+  },
+  "kagoshima:setouchi": {
+    "status": "approved",
+    "checked": "2026-12-13",
+    "scope": "無料乗車・乗船資格者証の申請",
+    "paragraphs": [
+      {
+        "text": "満80歳になってから、保健福祉課介護福祉係で無料乗車・乗船資格者証を申請できます。本人確認書類と半年以内に撮影した顔写真が必要で、代理申請の場合は代理人の本人確認書類も必要です。",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "瀬戸内町「高齢者無料乗車・乗船資格者証」",
+        "url": "https://www.town.setouchi.lg.jp/fukushi/koureisyamuryoujousya.html",
+        "location": "申請場所・必要書類・留意事項"
+      }
+    ]
+  },
+  "kagoshima:shibushi": {
+    "status": "approved",
+    "checked": "2026-12-13",
+    "scope": "返納支援の申請",
+    "paragraphs": [
+      {
+        "text": "市の返納支援は、有効期限内のすべての免許を自主返納した日から1年以内に申請します。申請には取消通知書、本人名義の通帳（写し可）、印鑑が必要です。",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "志布志市「高齢者運転免許証自主返納支援事業」",
+        "url": "https://www.city.shibushi.lg.jp/soshiki/2/1949.html",
+        "location": "対象者・申請手続き・申請期限"
+      }
+    ]
+  },
+  "kagoshima:tatsugo": {
+    "status": "approved",
+    "checked": "2026-12-13",
+    "scope": "無料バスの申請",
+    "paragraphs": [
+      {
+        "text": "町の無料バス補助は保健福祉課で申請し、本人確認書類・写真・印鑑を用意します。写真がない場合は役場で撮影でき、65〜69歳で免許を自主返納した人は運転経歴証明書か自主返納カードも必要です。",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "龍郷町「高齢者無料バス補助事業について」",
+        "url": "https://www.town.tatsugo.lg.jp/hokenfukushi/kurashi/kenko/muryo-bus.html",
+        "location": "申請方法"
+      }
+    ]
+  },
+  "kagoshima:toshima": {
+    "status": "approved",
+    "checked": "2026-12-13",
+    "scope": "高齢者特別乗船券の対象",
+    "paragraphs": [
+      {
+        "text": "村営定期船を利用できる高齢者特別乗船券は、村に1年以上居住し住民登録がある70歳以上の人が対象です。公的機関等から費用弁償を受けて乗船する人は除かれます。",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "十島村「高齢者福祉」",
+        "url": "https://www.tokara.jp/health/kourei/",
+        "location": "高齢者特別乗船券の目的・対象者"
+      }
+    ]
+  },
+  "kagoshima:wadomari": {
+    "status": "approved",
+    "checked": "2026-12-13",
+    "scope": "敬老バスとデマンドバス",
+    "paragraphs": [
+      {
+        "text": "敬老バス乗車資格者証の発行には、2.5cm四方の証明写真が1枚必要です。デマンドバスは午後に運行し、予約は3日前から乗車1時間前まで受け付けています。",
+        "sources": [
+          1,
+          2
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "和泊町「高齢者福祉事業」",
+        "url": "https://www.town.wadomari.lg.jp/hukusi/kurashi/kenko/fukushi/koresha/fukushi.html",
+        "location": "敬老バス支援事業"
+      },
+      {
+        "label": "沖永良部バス企業団「デマンド交通」",
+        "url": "https://okinoerabubus.org/demand/",
+        "location": "運行内容・予約"
+      }
+    ]
+  },
+  "kagoshima:yamato": {
+    "status": "approved",
+    "checked": "2026-12-13",
+    "scope": "きびきび号の利用",
+    "paragraphs": [
+      {
+        "text": "集落巡回バス「きびきび号」は月・水・金曜日に運行し、国直から今里まで午前と午後に1往復ずつ走ります。乗車するときは手を上げて運転手に合図します。",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "大和村「集落巡回バス きびきび号」",
+        "url": "https://www.vill.yamato.lg.jp/kikaku/kurashi/yamatobasu/kibikibigo.html",
+        "location": "利用案内・運行日"
+      }
+    ]
+  },
+  "kagoshima:yusui": {
+    "status": "approved",
+    "checked": "2026-12-13",
+    "scope": "タクシー利用券の使い方",
+    "paragraphs": [
+      {
+        "text": "町のタクシー利用券は町内の移動に限り、1回の乗車で1枚使えます。有効期限は年度末の3月31日で、利用目的に制限はありません。",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "湧水町「タクシー利用券による助成制度」",
+        "url": "https://www.town.yusui.kagoshima.jp/site/kanko/5944.html",
+        "location": "利用可能区間・注意事項・Q&A"
+      }
+    ]
   }
 }
