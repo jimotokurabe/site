@@ -24,5 +24,125 @@
         "location": "2026年4月6日現在の運行概要。便別の経由地、停留所地図の探し方、運行日、運賃"
       }
     ]
+  },
+  "kanagawa:hakone": {
+    "status": "approved",
+    "checked": "2026-12-14",
+    "scope": "高齢者バス回数券の購入手続",
+    "paragraphs": [
+      {
+        "text": "箱根町のバス回数券助成を利用するには、購入前に町へ確認カードの発行を依頼します。カードを販売窓口に提示し、申込書に記入して割引価格の回数券を購入します。",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "箱根町「高齢者バス回数券等購入費助成制度」",
+        "url": "https://www.town.hakone.kanagawa.jp/www/contents/1100000001750/index.html",
+        "location": "令和4年4月以降の購入方法"
+      }
+    ]
+  },
+  "kanagawa:manazuru": {
+    "status": "approved",
+    "checked": "2026-12-14",
+    "scope": "免許返納支援の利用先と申請",
+    "paragraphs": [
+      {
+        "text": "真鶴町の返納支援の割引チケットは、町コミュニティバスや真鶴駅からケープ真鶴線のほか、町が指定するタクシーでも使えます。申請には取消通知書か運転経歴証明書の写しと認め印を持参します。",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "真鶴町「運転免許証自主返納支援事業について」",
+        "url": "https://www.town.manazuru.kanagawa.jp/juyo/4342.html",
+        "location": "助成内容・申請方法"
+      }
+    ]
+  },
+  "kanagawa:nakai": {
+    "status": "approved",
+    "checked": "2026-12-14",
+    "scope": "免許返納支援の申請",
+    "paragraphs": [
+      {
+        "text": "中井町の返納支援は、申請書と取消通知書の写しか運転経歴証明書を町役場企画課に提出します。申請書は町のページからダウンロードでき、企画課や井ノ口公民館にもあります。",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "中井町「中井町運転免許自主返納支援事業」",
+        "url": "https://www.town.nakai.kanagawa.jp/mokutekibetsudesagasu/korei_kaigo/1541.html",
+        "location": "申請に必要なもの・手続きの流れ"
+      }
+    ]
+  },
+  "kanagawa:oiso": {
+    "status": "approved",
+    "checked": "2026-12-14",
+    "scope": "介護タクシー利用助成",
+    "paragraphs": [
+      {
+        "text": "大磯町の介護タクシー助成は、要介護1〜5の認定に加え、常時車椅子等を必要とし公共交通や家族等の送迎で移動が困難な人が対象です。申請書には常時車椅子等を利用していることがわかる書類を添え、福祉課へ郵送することもできます。",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "大磯町「介護タクシー利用助成」",
+        "url": "https://www.town.oiso.kanagawa.jp/soshiki/chomin/hukushi/tanto/koureifukushi/koureisyasien/taxi_jyosei.html",
+        "location": "対象者・申請方法"
+      }
+    ]
+  },
+  "kanagawa:yugawara": {
+    "status": "approved",
+    "checked": "2026-12-14",
+    "scope": "ゆたぽん号の予約",
+    "paragraphs": [
+      {
+        "text": "湯河原町のゆたぽん号は、利用当日の朝6時から運行時間の1時間前までに電話で予約します。運転経歴証明書による運賃で利用するときは、証明書を運転手に提示します。",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "湯河原町「予約型乗合い交通 ゆたぽん号」",
+        "url": "https://www.town.yugawara.kanagawa.jp/soshiki/17/2015.html",
+        "location": "乗車運賃・利用の方法"
+      }
+    ]
+  },
+  "kanagawa:miura": {
+    "status": "approved",
+    "checked": "2026-12-14",
+    "scope": "福祉有償運送",
+    "paragraphs": [
+      {
+        "text": "三浦市の福祉有償運送は、移動が困難で単独では公共交通機関を利用できない人などが対象です。利用には実施団体への会員登録が必要で、料金や利用日時は団体ごとに異なります。",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "三浦市「福祉有償運送」",
+        "url": "https://www.city.miura.kanagawa.jp/material/files/group/34/20260401_08_P27.pdf",
+        "location": "利用対象者・利用方法"
+      }
+    ]
   }
 }
