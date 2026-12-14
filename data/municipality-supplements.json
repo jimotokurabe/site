@@ -20113,6 +20113,10 @@
         {
           "url": "https://www.town.kumamoto-misato.lg.jp/soshiki/utsukushisatosose/1/21/1/3474.html",
           "fetch_status": 200
+        },
+        {
+          "url": "https://www.town.kumamoto-misato.lg.jp/soshiki/utsukushisatosose/1/21/1/4007.html",
+          "fetch_status": 200
         }
       ],
       "updates": [
@@ -20137,15 +20141,15 @@
         {
           "topic": "乗合交通",
           "field": "booking",
-          "value": "配車予約は専用アプリで24時間受付、または電話（月〜金8時30分〜16時30分）。",
-          "source": "https://www.town.kumamoto-misato.lg.jp/soshiki/utsukushisatosose/1/21/1/3474.html",
-          "evidence": "「専用アプリ（24時間受付）」「コールセンターへ電話予約（月-金、8：30～16：30）」",
+          "value": "のりあいみさとは電話予約制。乗車予定日の7日前から運行便の開始2時間前まで受け付ける。",
+          "source": "https://www.town.kumamoto-misato.lg.jp/soshiki/utsukushisatosose/1/21/1/4007.html",
+          "evidence": "「電話でのご予約」「乗車予定日の7日前から運行便の運行開始2時間前まで」",
           "reviewed": true,
           "safety_accepted": true
         }
       ],
       "unresolved": [
-        "返納支援の必要書類/申請期限は詳細未確認。乗合交通の利用区域・運行日は未確認。"
+        "返納支援の受付担当と専用回数券の新交通での使用は町に確認。案内は2024年更新。"
       ]
     },
     "gunma:takasaki": {
@@ -38947,11 +38951,11 @@
     },
     "kumamoto:minamiaso": {
       "key": "kumamoto:minamiaso",
-      "status": "complete",
-      "checked": "2026-10-05",
+      "status": "partial",
+      "checked": "2026-12-14",
       "sources": [
         {
-          "url": "https://www.vill.minamiaso.lg.jp/kiji0032575/index.html",
+          "url": "https://www.vill.minamiaso.lg.jp/kiji0034880/index.html",
           "fetch_status": 200
         }
       ],
@@ -38959,33 +38963,15 @@
         {
           "topic": "mobility",
           "field": "eligibility",
-          "value": "村民対象で、事前利用登録が必要。自宅から指定乗降場所まで乗合運行。",
-          "source": "https://www.vill.minamiaso.lg.jp/kiji0032575/index.html",
-          "evidence": "「村民の方を対象」「ご自宅から希望する指定乗降場所」「事前に利用登録が必要」",
-          "reviewed": true,
-          "safety_accepted": true
-        },
-        {
-          "topic": "mobility",
-          "field": "operating_days",
-          "value": "平日のみ運行。土日祝・12/29～1/3休。8便は8:30～17:30の各1時間枠。運行開始30分前まで予約、第1便は前運休日の17時まで。",
-          "source": "https://www.vill.minamiaso.lg.jp/kiji0032575/index.html",
-          "evidence": "「平日のみ運行」「土日祝日・12月29日から1月3日運休」「第1便8時30分」「第8便16時30分」「30分前まで」「第1便…前日…午後5時」",
-          "reviewed": true,
-          "safety_accepted": true
-        },
-        {
-          "topic": "mobility",
-          "field": "fare",
-          "value": "自宅～指定乗降場所（役場除く）400円（小学生200円）、自宅～役場200円（小学生100円）。未就学児無料（保護者同伴）。",
-          "source": "https://www.vill.minamiaso.lg.jp/kiji0032575/index.html",
-          "evidence": "「400円（小学生200円）」「役場…200円（小学生100円）」「未就学児…無料（保護者同伴）」",
+          "value": "みなモビは平日は事前登録した村民が利用でき、土日祝日は登録後どなたでも利用できる。",
+          "source": "https://www.vill.minamiaso.lg.jp/kiji0034880/index.html",
+          "evidence": "平日運行は南阿蘇村民の方（事前登録制）、土日祝日運行はどなたでも利用可能（登録完了後）。",
           "reviewed": true,
           "safety_accepted": true
         }
       ],
       "unresolved": [
-        "案内は令和5年改定のため、現行運行条件に変更がないか最新リーフレット要確認。"
+        "2026年9月開始の新サービスの運賃等は村のガイドで確認。旧料金と旧予約条件は現行として使わない。"
       ]
     },
     "nagasaki:saza": {
