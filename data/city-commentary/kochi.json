@@ -450,5 +450,65 @@
         "location": "1ページ・対象者、受付締切時間、利用方法"
       }
     ]
+  },
+  "kochi:tsuno": {
+    "status": "approved",
+    "checked": "2026-12-14",
+    "scope": "つのバスの乗継",
+    "paragraphs": [
+      {
+        "text": "つのバスから高知高陵交通へ乗り換えると、津野町の東地区と西地区の間や須崎市・梼原方面へ移動できます。",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "津野町「津野町の公共交通」",
+        "url": "https://town.kochi-tsuno.lg.jp/section/post_13716",
+        "location": "高知高陵交通"
+      }
+    ]
+  },
+  "kochi:yasuda": {
+    "status": "approved",
+    "checked": "2026-12-14",
+    "scope": "やすら号の予約",
+    "paragraphs": [
+      {
+        "text": "やすら号は定期路線なら予約不要ですが、デマンド区域運行の予約は対象地区に住む人に限られます。",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "安田町「コミュニティバスやすら号」",
+        "url": "https://www.town.yasuda.kochi.jp/life/dtl.php?hdnKey=1576",
+        "location": "運行のかたち"
+      }
+    ]
+  },
+  "kochi:yusuhara": {
+    "status": "approved",
+    "checked": "2026-12-14",
+    "scope": "公共交通ガイド",
+    "paragraphs": [
+      {
+        "text": "町の公共交通ガイドには、町内バスとコミュニティバスの路線図・時刻表が掲載されています。",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "梼原町「公共交通ガイド」",
+        "url": "https://www.town.yusuhara.lg.jp/life/detail.php?hdnKey=698",
+        "location": "最新の情報をまとめた公共交通ガイド"
+      }
+    ]
   }
 }
