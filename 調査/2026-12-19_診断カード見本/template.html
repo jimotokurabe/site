@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>【非公開の見本】あなたが受けられる支援の診断 ｜ じもとくらべ</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f6f1e4;color:#163f34;font-family:"BIZ UDPGothic","Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif;line-height:1.7}
+.wrap{max-width:760px;margin:0 auto;padding:20px 16px 40px}
+.draft{font-size:.75rem;color:#746344;background:#f7eedc;border:1px solid #e7ddc4;border-radius:8px;padding:6px 10px;margin:0 0 14px}
+h1{font-size:1.35rem;line-height:1.5;margin:0 0 6px}
+.lead{font-size:.88rem;color:#506355;margin:0 0 16px}
+.inputs{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:18px}
+.inputs label{display:block;font-size:.78rem;color:#647356}
+.inputs select{display:block;width:100%;min-height:48px;margin-top:3px;font:inherit;font-size:.95rem;color:#163f34;background:#fffefb;border:1px solid #a9b8a4;border-radius:8px;padding:6px 8px}
+select:focus-visible{outline:3px solid #286548;outline-offset:2px}
+.card{background:#fffefb;border:1px solid #cbd5c2;border-radius:16px;padding:20px 18px;box-shadow:0 8px 30px #183a3414}
+.card h2{font-size:1.1rem;margin:0 0 4px;line-height:1.5}
+.count{font-size:1.5rem;color:#286548;font-weight:700}
+.sub{font-size:.8rem;color:#647356;margin:0 0 12px}
+.row{border-top:1px solid #d6dfce;padding:12px 0}
+.row h3{font-size:1rem;margin:0 0 6px;line-height:1.5}
+.tag{display:inline-block;font-size:.72rem;border-radius:99px;padding:1px 9px;margin-left:6px;vertical-align:middle;background:#fbf0e4;color:#7a5a1e;border:1px solid #e2d2ba;font-weight:400}
+dl{margin:0;font-size:.86rem}
+dt{float:left;clear:left;width:3.2em;color:#647356}
+dd{margin:0 0 3px 3.4em}
+.meta{font-size:.76rem;color:#665e4c;margin-top:4px}
+.meta a{color:#286548}
+.empty{padding:14px;background:#f7eedc;border-radius:10px;font-size:.88rem}
+.extra{margin-top:10px;padding:12px;background:#eef3e8;border-radius:10px;font-size:.84rem}
+.extra b{display:block;margin-bottom:2px}
+.diff{margin-top:14px;padding:12px 14px;background:#edf4f1;border-left:3px solid #7daca1;border-radius:0 10px 10px 0;font-size:.85rem}
+.share{margin-top:14px;padding:12px 14px;background:#f7eedc;border:1px solid #e7ddc4;border-radius:10px}
+.share p{margin:0 0 8px;font-size:1rem;font-weight:700}
+button{font:inherit;font-size:.85rem;min-height:44px;border:1px solid #286548;background:#286548;color:#fff;border-radius:8px;padding:6px 14px;cursor:pointer}
+.note{font-size:.74rem;color:#665e4c;margin-top:14px}
+@media(max-width:560px){.inputs{grid-template-columns:1fr}.wrap{padding:14px 12px 32px}.card{padding:16px 14px}}
+</style></head><body><div class="wrap">
+<p class="draft">非公開の見本（2026年12月19日）。公開サイトには出ていません。</p>
+<h1>あなたが受けられる支援の診断</h1>
+<p class="lead">3つ選ぶと、公式ページで確かめた制度から、当てはまるものを出します。</p>
+<div class="inputs">
+<label>自治体<select id="city"><option value="kasugai">春日井市（愛知県）</option><option value="komaki">小牧市（愛知県）</option></select></label>
+<label>年代<select id="age"><option value="60">65歳未満</option><option value="67">65〜69歳</option><option value="72">70〜74歳</option><option value="80" selected>75歳以上</option></select></label>
+<label>状況<select id="st"><option value="done" selected>返納済み</option><option value="plan">返納予定</option><option value="worry">運転に不安（返納は未定）</option></select></label>
+</div>
+<section class="card" aria-live="polite" id="card"></section>
+<p class="note">制度名・条件・内容は、公式ページを確かめて記録した本文のままです。金額の計算や、受けられるかどうかの最終判断はしていません。申し込む前に、出典の公式ページで確かめてください。</p>
+</div>
+<script>
+const D=/*DATA*/;
+const ids=['city','age','st'];
+const $=i=>document.getElementById(i);
+function esc(s){return String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
+function pick(c,age,st){
+  const out=[];
+  for(const r of D[c].rows){
+    if(r.min&&age<r.min)continue;
+    if(r.max&&age>r.max)continue;
+    let tag=r.confirm?'条件の一部は要確認':'';
+    if(r.henno){
+      if(st==='worry')continue;
+      if(st==='plan')tag='返納すると対象';
+    }
+    out.push({r,tag});
+  }
+  return out;
+}
+function render(){
+  const c=$('city').value,age=+$('age').value,st=$('st').value;
+  const other=c==='kasugai'?'komaki':'kasugai';
+  const rows=pick(c,age,st);
+  const n=rows.length, name=D[c].name;
+  let h=`<h2>${esc(name)}で、この条件で受けられる支援 <span class="count">${n}件</span></h2><p class="sub">${$('age').selectedOptions[0].text}・${$('st').selectedOptions[0].text}</p>`;
+  if(!n)h+=`<div class="empty">この条件で当てはまる制度は、記録の中にありませんでした。</div>`;
+  for(const {r,tag} of rows){
+    h+=`<div class="row"><h3>${esc(r.name)}${tag?`<span class="tag">${tag}</span>`:''}</h3><dl><dt>条件</dt><dd>${esc(r.cond)}</dd><dt>内容</dt><dd>${esc(r.body)}</dd></dl><div class="meta">出典：<a href="${esc(r.url)}">${esc(r.src)}</a>／確認日 ${esc(r.checked)}</div></div>`;
+  }
+  for(const e of D[c].extra){
+    h+=`<div class="extra"><b>ほかの条件で対象になる制度（この3つの入力では判定できません）</b>${esc(e.name)}：${esc(e.cond)}<div class="meta">出典：<a href="${esc(e.url)}">${esc(e.src)}</a>／確認日 ${esc(e.checked)}</div></div>`;
+  }
+  const all=k=>D[k].rows.concat(D[k].extra).map(x=>x.name);const A=all(c),B=all(other);
+  const onlyB=B.filter(x=>!A.includes(x)),onlyA=A.filter(x=>!B.includes(x));
+  const L=a=>a.length?a.join('、'):'なし';
+  h+=`<div class="diff">${esc(name)}の記録は${A.length}件、${esc(D[other].name)}は${B.length}件。${esc(D[other].name)}だけにある制度：${esc(L(onlyB))}。${esc(name)}だけにある制度：${esc(onlyA.length>2?onlyA.slice(0,2).join('、')+'ほか'+onlyA.length+'件':L(onlyA))}。</div>`;
+  const share=`${name}で受けられる支援は${n}件でした`;
+  h+=`<div class="share"><p id="sharetext">${esc(share)}</p><button id="copy">この1行をコピー</button></div>`;
+  $('card').innerHTML=h;
+  $('copy').onclick=()=>navigator.clipboard&&navigator.clipboard.writeText(share);
+}
+ids.forEach(i=>$(i).addEventListener('change',render));
+const q=new URLSearchParams(location.search);ids.forEach(i=>{if(q.get(i))$(i).value=q.get(i)});
+render();
+</script></body></html>
