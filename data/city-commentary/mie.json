@@ -44,5 +44,65 @@
         "location": "路線ごとの運行日・予約期限。"
       }
     ]
+  },
+  "mie:asahi": {
+    "status": "approved",
+    "checked": "2026-12-20",
+    "scope": "対象者・助成内容・使用可能枚数・申請受付",
+    "paragraphs": [
+      {
+        "text": "満75歳以上の人向けのタクシー助成は、登録決定の翌月から年度末まで月4枚、1枚500円の券を交付します。1回の乗車に使えるのは2枚までで、障害者向けの対象となる別の助成を受けている人は対象外です。窓口またはオンラインで申請できます。",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "朝日町「朝日町高齢者タクシー利用助成事業」",
+        "url": "https://www2.town.asahi.mie.jp/www/contents/1650865359464/index.html",
+        "location": "対象者・助成内容・使用可能枚数・申請受付"
+      }
+    ]
+  },
+  "mie:inabe": {
+    "status": "approved",
+    "checked": "2026-12-20",
+    "scope": "福祉バスご利用案内・運休日",
+    "paragraphs": [
+      {
+        "text": "福祉バスは市内外を問わず誰でも無料で利用できます。全路線は土日、祝日、12月29日から1月3日まで運休です。積雪や暴風警報などでも運休するため、出かける前に市の運行情報を確認してください。",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "いなべ市「いなべ市福祉バス」",
+        "url": "https://www.city.inabe.mie.jp/kurashi/kotsu/kotsu/1000821.html",
+        "location": "福祉バスご利用案内・運休日"
+      }
+    ]
+  },
+  "mie:kiho": {
+    "status": "approved",
+    "checked": "2026-12-20",
+    "scope": "料金について",
+    "paragraphs": [
+      {
+        "text": "町民バスは全域一律100円で、指定の乗継停留所では最初のバスで乗継券を受け取ると追加料金なしで3路線を乗り継げます。小学生未満や障がい者手帳を持つ人とその介護者は料金が免除されます。",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "紀宝町「町民バスの運行について」",
+        "url": "https://www.town.kiho.lg.jp/life/handbook/convenience/bus/schedule/",
+        "location": "料金について"
+      }
+    ]
   }
 }
