@@ -666,6 +666,9 @@ def improve_kobe_editorial_content(soup):
             if 'ICOCA' in paragraph.get_text(' ', strip=True):
                 paragraph.decompose()
 
+DIAGNOSIS_ENTRY = {('aichi', 'kasugai'), ('aichi', 'komaki')}
+
+
 def build_all(root:Path,out:Path,draft:bool=False)->dict:
     from seo_content import make_city_content, apply_city_search_entry
     from warm_city import apply_warm_city
@@ -758,6 +761,9 @@ button,.city-switch a,.crumb a,footer a{min-height:48px}.sources a,.facts a,.rec
         layout_box=soup.select_one('main > .layout')
         assert layout_box is not None,f'No place for the neighbor band: {pid}:{slug}'
         layout_box.insert_before(Comment(PLACEHOLDER[4:-3]))
+        if (pid, slug) in DIAGNOSIS_ENTRY:
+            entry = BeautifulSoup('<p class="shindan-entry" style="margin:12px 0"><a href="../shindan/kasugai-komaki.html?city=' + slug + '">' + c['n'] + 'で受けられる支援を、年代と状況で診断する（公開テスト）</a></p>', 'html.parser')
+            layout_box.insert_before(entry)
         if any(item.get('legacy_page') for item in a['mobility']):
             alias = soup.new_tag('span', id='return-h', attrs={'class': 'legacy-anchor'})
             soup.select_one('#benefit').insert(0, alias)

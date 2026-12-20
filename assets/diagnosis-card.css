@@ -1,0 +1,41 @@
+/* 春日井市・小牧市の支援診断。配色は市町村ページ・お出かけ計画の象牙色と深緑にそろえる。 */
+:root:has(body.diagnosis-page){font-size:17px;color-scheme:light}
+html.large:has(body.diagnosis-page){font-size:21px}
+body.diagnosis-page{--ground:#faf8f1;--surface:#fffefb;--ink:#163f34;--muted:#536558;--line:#cbd6c7;--accent:#285b40;--accent-ink:#fffefb;
+  --font-body:"Hiragino Sans","Yu Gothic",Meiryo,sans-serif;--font-head:var(--font-body);
+  padding-inline:clamp(14px,3vw,30px);background:var(--ground);color:var(--ink);font-family:var(--font-body);line-height:1.75}
+.diagnosis-page .wrap{max-width:760px}
+.diagnosis-page .brand,.diagnosis-page .brand span{color:var(--accent)}
+.diagnosis-page .crumbs{margin-block:1rem;font-size:.8rem;color:var(--muted)}
+.diagnosis-page main a{color:var(--accent);overflow-wrap:anywhere}
+.diagnosis-page main :focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.dg-test{display:inline-block;margin:0 0 .6rem;padding:.15rem .7rem;font-size:.78rem;color:#7a5a1e;background:#fbf0e4;border:1px solid #e2d2ba;border-radius:99px}
+.dg-hero h1{margin:0 0 .5rem;font-size:1.5rem;line-height:1.5;color:var(--accent)}
+.dg-hero p{margin:0 0 1rem}
+.dg-inputs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.7rem;margin-bottom:1.2rem}
+.dg-inputs label{display:block;font-size:.8rem;color:var(--muted)}
+.dg-inputs select{display:block;width:100%;min-height:48px;margin-top:3px;font:inherit;font-size:.95rem;color:var(--ink);background:var(--surface);border:1px solid #a9b8a4;border-radius:8px;padding:6px 8px}
+.dg-card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:1.2rem 1.1rem;box-shadow:0 8px 30px #183a3414;min-width:0}
+.dg-card h2{margin:0 0 .2rem;font-size:1.1rem;line-height:1.5}
+.dg-count{font-size:1.5rem;font-weight:700;color:var(--accent)}
+.dg-sub{margin:0 0 .8rem;font-size:.82rem;color:var(--muted)}
+.dg-row{border-top:1px solid #d6dfce;padding:.8rem 0}
+.dg-row h3{margin:0 0 .4rem;font-size:1rem;line-height:1.5}
+.dg-tag{display:inline-block;margin-left:.4rem;padding:0 .6rem;font-size:.72rem;font-weight:400;color:#7a5a1e;background:#fbf0e4;border:1px solid #e2d2ba;border-radius:99px;vertical-align:middle}
+.dg-card dl{margin:0;font-size:.88rem}
+.dg-card dt{float:left;clear:left;width:3.2em;color:var(--muted)}
+.dg-card dd{margin:0 0 .2rem 3.4em}
+.dg-meta{margin:.3rem 0 0;font-size:.78rem;color:#665e4c}
+.dg-empty{padding:.9rem;background:#f7eedc;border-radius:10px;font-size:.88rem}
+.dg-extra{margin-top:.8rem;padding:.8rem;background:#eef3e8;border-radius:10px;font-size:.86rem}
+.dg-extra strong{display:block;margin-bottom:.2rem}
+.dg-diff{margin:1rem 0 0;padding:.8rem .9rem;background:#edf4f1;border-left:3px solid #7daca1;border-radius:0 10px 10px 0;font-size:.86rem}
+.dg-share{margin-top:1rem;padding:.8rem .9rem;background:#f7eedc;border:1px solid #e7ddc4;border-radius:10px}
+.dg-share p{margin:0 0 .5rem;font-weight:700}
+.dg-share button{font:inherit;font-size:.86rem;min-height:44px;padding:.3rem 1rem;color:#fff;background:var(--accent);border:1px solid var(--accent);border-radius:8px;cursor:pointer}
+#dg-copied{margin-left:.7rem;font-size:.82rem;color:var(--accent)}
+.dg-note{font-size:.78rem;color:#665e4c}
+.dg-static{margin-top:1rem}
+.dg-static div{margin:.8rem 0;padding:.6rem;border:1px solid var(--line);border-radius:8px}
+@media(max-width:560px){.dg-inputs{grid-template-columns:1fr}.dg-card{padding:1rem .9rem}}
+@media print{.diagnosis-page .topbar,.diagnosis-page .mast,.diagnosis-page footer{display:none}}

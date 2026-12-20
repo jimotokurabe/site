@@ -31,7 +31,7 @@ for slug, pref in (('kasugai','aichi'),('komaki','aichi')):
 t = json.load(open(root/'data/aichi-taxi.json'))['cities']['komaki']
 cities['komaki']['extra'].append(dict(name=t['name'], cond=t['age'], body=t['what'], src=t['src'], url=t['url'], checked=t['checked']))
 cities['komaki']['name']='小牧市'
-html = (out/'template.html').read_text()
+html = (out/'template.html.txt').read_text()
 html = html.replace('/*DATA*/', json.dumps(cities, ensure_ascii=False))
-(out/'index.html').write_text(html)
+(out/'index.html.txt').write_text(html)
 print({k:(len(v['rows']),len(v['extra'])) for k,v in cities.items()})
