@@ -2830,6 +2830,8 @@ def main():
     }
     from outing_plan import outing_plan_page
     pages['outing-plan.html'] = outing_plan_page(shell, a.draft)
+    from diagnosis_card import diagnosis_page, PATH as DIAGNOSIS_PATH
+    pages[DIAGNOSIS_PATH] = diagnosis_page(shell, ROOT, a.draft)
     from transport_cost import transport_cost_page
     pages['transport-cost.html'] = transport_cost_page(shell, a.draft)
     from warm_guides import apply_warm_guide
@@ -2838,7 +2840,7 @@ def main():
     if out.resolve() != ROOT:
         (out / 'assets').mkdir(exist_ok=True)
         shutil.copy(ROOT / 'assets/analytics.js', out / 'assets/analytics.js')
-        for asset in ('warm-guides.css', 'warm-guides.js', 'warm-shared.css', 'family-guide.webp', 'site-header.css', 'site-header.js', 'outing-plan.css', 'outing-plan.js', 'site-info.css', 'transport-cost.css', 'transport-cost-engine.js', 'transport-cost.js', 'transport-estimates.json'):
+        for asset in ('warm-guides.css', 'warm-guides.js', 'warm-shared.css', 'family-guide.webp', 'site-header.css', 'site-header.js', 'outing-plan.css', 'outing-plan.js', 'diagnosis-card.css', 'diagnosis-card.js', 'site-info.css', 'transport-cost.css', 'transport-cost-engine.js', 'transport-cost.js', 'transport-estimates.json'):
             shutil.copy(ROOT / 'assets' / asset, out / 'assets' / asset)
     # 下書きの県（pref.draft が true）は、検索に出さず、サイトマップとトップにも載せない
     hidden = set()
@@ -2894,7 +2896,7 @@ def main():
                 (art / name).write_text(html, encoding="utf-8")
         shutil.copy(ROOT / "site.css", art / "site.css")
         (art / 'assets').mkdir(exist_ok=True)
-        for asset in ('warm-guides.css', 'warm-guides.js', 'warm-shared.css', 'family-guide.webp', 'site-header.css', 'site-header.js', 'outing-plan.css', 'outing-plan.js', 'site-info.css', 'transport-cost.css', 'transport-cost-engine.js', 'transport-cost.js', 'transport-estimates.json'):
+        for asset in ('warm-guides.css', 'warm-guides.js', 'warm-shared.css', 'family-guide.webp', 'site-header.css', 'site-header.js', 'outing-plan.css', 'outing-plan.js', 'diagnosis-card.css', 'diagnosis-card.js', 'site-info.css', 'transport-cost.css', 'transport-cost-engine.js', 'transport-cost.js', 'transport-estimates.json'):
             shutil.copy(ROOT / 'assets' / asset, art / 'assets' / asset)
         from outing_supports import write_catalog
         write_catalog(ROOT, art)

@@ -36,6 +36,12 @@
       region = {city_id: pref + ':' + city, estimate_status: state};
       send('transport_region_view', {...region}, 'region:' + region.city_id + ':' + state);
     },
+    // 診断カード：入力した年代・状況の中身は送らない（変えた項目名だけ）。
+    diagnosisView() { send('diagnosis_view', {}, 'diagnosis-view'); },
+    diagnosisSelect(field) {
+      if (['city', 'age', 'status'].includes(field)) send('diagnosis_select', {diagnosis_field: field});
+    },
+    diagnosisShareCopy() { send('diagnosis_share_copy'); },
     clearTransportRegion() { region = {}; },
     estimateShown() {
       if (region.estimate_status === 'supported')
@@ -62,7 +68,7 @@
     const city = path.match(/^\/([a-z0-9-]+)-(menkyo-henno|mobility|gomi-support)\/([a-z0-9-]+)\.html$/);
     const pageType = city ? (city[2] === 'gomi-support' ? 'gomi_detail' : 'city_detail') :
       path === '/transport-cost.html' ? 'transport_cost' : path === '/outing-plan.html' ? 'outing_plan' :
-      path === '/henno-hanashikata.html' ? 'family_guide' : path === '/' ? 'home' : 'other';
+      path === '/shindan/kasugai-komaki.html' ? 'diagnosis' : path === '/henno-hanashikata.html' ? 'family_guide' : path === '/' ? 'home' : 'other';
     const memo = !!document.querySelector('#warm-family-dialog, #selection-copy, [data-share-city], #outing-copy, [data-gomi-copy], #tc-copy, #hk-phrases');
     let referrer = '';
     try {
@@ -89,6 +95,7 @@
     if (!control) return;
     if (control.matches('[data-print], [data-gomi-print], #tc-print, #outing-print')) { send('print_request'); return; }
     if (control.tagName !== 'A' || !control.closest('main')) return;
+    if (control.matches('[data-diagnosis-neighbor]') && document.querySelector('#dg-card')) { send('diagnosis_neighbor_click'); return; }
     if (control.matches('[data-neighbor-position]') && control.closest('#neighbors.neighbor-band')) {
       const position = control.getAttribute('data-neighbor-position');
       if (ready && ['1', '2', '3'].includes(position))
