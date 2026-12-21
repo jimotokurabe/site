@@ -8278,10 +8278,14 @@
     "mie:kiho": {
       "key": "mie:kiho",
       "status": "partial",
-      "checked": "2026-10-05",
+      "checked": "2026-12-21",
       "sources": [
         {
           "url": "https://www.town.kiho.lg.jp/life/handbook/koutsuanzen/%E9%AB%98%E9%BD%A2%E8%80%85%E9%81%8B%E8%BB%A2%E5%85%8D%E8%A8%B1%E8%A8%BC%E8%87%AA%E4%B8%BB%E8%BF%94%E7%B4%8D%E6%94%AF%E6%8F%B4%E4%BA%8B%E6%A5%AD%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6/",
+          "fetch_status": 200
+        },
+        {
+          "url": "https://www.town.kiho.lg.jp/reiki_int/reiki_honbun/i668RG00000864.html",
           "fetch_status": 200
         }
       ],
@@ -8289,23 +8293,25 @@
         {
           "topic": "return_support",
           "field": "eligibility_deadline",
-          "value": "2023年4月以降の返納者で、返納日に町内在住65歳以上、返納後6か月以内、世帯全員町税滞納なしが対象（原付含む）。",
-          "source": "https://www.town.kiho.lg.jp/life/handbook/koutsuanzen/%E9%AB%98%E9%BD%A2%E8%80%85%E9%81%8B%E8%BB%A2%E5%85%8D%E8%A8%B1%E8%A8%BC%E8%87%AA%E4%B8%BB%E8%BF%94%E7%B4%8D%E6%94%AF%E6%8F%B4%E4%BA%8B%E6%A5%AD%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6/",
-          "evidence": "令和5年4月1日以降に運転免許証を自主返納（原付含む）、返納日に紀宝町内住所、満65歳以上、返納から6か月以内、世帯全員に町税滞納なしの全条件。",
+          "value": "令和8年4月施行の要綱では、申請日に町の住民基本台帳に記録され、返納時65歳以上で、返納後6か月以内などの条件があります。町の旧案内と住所要件が異なるため、総務課に確認してください。",
+          "source": "https://www.town.kiho.lg.jp/reiki_int/reiki_honbun/i668RG00000864.html",
+          "evidence": "第3条に申請日現在の町の住民基本台帳記録と返納日の満65歳以上、第4条に世帯の滞納等、第7条に返納から6月以内と規定。",
           "reviewed": true,
           "safety_accepted": true
         },
         {
           "topic": "return_support",
           "field": "benefit_documents",
-          "value": "町タクシー券200円×100枚と町商工会共通商品券500円×20枚を1回支給。取消通知書または運転経歴証明写し、世帯全員分の納税証明が必要。",
-          "source": "https://www.town.kiho.lg.jp/life/handbook/koutsuanzen/%E9%AB%98%E9%BD%A2%E8%80%85%E9%81%8B%E8%BB%A2%E5%85%8D%E8%A8%B1%E8%A8%BC%E8%87%AA%E4%B8%BB%E8%BF%94%E7%B4%8D%E6%94%AF%E6%8F%B4%E4%BA%8B%E6%A5%AD%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6/",
-          "evidence": "町発行タクシー利用券（200円×100枚）1冊、町商工会発行共通商品券（500円×20枚）1冊。お一人一回限り。取消通知書または運転経歴証明書写し、申請者含む世帯全員分の町税納税証明書。",
+          "value": "タクシー券2万円分と共通商品券1万円分を1回交付。必要書類は、旧案内と令和8年4月施行の要綱で異なるため、総務課に確認してください。",
+          "source": "https://www.town.kiho.lg.jp/reiki_int/reiki_honbun/i668RG00000864.html",
+          "evidence": "第5条にタクシー券2万円分と共通商品券1万円分を1回限り、第6条に取消通知書等の写しを規定。",
           "reviewed": true,
           "safety_accepted": true
         }
       ],
-      "unresolved": []
+      "unresolved": [
+        "2024年の町案内と2026年4月施行の要綱で返納日・住所・添付書類が異なる。現行の条件と必要書類は総務課へ確認。"
+      ]
     },
     "ishikawa:anamizu": {
       "key": "ishikawa:anamizu",
