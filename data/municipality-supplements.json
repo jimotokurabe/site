@@ -8278,10 +8278,14 @@
     "mie:kiho": {
       "key": "mie:kiho",
       "status": "partial",
-      "checked": "2026-10-05",
+      "checked": "2026-12-21",
       "sources": [
         {
           "url": "https://www.town.kiho.lg.jp/life/handbook/koutsuanzen/%E9%AB%98%E9%BD%A2%E8%80%85%E9%81%8B%E8%BB%A2%E5%85%8D%E8%A8%B1%E8%A8%BC%E8%87%AA%E4%B8%BB%E8%BF%94%E7%B4%8D%E6%94%AF%E6%8F%B4%E4%BA%8B%E6%A5%AD%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6/",
+          "fetch_status": 200
+        },
+        {
+          "url": "https://www.town.kiho.lg.jp/reiki_int/reiki_honbun/i668RG00000864.html",
           "fetch_status": 200
         }
       ],
@@ -8289,23 +8293,25 @@
         {
           "topic": "return_support",
           "field": "eligibility_deadline",
-          "value": "2023年4月以降の返納者で、返納日に町内在住65歳以上、返納後6か月以内、世帯全員町税滞納なしが対象（原付含む）。",
-          "source": "https://www.town.kiho.lg.jp/life/handbook/koutsuanzen/%E9%AB%98%E9%BD%A2%E8%80%85%E9%81%8B%E8%BB%A2%E5%85%8D%E8%A8%B1%E8%A8%BC%E8%87%AA%E4%B8%BB%E8%BF%94%E7%B4%8D%E6%94%AF%E6%8F%B4%E4%BA%8B%E6%A5%AD%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6/",
-          "evidence": "令和5年4月1日以降に運転免許証を自主返納（原付含む）、返納日に紀宝町内住所、満65歳以上、返納から6か月以内、世帯全員に町税滞納なしの全条件。",
+          "value": "令和8年4月施行の要綱では、申請日に町の住民基本台帳に記録され、返納時65歳以上で、返納後6か月以内などの条件があります。町の旧案内と住所要件が異なるため、総務課に確認してください。 返納支援の対象条件・必要書類と現在の受付は、総務課（0735-33-0333）へ確認してください。",
+          "source": "https://www.town.kiho.lg.jp/reiki_int/reiki_honbun/i668RG00000864.html",
+          "evidence": "第3条に申請日現在の町の住民基本台帳記録と返納日の満65歳以上、第4条に世帯の滞納等、第7条に返納から6月以内と規定。",
           "reviewed": true,
           "safety_accepted": true
         },
         {
           "topic": "return_support",
           "field": "benefit_documents",
-          "value": "町タクシー券200円×100枚と町商工会共通商品券500円×20枚を1回支給。取消通知書または運転経歴証明写し、世帯全員分の納税証明が必要。",
-          "source": "https://www.town.kiho.lg.jp/life/handbook/koutsuanzen/%E9%AB%98%E9%BD%A2%E8%80%85%E9%81%8B%E8%BB%A2%E5%85%8D%E8%A8%B1%E8%A8%BC%E8%87%AA%E4%B8%BB%E8%BF%94%E7%B4%8D%E6%94%AF%E6%8F%B4%E4%BA%8B%E6%A5%AD%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6/",
-          "evidence": "町発行タクシー利用券（200円×100枚）1冊、町商工会発行共通商品券（500円×20枚）1冊。お一人一回限り。取消通知書または運転経歴証明書写し、申請者含む世帯全員分の町税納税証明書。",
+          "value": "タクシー券2万円分と共通商品券1万円分を1回交付。必要書類は、旧案内と令和8年4月施行の要綱で異なるため、総務課に確認してください。 返納支援の対象条件・必要書類と現在の受付は、総務課（0735-33-0333）へ確認してください。",
+          "source": "https://www.town.kiho.lg.jp/reiki_int/reiki_honbun/i668RG00000864.html",
+          "evidence": "第5条にタクシー券2万円分と共通商品券1万円分を1回限り、第6条に取消通知書等の写しを規定。",
           "reviewed": true,
           "safety_accepted": true
         }
       ],
-      "unresolved": []
+      "unresolved": [
+        "2024年の町案内と2026年4月施行の要綱で返納日・住所・添付書類が異なる。現行の条件と必要書類は総務課へ確認。"
+      ]
     },
     "ishikawa:anamizu": {
       "key": "ishikawa:anamizu",
@@ -19994,7 +20000,7 @@
         {
           "topic": "免許返納支援",
           "field": "eligibility",
-          "value": "和束町民で、免許を自主返納した日に65歳以上の人。",
+          "value": "和束町民で、免許を自主返納した日に65歳以上の人。 返納支援CI-CAの現在の受付・条件は、総務課（0774-78-3001）へ確認してください。",
           "source": "https://www.town.wazuka.lg.jp/kakukanogoannai/somuka/doro_kotsu/1121.html",
           "evidence": "「65歳以上で、運転免許証を自主返納した方（和束町の住民に限ります）」「65歳未満の方は除きます」",
           "reviewed": true,
@@ -20003,7 +20009,7 @@
         {
           "topic": "免許返納支援",
           "field": "booking",
-          "value": "警察で返納後、取消通知書と印鑑を持参し役場総務課でCI-CAを申込む。",
+          "value": "警察で返納後、取消通知書と印鑑を持参し役場総務課でCI-CAを申込む。 返納支援CI-CAの現在の受付・条件は、総務課（0774-78-3001）へ確認してください。",
           "source": "https://www.town.wazuka.lg.jp/kakukanogoannai/somuka/doro_kotsu/1121.html",
           "evidence": "「取消し通知書」と「印かん」を持って役場総務課へ」「『CI-CA』の申込書」",
           "reviewed": true,
@@ -20012,7 +20018,7 @@
         {
           "topic": "移動支援",
           "field": "eligibility",
-          "value": "町内住所で家族の移動支援を得られず、要介護/要支援、指定障害者手帳等、または単独で公共交通利用困難な人。",
+          "value": "町内住所で家族の移動支援を得られず、要介護/要支援、指定障害者手帳等、または単独で公共交通利用困難な人。 外出支援サービスの現在の利用条件・受付は、保健福祉課（0774-78-3006）へ確認してください。",
           "source": "https://www.town.wazuka.lg.jp/kakukanogoannai/fukushika/iryo_kenko_fukushi/2/1344.html",
           "evidence": "「和束町内に住所」「移動に関して家族の支援を得られない方」",
           "reviewed": true,
@@ -20451,7 +20457,7 @@
         {
           "topic": "免許返納支援",
           "field": "eligibility",
-          "value": "宇治田原町住民で、平成29年4月1日以降に自主返納し、返納日に65歳以上の人。",
+          "value": "宇治田原町住民で、平成29年4月1日以降に自主返納し、返納日に65歳以上の人。 返納支援のICOCA・共通券の交付内容、申請条件と現在の受付は、総務課（0774-88-6631）へ確認してください。",
           "source": "https://www.town.ujitawara.kyoto.jp/section/reiki_int/reiki_honbun/k117RG00000758.html",
           "evidence": "「本町の住民基本台帳」「平成29年4月1日以降」「自主返納した日において65歳以上」",
           "reviewed": true,
@@ -20460,7 +20466,7 @@
         {
           "topic": "免許返納支援",
           "field": "fare",
-          "value": "ICOCA1枚（カード預り金込み5,000円分）を交付。",
+          "value": "ICOCA1枚（カード預り金込み5,000円分）を交付。 返納支援のICOCA・共通券の交付内容、申請条件と現在の受付は、総務課（0774-88-6631）へ確認してください。",
           "source": "https://www.town.ujitawara.kyoto.jp/section/reiki_int/reiki_honbun/k117RG00000758.html",
           "evidence": "要綱第4条「カード預り金を含む5,000円分」。",
           "reviewed": true,
@@ -39845,7 +39851,7 @@
         {
           "topic": "免許返納支援",
           "field": "eligibility",
-          "value": "免許を自主返納した時点で満65歳以上の人。全免許を有効期間内に返納する必要がある。",
+          "value": "免許を自主返納した時点で満65歳以上の人。全免許を有効期間内に返納する必要がある。 返納支援の住所要件と現在の受付は、自治振興課（0774-95-1934）へ確認してください。",
           "source": "https://www.town.seika.kyoto.jp/kakuka/jichi/shien/1_1/14069.html",
           "evidence": "「運転免許証の自主返納時において満65歳以上」「すべての運転免許証の取消を申請し、自主的に返納」",
           "reviewed": true,
@@ -39854,7 +39860,7 @@
         {
           "topic": "免許返納支援",
           "field": "booking",
-          "value": "取消通知書写しを添え、取消日から1年以内に町役場自治振興課へ申請。券等は後日郵送。",
+          "value": "取消通知書写しを添え、取消日から1年以内に町役場自治振興課へ申請。券等は後日郵送。 返納支援の住所要件と現在の受付は、自治振興課（0774-95-1934）へ確認してください。",
           "source": "https://www.town.seika.kyoto.jp/kakuka/jichi/shien/1_1/14069.html",
           "evidence": "「取消通知書…写し」「取消日から起算して1年以内」「後日郵送」",
           "reviewed": true,
@@ -41583,7 +41589,7 @@
         {
           "topic": "免許返納支援",
           "field": "eligibility",
-          "value": "市内住所があり、全ての免許を70歳以上で自主返納した人。返納から1年以内申請。",
+          "value": "市内住所があり、全ての免許を70歳以上で自主返納した人。返納から1年以内申請。 返納支援の現在の受付・対象路線・必要書類は、総務課（0771-68-0002）へ確認してください。",
           "source": "https://www.city.nantan.kyoto.jp/www/disa/104/000/000/index_5749.html",
           "evidence": "「市内に住所」「すべての運転免許証を満70歳以上の時点で自主返納」「返納した日から1年以内」",
           "reviewed": true,
@@ -41592,7 +41598,7 @@
         {
           "topic": "免許返納支援",
           "field": "fare",
-          "value": "バス・タクシー共通利用券1万円分を交付。",
+          "value": "バス・タクシー共通利用券1万円分を交付。 返納支援の現在の受付・対象路線・必要書類は、総務課（0771-68-0002）へ確認してください。",
           "source": "https://www.city.nantan.kyoto.jp/www/disa/104/000/000/index_5749.html",
           "evidence": "「バス・タクシー共通利用券1万円分」",
           "reviewed": true,
