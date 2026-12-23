@@ -86,6 +86,8 @@ def update_home(soup, data):
     support.h2.string = '移動のページで確認できること'
     support.select_one('p.muted').string = '返納後に使える割引と、返納を条件としない支援を分けて案内します。確認できた制度は、対象条件・費用・申請先に加えて、公式出典と確認日も示します。'
     directory.insert_after(BeautifulSoup(home_entry(data), 'html.parser'))
+    from home_region_first import apply_region_first
+    apply_region_first(soup)
     # Keep the home WebSite description aligned if this later becomes publishable.
     for script in soup.select('script[data-seo-markup]'):
         graph = json.loads(script.string)

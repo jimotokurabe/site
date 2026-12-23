@@ -1,0 +1,17 @@
+/* トップ冒頭を「地域を選ぶ」に集約する（配色は colorful-home.css のまま）。 */
+.region-first .hero.region-first-hero{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:36px;align-items:start;padding:34px 0 38px}
+.region-first .region-first-hero .intro{padding-top:14px}
+.region-first .region-first-hero h1{font-size:clamp(1.9rem,3.2vw,2.6rem);margin:10px 0 14px}
+.region-first .region-first-hero .lead{margin-bottom:16px}
+.region-first-chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0 0 6px;padding:0}
+.region-first-chips li{background:#e6eddf;color:#183f35;border-radius:999px;padding:5px 12px;font-size:.84rem;font-weight:700}
+.region-first .region-first-hero .home-topic-jump{margin-top:12px}
+.region-first .region-first-hero .directory{margin:0;box-shadow:0 10px 28px #294c3614}
+.region-first .region-first-hero .directory .section-head{display:block}
+.region-first-step{margin:0 0 2px;color:#446651;font-size:.8rem;font-weight:700;letter-spacing:.06em}
+.region-first .region-first-hero .directory .section-head h2{font-size:1.4rem;margin:0 0 6px}
+.region-first .region-first-hero .directory .section-head p:last-child{font-size:.86rem;margin:0}
+.region-first-scene{display:flex;justify-content:center;margin:22px 0 4px}
+.region-first-scene .warm-scene{max-width:520px;width:100%}
+@media(max-width:900px){.region-first .hero.region-first-hero{display:block;padding:22px 0 20px}.region-first .region-first-hero .intro{padding-top:0;margin-bottom:18px}}
+@media(max-width:700px){.region-first-chips,.region-first .region-first-hero .reassure{display:none}.region-first .region-first-hero .intro{margin-bottom:14px}.region-first .region-first-hero h1{font-size:1.75rem}.region-first .region-first-hero .lead{font-size:.93rem;line-height:1.8}.region-first-scene{margin-top:16px}.region-first .region-first-hero .directory{padding:20px 15px 16px}}
