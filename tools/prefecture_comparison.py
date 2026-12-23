@@ -110,6 +110,36 @@ def comparison_rows(pref, bus, taxi):
     return rows
 
 
+# 2〜3市町村の並べ比べ。承認済みの県から順に増やす（全県へは大澤の承認後）。
+PICK_COMPARE_PREFS = {'hokkaido'}
+
+
+def pick_html(pref):
+    """選んだ2〜3市町村を横に並べる入口。中身は下の比較表の行をそのまま写すので、金額・出典は増減しない。"""
+    unit = pref['pref'].get('unit', '市区町村')
+    regions = pref.get('regions') or []
+    def option(city):
+        return '<option value="' + e(city['slug']) + '">' + e(city['n']) + '</option>'
+    options = ''
+    for region in regions:
+        cities = [c for c in pref['cities'] if c['r'] == region['id']]
+        if cities:
+            options += '<optgroup label="' + e(region['name']) + '">' + ''.join(option(c) for c in cities) + '</optgroup>'
+    if not options:
+        options = ''.join(option(c) for c in pref['cities'])
+    fields = ''.join(
+        '<div class="compare-pick-field"><label for="compare-pick-' + str(i) + '">' + label + '</label>'
+        '<select id="compare-pick-' + str(i) + '" data-compare-select><option value="">選択してください</option>' + options + '</select></div>'
+        for i, label in enumerate(('1つ目', '2つ目', '3つ目（なくても可）'), 1))
+    return ('<section class="compare-pick" id="compare-pick" aria-labelledby="compare-pick-title" data-compare-pick data-municipal-unit="' + e(unit) + '">'
+        '<h3 id="compare-pick-title">2〜3の' + e(unit) + 'を並べて比べる</h3>'
+        '<p>' + e(unit) + 'を選ぶと、返納特典・バス・タクシーの支援を横に並べます。順位や点数はつけません。金額・条件は公式の出典に書かれたままで、合算しません。'
+        '「掲載調査では未確認」「記載なし」は、制度がないという意味ではありません。</p>'
+        '<div class="compare-pick-fields">' + fields + '<button type="button" class="compare-pick-clear" data-compare-clear>選びなおす</button></div>'
+        '<p id="compare-pick-status" class="compare-pick-status" role="status">2つ以上選ぶと、ここに並べて表示します。</p>'
+        '<div id="compare-pick-result" class="compare-pick-result"></div></section>')
+
+
 def dl(pairs):
     return '<dl>' + ''.join('<div><dt>' + e(label) + '</dt><dd>' + e(text) + '</dd></div>' for label, text in pairs) + '</dl>'
 
@@ -161,6 +191,8 @@ def enhance_prefecture(body, root, pid):
     directory.append(summary); listing.wrap(directory); listing.insert(0, label_help)
     controls = '<section class="pref-comparison" id="support-comparison" aria-labelledby="comparison-title" data-municipal-unit="' + e(unit) + '" data-related-support><h2 id="comparison-title">' + e(unit) + 'ごとの支援を比較</h2>'
     controls += '<p>返納特典と通常の高齢者支援を分けて確認できます。居住地・年齢・介護認定などに条件があります。同じ支援が別の欄にも載るため、金額は合算しません。</p>'
+    if pref['pref']['id'] in PICK_COMPARE_PREFS:
+        controls += pick_html(pref)
     controls += '<fieldset class="comparison-kinds"><legend>比べる支援</legend>' + ''.join('<label><input type="radio" name="comparison-kind" value="' + key + '"' + (' checked' if key == 'return' else '') + '>' + label + '</label>' for key, label in KINDS + [('all', 'すべて')]) + '</fieldset>'
     controls += f'<p id="comparison-count" role="status">{count}{e(unit)}の掲載情報を表示しています。</p><p id="comparison-empty" hidden>一致する{e(unit)}がありません。名前を短くするか、絞り込みを解除してください。</p>'
     for kind, label in KINDS:
