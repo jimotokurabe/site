@@ -1,6 +1,8 @@
 # 支援診断を訪問上位10自治体へ広げる設計（非公開の見本・未承認）
 
-状態：設計見本のみ。本番反映・push・PR は承認後に別途。見本HTMLは `python3 tools/diagnosis_multi.py` で `preview/shindan-design/` に作る（`preview/` は `.gitignore` 済みで公開されない）。`tools/build.py` には組み込んでいない。
+状態（2026-12-24）：大澤承認済み。既存の診断URL `/shindan/kasugai-komaki.html` に春日井市・小牧市＋10自治体を統合して実装済み（別URLにしない・計測の分断なし・`assets/analytics.js` は変更なし）。ページは `tools/build.py` が `tools/diagnosis_multi.py` で作る。以下は設計時の記録で、URLの記述（`/shindan/index.html`・analytics.js の1行変更）は採用しなかった。
+
+旧状態：設計見本のみ。本番反映・push・PR は承認後に別途。見本HTMLは `python3 tools/diagnosis_multi.py` で `preview/shindan-design/` に作る（`preview/` は `.gitignore` 済みで公開されない）。`tools/build.py` には組み込んでいない。
 
 ## 採用案
 **「自治体を選ぶ → 同じ県の隣町1件と件数を並べる」型**。自治体の選択肢を10にし、各自治体に比べる隣町を1件ずつ固定する。年代・状況の入力、カードの形、コピー・隣町リンクは現行のまま。

@@ -666,7 +666,7 @@ def improve_kobe_editorial_content(soup):
             if 'ICOCA' in paragraph.get_text(' ', strip=True):
                 paragraph.decompose()
 
-DIAGNOSIS_ENTRY = {('aichi', 'kasugai'), ('aichi', 'komaki')}
+DIAGNOSIS_ENTRY = {('aichi', 'kasugai'), ('aichi', 'komaki'), ('miyagi', 'sendai'), ('osaka', 'kaizuka'), ('tottori', 'hokuei'), ('oita', 'oita'), ('okayama', 'tsuyama'), ('chiba', 'kashiwa'), ('hyogo', 'itami'), ('kanagawa', 'kawasaki'), ('tokyo', 'itabashi'), ('yamaguchi', 'shimonoseki')}
 
 
 def build_all(root:Path,out:Path,draft:bool=False)->dict:

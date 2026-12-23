@@ -15,7 +15,7 @@ from bs4 import BeautifulSoup
 from site_header import apply_site_header
 
 ROOT = Path(__file__).resolve().parent.parent
-PATH = 'shindan/index.html'
+PATH = 'shindan/kasugai-komaki.html'  # 公開済みの診断URLに統合（計測を分けない）
 
 # (県の英字, 市町の slug, 県名, 比べる隣町の slug)。仙台市〜下関市は GA4 11/23〜12/20 の表示の多い順。
 CITIES = [
@@ -93,7 +93,13 @@ def city_record(pref, slug):
 
 
 def build_data():
-    data = {}
+    from diagnosis_card import build_data as aichi_data
+    data = aichi_data(ROOT)  # 春日井市・小牧市は公開済みの判定のまま
+    for slug, other in (('kasugai', 'komaki'), ('komaki', 'kasugai')):
+        o = data[slug]
+        n = data[other]
+        o.update(pref_name='愛知県', neighbor=dict(slug=other, name=n['name'], page=n['page'],
+                                                  names=[x['name'] for x in n['rows'] + n['extra']]))
     for pref, slug, pref_name, nb in CITIES:
         c = city_record(pref, slug)
         n = city_record(pref, nb)
@@ -136,7 +142,7 @@ def _static_list(data):
     return ''.join(out)
 
 
-def diagnosis_multi_page(shell, draft=True):
+def diagnosis_page(shell, root=None, draft=False):
     data = build_data()
     blob = json.dumps(data, ensure_ascii=False).replace('</', '<\\/')
     groups = {}
@@ -147,7 +153,7 @@ def diagnosis_multi_page(shell, draft=True):
 <header class="dg-hero">
 <p class="dg-test">公開テスト中。表示や内容を変えることがあります。</p>
 <h1>あなたの市町で、受けられる支援は？</h1>
-<p>自治体・年代・状況を選ぶと、公式ページで確かめて記録した制度のうち、当てはまるものを一覧にします。同じ県の隣町の記録とも件数を並べます。</p>
+<p>自治体・年代・状況を選ぶと、公式ページで確かめて記録した制度のうち、当てはまるものを一覧にします。同じ県の隣町の記録とも件数を並べます。対象は、春日井市・小牧市と、訪問の多い10の市区町です。</p>
 </header>
 <div class="dg-inputs">
 <label>自治体<select id="dg-city">{options}</select></label>
@@ -159,9 +165,9 @@ def diagnosis_multi_page(shell, draft=True):
 <p class="dg-note">制度名・条件・内容は、公式ページを確かめて記録した本文のままです。金額の計算や、受けられるかどうかの最終判断はしていません。申し込む前に、出典の公式ページで確かめてください。入力した内容は送信も保存もしません。</p>
 <p class="dg-note" id="dg-pages"></p>
 <script type="application/json" id="dg-data">{blob}</script>'''
-    raw = shell(title='市町で受けられる支援を診断｜年代と状況で絞り込み｜じもとくらべ',
-                description='仙台市・柏市・大分市など10の市町で、バス・タクシーなどの高齢者向け支援を、年代と状況で絞り込みます。制度名・条件・内容・出典・確認日は公式ページを確かめた記録のまま。受けられるかの最終判断はしません。',
-                path=PATH, main=main, draft=draft, draft_note='設計見本（非公開）。', base='../')
+    raw = shell(title='市町で受けられる支援を診断｜春日井市・小牧市・仙台市ほか12市区町｜じもとくらべ',
+                description='春日井市・小牧市・仙台市・柏市・大分市など12の市区町で、バス・タクシーなどの高齢者向け支援を、年代と状況で絞り込みます。制度名・条件・内容・出典・確認日は公式ページを確かめた記録のまま。受けられるかの最終判断はしません。',
+                path=PATH, main=main, draft=draft, base='../')
     soup = BeautifulSoup(raw, 'html.parser')
     soup.body['class'] = ['diagnosis-page']
     mast = soup.select_one('.topbar')
@@ -177,9 +183,9 @@ def diagnosis_multi_page(shell, draft=True):
     boot.string = "try{document.documentElement.classList.toggle('large',sessionStorage.getItem('jk-national-size')==='large')}catch(e){}"
     soup.head.append(boot)
     for css in ('diagnosis-card.css', 'diagnosis-multi.css'):
-        soup.head.append(soup.new_tag('link', rel='stylesheet', href=f'../assets/{css}?v=20261221'))
+        soup.head.append(soup.new_tag('link', rel='stylesheet', href=f'../assets/{css}?v=20261224'))
     apply_site_header(soup, base='../')
-    for src in ('../assets/warm-guides.js', '../assets/diagnosis-multi.js?v=20261221'):
+    for src in ('../assets/warm-guides.js', '../assets/diagnosis-multi.js?v=20261224'):
         soup.body.append(soup.new_tag('script', src=src, defer=True))
     return str(soup)
 
@@ -193,7 +199,7 @@ def main():
     from build import shell
     out = ROOT / 'preview/shindan-design'
     (out / PATH).parent.mkdir(parents=True, exist_ok=True)
-    (out / PATH).write_text(diagnosis_multi_page(shell), encoding='utf-8')
+    (out / PATH).write_text(diagnosis_page(shell, draft=True), encoding='utf-8')
     for name in ('assets', 'site.css'):  # 見本の表示用。コピーではなく参照だけ
         link = out / name
         if not link.exists():
