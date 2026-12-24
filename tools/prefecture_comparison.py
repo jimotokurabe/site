@@ -110,8 +110,8 @@ def comparison_rows(pref, bus, taxi):
     return rows
 
 
-# 2〜3市町村の並べ比べ。承認済みの県から順に増やす（全県へは大澤の承認後）。
-PICK_COMPARE_PREFS = {'hokkaido'}
+# 2〜3市町村の並べ比べ。全都道府県で有効（2026-12-24 大澤承認）。県を外すときは除外したい県IDを足す。
+PICK_COMPARE_EXCLUDED = set()
 
 
 def pick_html(pref):
@@ -191,7 +191,7 @@ def enhance_prefecture(body, root, pid):
     directory.append(summary); listing.wrap(directory); listing.insert(0, label_help)
     controls = '<section class="pref-comparison" id="support-comparison" aria-labelledby="comparison-title" data-municipal-unit="' + e(unit) + '" data-related-support><h2 id="comparison-title">' + e(unit) + 'ごとの支援を比較</h2>'
     controls += '<p>返納特典と通常の高齢者支援を分けて確認できます。居住地・年齢・介護認定などに条件があります。同じ支援が別の欄にも載るため、金額は合算しません。</p>'
-    if pref['pref']['id'] in PICK_COMPARE_PREFS:
+    if pref['pref']['id'] not in PICK_COMPARE_EXCLUDED:
         controls += pick_html(pref)
     controls += '<fieldset class="comparison-kinds"><legend>比べる支援</legend>' + ''.join('<label><input type="radio" name="comparison-kind" value="' + key + '"' + (' checked' if key == 'return' else '') + '>' + label + '</label>' for key, label in KINDS + [('all', 'すべて')]) + '</fieldset>'
     controls += f'<p id="comparison-count" role="status">{count}{e(unit)}の掲載情報を表示しています。</p><p id="comparison-empty" hidden>一致する{e(unit)}がありません。名前を短くするか、絞り込みを解除してください。</p>'
