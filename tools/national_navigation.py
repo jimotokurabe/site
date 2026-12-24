@@ -131,6 +131,11 @@ for p,d in prefs.items():
  page.body.append(page.new_tag('script',src='assets/prefecture-comparison.js?v=nationwide-20261031',defer=True))
  for asset in ('prefecture-comparison.css','prefecture-comparison.js'):
   if (ROOT/'assets'/asset).resolve() != (assets/asset).resolve():shutil.copy2(ROOT/'assets'/asset,assets/asset)
+ if page.select_one('[data-compare-pick]'):
+  page.head.append(page.new_tag('link',rel='stylesheet',href='assets/prefecture-compare-pick.css?v=pick-20261224'))
+  page.body.append(page.new_tag('script',src='assets/prefecture-compare-pick.js?v=pick-20261224',defer=True))
+  for asset in ('prefecture-compare-pick.css','prefecture-compare-pick.js'):
+   if (ROOT/'assets'/asset).resolve() != (assets/asset).resolve():shutil.copy2(ROOT/'assets'/asset,assets/asset)
  output=str(page)
  (OUT/f'{p}-menkyo-henno.html').write_text(output)
 print('Built nationwide navigation:',len(prefs),'prefectures,',len(records),'municipalities')

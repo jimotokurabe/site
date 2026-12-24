@@ -65,8 +65,10 @@ def update_home(soup, data):
     hero.h1.clear()
     hero.h1.append(BeautifulSoup('免許返納・移動・ごみ出し。<br><span>地域の支援を、家族と。</span>', 'html.parser'))
     hero.select_one('.lead').string = '自分や家族が使える支援の条件と、相談先を確認できます。まずは、探したい内容から。'
-    hero.select_one('.warm-speech').clear()
-    hero.select_one('.warm-speech').append(BeautifulSoup('これからの暮らし、<br>一緒に考えてみよう。', 'html.parser'))
+    speech = soup.select_one('.warm-speech')  # 冒頭の再構成後はヒーローの外にある
+    if speech:
+        speech.clear()
+        speech.append(BeautifulSoup('これからの暮らし、<br>一緒に考えてみよう。', 'html.parser'))
     portrait = hero.select_one('.warm-portrait img')
     if portrait:
         portrait['alt'] = '親子で地域の案内を読み、暮らしの支援を相談するイラスト'
@@ -86,6 +88,8 @@ def update_home(soup, data):
     support.h2.string = '移動のページで確認できること'
     support.select_one('p.muted').string = '返納後に使える割引と、返納を条件としない支援を分けて案内します。確認できた制度は、対象条件・費用・申請先に加えて、公式出典と確認日も示します。'
     directory.insert_after(BeautifulSoup(home_entry(data), 'html.parser'))
+    from home_region_first import apply_region_first
+    apply_region_first(soup)
     # Keep the home WebSite description aligned if this later becomes publishable.
     for script in soup.select('script[data-seo-markup]'):
         graph = json.loads(script.string)

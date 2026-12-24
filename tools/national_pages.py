@@ -145,7 +145,7 @@ def render(out, draft=False, legacy_ids=None):
     out = Path(out)
     import shutil
     (out/'assets').mkdir(exist_ok=True)
-    for name in ('site-header.css', 'site-header.js', 'colorful-home.css', 'family-home-color.webp', 'town-mobility-home.webp'):
+    for name in ('site-header.css', 'site-header.js', 'colorful-home.css', 'home-region-first.css', 'family-home-color.webp', 'town-mobility-home.webp'):
         if (b.ROOT/'assets'/name).resolve() != (out/'assets'/name).resolve():
             shutil.copy2(b.ROOT/'assets'/name, out/'assets'/name)
     dataset = json.loads((b.ROOT/'data/municipality-supplements.json').read_text())

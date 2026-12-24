@@ -1,0 +1,27 @@
+/* 県ページの「2〜3市町村を並べて比べる」。配色は prefecture-comparison.css と同じ。 */
+.compare-pick{border:1px solid #cbd8c1;border-top:4px solid #60917b;border-radius:12px;background:#f7f9ef;padding:20px 22px;margin:0 0 26px}
+.compare-pick h3{font-size:1.2rem;margin:0 0 8px}
+.compare-pick>p{font-size:.88rem;line-height:1.8;margin:0 0 14px}
+.compare-pick-fields{display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) auto;gap:12px;align-items:end}
+.compare-pick-field label{display:block;font-weight:700;font-size:.85rem;margin-bottom:4px}
+.compare-pick select{width:100%;min-height:48px;border:1px solid #8da99a;border-radius:8px;background:#fff;color:#183f35;font:inherit;padding:0 10px}
+.compare-pick-clear{min-height:48px;border:1px solid #8da99a;border-radius:8px;background:#fffef9;color:#183f35;font:inherit;font-weight:700;padding:0 16px;cursor:pointer}
+.compare-pick-status{font-size:.86rem;color:#526452;margin:12px 0 0}
+.compare-pick-result{margin-top:6px}
+.compare-pick-kind{margin-top:20px}
+.compare-pick-kind h4{font-size:1.05rem;margin:0 0 10px;padding-bottom:6px;border-bottom:2px solid #c6d5c4}
+.compare-pick-grid{display:grid;grid-template-columns:repeat(var(--compare-cols,2),minmax(0,1fr));gap:12px;align-items:start}
+.compare-pick-col{min-width:0;background:#fffef9;border:1px solid #d0dac8;border-radius:10px;padding:14px}
+.compare-pick-city{font-size:1.05rem;margin:0 0 10px}
+.compare-pick-state{font-size:.8rem;color:#526452;margin:0 0 8px}
+.compare-pick-item+.compare-pick-item{border-top:1px dashed #c6d5c4;margin-top:14px;padding-top:14px}
+.compare-pick-part{margin-bottom:12px;font-size:.84rem;line-height:1.75;overflow-wrap:anywhere}
+.compare-pick-part h5{font-size:.76rem;color:#526452;margin:0 0 4px}
+.compare-pick-part dl,.compare-pick-part dd{margin:0}.compare-pick-part dl>div{margin-bottom:8px}
+.compare-pick-part dt{font-size:.76rem;font-weight:700;color:#526452}
+.compare-pick-part strong{display:block;margin-bottom:6px}
+.compare-pick-part details{margin-top:8px}.compare-pick-part summary{cursor:pointer;min-height:44px;line-height:1.8}
+.compare-pick-part details ul{padding-left:18px}.compare-pick-part small{display:block;color:#526452}
+@media(max-width:900px){.compare-pick-grid{grid-template-columns:1fr}.compare-pick-fields{grid-template-columns:1fr}.compare-pick-clear{width:100%}}
+@media(max-width:700px){.compare-pick{padding:16px 14px}}
+@media print{.compare-pick-fields{display:none}.compare-pick-col{break-inside:avoid}}
