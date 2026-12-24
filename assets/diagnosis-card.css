@@ -1,4 +1,4 @@
-/* 春日井市・小牧市の支援診断。配色は市町村ページ・お出かけ計画の象牙色と深緑にそろえる。 */
+/* 市町の支援診断（春日井市・小牧市ほか）。配色は市町村ページ・お出かけ計画の象牙色と深緑にそろえる。 */
 :root:has(body.diagnosis-page){font-size:17px;color-scheme:light}
 html.large:has(body.diagnosis-page){font-size:21px}
 body.diagnosis-page{--ground:#faf8f1;--surface:#fffefb;--ink:#163f34;--muted:#536558;--line:#cbd6c7;--accent:#285b40;--accent-ink:#fffefb;
