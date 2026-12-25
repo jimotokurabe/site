@@ -39,13 +39,15 @@
           "fare": "K-バス回数券を利用。券の範囲を超える利用の扱いは記載なし。",
           "routes": "K-バス",
           "apply": "危機管理室へ申請書、取消通知書の写し、誓約書兼同意書を送付。",
-          "notes": [],
+          "notes": [
+            "2025年3月24日以降の返納は運転経歴証明書の写しが不要になり、申請書・誓約書兼同意書・取消通知書の写しを提出（支援内容は同じ）。"
+          ],
           "sources": [
             {
               "url": "https://www.city.kuwana.lg.jp/kikikanri/anzen/bouhan/menkyosoujisyuhennou.html",
               "label": "高齢者運転免許証自主返納支援事業",
               "updated": "2025-04-04",
-              "checked": "2026-10-06"
+              "checked": "2026-12-24"
             }
           ],
           "current": "needs_confirmation"
@@ -65,13 +67,13 @@
               "url": "https://www.city.kuwana.lg.jp/documents/681/r20901_s.pdf",
               "label": "K-バス運転免許証返納者割引回数券",
               "updated": "",
-              "checked": "2026-10-06"
+              "checked": "2026-12-24"
             },
             {
               "url": "https://www.pref.mie.lg.jp/ANZEN/HP/m0053500172_00001.htm",
               "label": "サポートみえ（自治体のコミュニティバス支援）",
               "updated": "",
-              "checked": "2026-10-06"
+              "checked": "2026-12-24"
             }
           ],
           "current": "needs_confirmation"
@@ -93,7 +95,7 @@
               "url": "https://www.city.kuwana.lg.jp/documents/11949/seibupanhu.pdf",
               "label": "のるーと桑名本格運行パンフレット（2025年2月10日開始）",
               "updated": "",
-              "checked": "2026-10-06"
+              "checked": "2026-12-24"
             }
           ],
           "current": "needs_confirmation"
@@ -104,22 +106,28 @@
           "url": "https://www.city.kuwana.lg.jp/kikikanri/anzen/bouhan/menkyosoujisyuhennou.html",
           "label": "高齢者運転免許証自主返納支援事業",
           "updated": "2025-04-04",
-          "checked": "2026-10-06"
+          "checked": "2026-12-24"
         },
         {
           "url": "https://www.city.kuwana.lg.jp/documents/681/r20901_s.pdf",
           "label": "K-バス運転免許証返納者割引回数券",
           "updated": "",
-          "checked": "2026-10-06"
+          "checked": "2026-12-24"
         },
         {
           "url": "https://www.city.kuwana.lg.jp/documents/11949/seibupanhu.pdf",
           "label": "のるーと桑名本格運行パンフレット（2025年2月10日開始）",
           "updated": "",
-          "checked": "2026-10-06"
+          "checked": "2026-12-24"
+        },
+        {
+          "url": "https://www.city.kuwana.lg.jp/kikikanri/anzen/20250324jisyuhennou.html",
+          "label": "令和7年3月24日からの支援内容変更",
+          "updated": "2025-03-24",
+          "checked": "2026-12-24"
         }
       ],
-      "flag": "支援のページは1年以上前、回数券・本格運行パンフレットは更新日がありません。現在の適用・対象エリア・併用を危機管理室（0594-24-1337）、MaaS推進室（0594-24-1425）で確認してください。"
+      "flag": "公式で要確認：支援のページは1年以上前、回数券・本格運行パンフレットは更新日がありません。現在の受付・適用・対象エリア・併用を危機管理室（0594-24-1337）、MaaS推進室（0594-24-1425）へ確認してください。"
     },
     {
       "slug": "suzuka",
@@ -141,8 +149,8 @@
             {
               "url": "https://www.city.suzuka.lg.jp/shisei/cityprofile/1004196/1009619.html",
               "label": "コミュニティバス（C-BUS）",
-              "updated": "2026-03-27",
-              "checked": "2026-10-06"
+              "updated": "2026-11-17",
+              "checked": "2026-12-24"
             }
           ],
           "current": "document_checked"
@@ -152,8 +160,8 @@
         {
           "url": "https://www.city.suzuka.lg.jp/shisei/cityprofile/1004196/1009619.html",
           "label": "コミュニティバス（C-BUS）",
-          "updated": "2026-03-27",
-          "checked": "2026-10-06"
+          "updated": "2026-11-17",
+          "checked": "2026-12-24"
         }
       ],
       "flag": ""
@@ -784,16 +792,16 @@
               "url": "https://www.town.meiwa.mie.jp/kurashi/doro_kotsu/chomin_bus/2536.html",
               "label": "町民バスの身体障がい者等割引",
               "updated": "",
-              "checked": "2026-10-06"
+              "checked": "2026-12-24"
             },
             {
               "url": "https://www.town.meiwa.mie.jp/main/soshiki/bousai/tiikiseisakuanzen/koutsuu/4456.html",
-              "label": "町民バス令和8年4月1日改定（75歳未満の返納無料終了）",
+              "label": "町民バス令和8年4月1日改定（75歳以上は0円、75歳未満の返納無料終了）",
               "updated": "",
-              "checked": "2026-10-06"
+              "checked": "2026-12-24"
             }
           ],
-          "current": "needs_confirmation"
+          "current": "document_checked"
         }
       ],
       "sources": [
@@ -801,22 +809,22 @@
           "url": "https://www.town.meiwa.mie.jp/kurashi/doro_kotsu/chomin_bus/2536.html",
           "label": "町民バスの身体障がい者等割引",
           "updated": "",
-          "checked": "2026-10-06"
+          "checked": "2026-12-24"
         },
         {
           "url": "https://www.town.meiwa.mie.jp/main/soshiki/bousai/tiikiseisakuanzen/koutsuu/4456.html",
           "label": "町民バス令和8年4月1日改定（75歳未満の返納無料終了）",
           "updated": "",
-          "checked": "2026-10-06"
+          "checked": "2026-12-24"
         }
       ],
-      "flag": "更新日のない案内のため、現行性は防災安全課（0596-52-7110）で確認してください。 75歳未満の免許返納者の無料運賃は2026年4月1日終了し、200円に改定。県サポート一覧に残る返納無料の案内とは異なるため、町の改定案内を優先。"
+      "flag": "75歳未満の免許返納者の無料運賃は2026年4月1日に終了し200円に改定（町の改定案内）。県サポート一覧に残る返納無料の案内とは異なるため、町の改定案内を優先。"
     },
     {
       "slug": "odai",
       "name": "大台町",
       "status": "active",
-      "summary": "町内在住70歳以上は町営バス・対象三重交通バスが片道100円になります。",
+      "summary": "町内在住70歳以上は町営バスが片道100円になります。三重交通大杉線の町内区間は、町内在住者が町営バスと同額になる補助があります（年齢要件の記載なし）。",
       "programs": [
         {
           "name": "町営バス運賃減額",
@@ -833,33 +841,35 @@
               "url": "https://www.odaitown.jp/soshiki/yakuba/8/4/7_2/2294.html",
               "label": "大台町営バスについて",
               "updated": "2026-05-22",
-              "checked": "2026-10-06"
+              "checked": "2026-12-24"
             }
           ],
           "current": "document_checked"
         },
         {
-          "name": "三重交通路線バス町内運賃負担（高齢者）",
+          "name": "三重交通路線バス町内運賃負担",
           "kind": "discount",
-          "age_min": 70,
-          "eligibility": "町内に住所がある満70歳以上で、対象区間の町内バス停間で乗降する人。",
+          "age_min": null,
+          "eligibility": "町内に住所がある人、または町内の学校に通う高校生（年齢要件の記載なし）。対象区間の町内バス停間で乗降する場合に限る。",
           "benefit": "町が運賃の一部を負担し町営バスと同額に。",
           "fare": "片道100円。正規運賃が軽減後運賃より低い場合は正規運賃。",
           "routes": "三重交通大杉線『三瀬谷～栃原駅口』間の町内乗降。",
           "apply": "生活環境課・各出張所へ本人確認書類を持参し乗車補助券を申請。",
-          "notes": [],
+          "notes": [
+            "町営バスの高齢者向け減額（70歳以上）とは別の制度で、案内に年齢要件はありません。"
+          ],
           "sources": [
             {
               "url": "https://www.odaitown.jp/soshiki/yakuba/8/4/7_2/2294.html",
               "label": "大台町営バスについて",
               "updated": "2026-05-22",
-              "checked": "2026-10-06"
+              "checked": "2026-12-24"
             },
             {
               "url": "https://www.odaitown.jp/soshiki/yakuba/8/4/7_2/2296.html",
               "label": "三重交通路線バス運賃負担事業について",
               "updated": "2025-04-28",
-              "checked": "2026-10-06"
+              "checked": "2026-12-24"
             }
           ],
           "current": "needs_confirmation"
@@ -870,16 +880,16 @@
           "url": "https://www.odaitown.jp/soshiki/yakuba/8/4/7_2/2294.html",
           "label": "大台町営バスについて",
           "updated": "2026-05-22",
-          "checked": "2026-10-06"
+          "checked": "2026-12-24"
         },
         {
           "url": "https://www.odaitown.jp/soshiki/yakuba/8/4/7_2/2296.html",
           "label": "三重交通路線バス運賃負担事業について",
           "updated": "2025-04-28",
-          "checked": "2026-10-06"
+          "checked": "2026-12-24"
         }
       ],
-      "flag": "三重交通支援は2025年4月案内のため現在の対象停留所・利用方法は生活環境課（0598-82-3787）で確認してください。"
+      "flag": "公式で要確認：三重交通路線バス運賃負担は2025年4月28日更新の案内のため、現在の受付・対象停留所・利用方法を生活環境課（0598-82-3787）へ確認してください。"
     },
     {
       "slug": "ise",
@@ -1132,7 +1142,7 @@
           "url": "https://www.town.taiki.mie.jp/kurashi_tetsuzuki/doro_kotsu/kokyokotsu/968.html",
           "label": "Cバス",
           "updated": "2026-01-21",
-          "checked": "2026-10-06"
+          "checked": "2026-12-24"
         }
       ],
       "flag": "高齢者タクシー助成はバス対象外。高齢者固有の支援は健康福祉課0598-86-2216へ確認。"
@@ -1158,7 +1168,7 @@
               "url": "https://www.town.minamiise.lg.jp/admin/kotsu/3313.html",
               "label": "町営バスについて",
               "updated": "2026-04-27",
-              "checked": "2026-10-06"
+              "checked": "2026-12-24"
             }
           ],
           "current": "document_checked"
@@ -1178,7 +1188,7 @@
               "url": "https://www.town.minamiise.lg.jp/admin/kurashi/bus/1086.html",
               "label": "デマンドバスについて",
               "updated": "2026-04-24",
-              "checked": "2026-10-06"
+              "checked": "2026-12-24"
             }
           ],
           "current": "document_checked"
@@ -1189,13 +1199,13 @@
           "url": "https://www.town.minamiise.lg.jp/admin/kotsu/3313.html",
           "label": "町営バスについて",
           "updated": "2026-04-27",
-          "checked": "2026-10-06"
+          "checked": "2026-12-24"
         },
         {
           "url": "https://www.town.minamiise.lg.jp/admin/kurashi/bus/1086.html",
           "label": "デマンドバスについて",
           "updated": "2026-04-24",
-          "checked": "2026-10-06"
+          "checked": "2026-12-24"
         }
       ],
       "flag": "購入窓口・有効期間の起算及び2024年度案内にあった4,000円共通券の現行販売は環境生活課0599-66-1154へ確認。"
@@ -1276,13 +1286,13 @@
               "url": "https://www.city.owase.lg.jp/0000020490.html",
               "label": "ふれあいバス運賃割引制度",
               "updated": "2026-09-29",
-              "checked": "2026-10-06"
+              "checked": "2026-12-24"
             },
             {
               "url": "https://www.city.owase.lg.jp/0000024920.html",
               "label": "65歳以上等の運賃無料化",
               "updated": "2026-08-07",
-              "checked": "2026-10-06"
+              "checked": "2026-12-24"
             }
           ],
           "current": "document_checked"
@@ -1302,7 +1312,7 @@
               "url": "https://www.city.owase.lg.jp/0000020490.html",
               "label": "ふれあいバス運賃割引制度",
               "updated": "2026-09-29",
-              "checked": "2026-10-06"
+              "checked": "2026-12-24"
             }
           ],
           "current": "document_checked"
@@ -1313,13 +1323,13 @@
           "url": "https://www.city.owase.lg.jp/0000020490.html",
           "label": "ふれあいバス運賃割引制度",
           "updated": "2026-09-29",
-          "checked": "2026-10-06"
+          "checked": "2026-12-24"
         },
         {
           "url": "https://www.city.owase.lg.jp/0000024920.html",
           "label": "65歳以上等の運賃無料化",
           "updated": "2026-08-07",
-          "checked": "2026-10-06"
+          "checked": "2026-12-24"
         }
       ],
       "flag": "返納割引の年齢・住所条件は市長公室企画調整係0597-23-8134へ確認。"
@@ -1335,13 +1345,13 @@
           "url": "https://www.city.kumano.lg.jp/life/?content=563",
           "label": "熊野市バスについて",
           "updated": "2025-07-17",
-          "checked": "2026-10-06"
+          "checked": "2026-12-24"
         },
         {
           "url": "https://www.city.kumano.lg.jp/assets/images/content/content_20250814_133447.pdf",
           "label": "熊野古道瀞流荘線運賃表",
           "updated": "",
-          "checked": "2026-10-06"
+          "checked": "2026-12-24"
         }
       ],
       "flag": "市バス案内は2025年7月、運賃表の更新日なし。市長公室企画・調整係0597-89-4111（内線313）へ現行支援の有無を確認。"
@@ -1361,13 +1371,15 @@
           "fare": "普通運賃の半額。",
           "routes": "コミュニティバスいこかバス及び自主運行バス河合線。",
           "apply": "運賃支払時に運転経歴証明を提示。",
-          "notes": [],
+          "notes": [
+            "河合線は2026年12月14日に普通運賃を200円から210円へ改定する案内が町にあります（意見募集、2026年10月6日掲載）。返納者の半額割引の扱いは未確認。"
+          ],
           "sources": [
             {
               "url": "https://www.pref.mie.lg.jp/ANZEN/HP/m0053500172_00001.htm",
               "label": "サポートみえ自治体欄（令和7年4月30日現在）",
               "updated": "",
-              "checked": "2026-10-06"
+              "checked": "2026-12-24"
             }
           ],
           "current": "needs_confirmation"
@@ -1378,10 +1390,16 @@
           "url": "https://www.pref.mie.lg.jp/ANZEN/HP/m0053500172_00001.htm",
           "label": "サポートみえ自治体欄（令和7年4月30日現在）",
           "updated": "",
-          "checked": "2026-10-06"
+          "checked": "2026-12-24"
+        },
+        {
+          "url": "https://www.town.mie-kihoku.lg.jp/2026/10/06/25861/",
+          "label": "河合線の運賃改定に関する意見の募集",
+          "updated": "2026-10-06",
+          "checked": "2026-12-24"
         }
       ],
-      "flag": "県の2025年4月30日現在一覧で確認。現行条件は企画課0597-46-3113へ確認。えがお65歳回数券は公式がタクシー的交通と説明しバス明記がないため対象外。"
+      "flag": "公式で要確認：いこかバス・河合線の返納割引は、町の公式ページで確認できず、県の2025年4月30日現在一覧に基づきます。現在の条件は企画課（0597-46-3113）へ確認してください。えがお65歳回数券は公式がタクシー的交通と説明しバス明記がないため対象外。"
     },
     {
       "slug": "mihama",
@@ -1394,7 +1412,7 @@
           "url": "https://www.town.mihama.mie.jp/soshikikarasagasu/kenkofukushika/iryo_kenko_fukushi/3/218.html",
           "label": "御浜町福祉バスの運行について",
           "updated": "2021-03-31",
-          "checked": "2026-10-06"
+          "checked": "2026-12-24"
         }
       ],
       "flag": "2021年3月の案内では高齢者等の生活交通が目的だが、利用者に年齢制限の記載なし。現行の条件・支援有無は健康福祉課05979-3-0515へ確認。"

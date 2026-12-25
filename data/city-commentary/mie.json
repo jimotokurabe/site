@@ -104,5 +104,196 @@
         "location": "料金について"
       }
     ]
+  },
+  "mie:meiwa": {
+    "status": "approved",
+    "checked": "2026-12-21",
+    "scope": "町・市の案内本文。",
+    "paragraphs": [
+      {
+        "text": "町民バスは2026年4月から斎宮・御糸、大淀・明星の2ルートに変わりました。75歳以上は無料ですが、75歳未満の免許返納者は1乗車200円です。",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "明和町「町民バス」の改定について",
+        "url": "https://www.town.meiwa.mie.jp/main/soshiki/bousai/tiikiseisakuanzen/koutsuu/4456.html",
+        "location": "案内本文"
+      }
+    ]
+  },
+  "mie:kumano": {
+    "status": "approved",
+    "checked": "2026-12-21",
+    "scope": "町・市の案内本文。",
+    "paragraphs": [
+      {
+        "text": "乗合タクシーは電話予約制です。初便は前日まで、2便目以降は運行時刻の40分前までに予約します。市の案内は2023年更新のため、現在の運行は市に確認してください。",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "熊野市「乗合タクシーについて」",
+        "url": "https://www.city.kumano.lg.jp/life/?content=217",
+        "location": "案内本文"
+      }
+    ]
+  },
+  "mie:minamiise": {
+    "status": "approved",
+    "checked": "2026-12-21",
+    "scope": "町・市の案内本文。",
+    "paragraphs": [
+      {
+        "text": "デマンドバスは電話予約制で、利用日の7日前から予約できます。午前8〜9時に乗る場合は前日までに予約し、年間利用券を使うときは運転手に提示します。",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "南伊勢町「デマンドバスについて」",
+        "url": "https://www.town.minamiise.lg.jp/admin/shoshiki/kankyou/seikatsu/bus/505.html",
+        "location": "案内本文"
+      }
+    ]
+  },
+  "mie:kihoku": {
+    "status": "approved",
+    "checked": "2026-12-24",
+    "scope": "自治体公式案内本文。",
+    "paragraphs": [
+      {
+        "text": "えがおは町内の移動に利用できます。午前7時〜8時30分と午後5時30分〜8時の運行は、前日までの予約が必要です。案内ページに更新日がないため、65歳以上限定の回数券など現在の扱いは企画課に確認してください。",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "紀北町「えがお」のご利用について",
+        "url": "https://www.town.mie-kihoku.lg.jp/2022/12/12/190/",
+        "location": "案内本文"
+      }
+    ]
+  },
+  "mie:kuwana": {
+    "status": "approved",
+    "checked": "2026-12-24",
+    "scope": "自治体公式案内本文。",
+    "paragraphs": [
+      {
+        "text": "K-バスの返納者割引回数券は13枚綴り1,000円です。購入時には運転経歴証明書を提示し、乗車時にも携帯します。市の案内に更新日がないため、現在の受付は公式で要確認です（MaaS推進室0594-24-1425）。",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "桑名市「K-バス運転免許証返納者割引回数券」",
+        "url": "https://www.city.kuwana.lg.jp/documents/681/r20901_s.pdf",
+        "location": "案内本文"
+      }
+    ]
+  },
+  "mie:mihama": {
+    "status": "approved",
+    "checked": "2026-12-21",
+    "scope": "自治体公式案内本文。",
+    "paragraphs": [
+      {
+        "text": "新タクシー料金助成は町内発着の利用が対象です。2026年10月から2027年3月まで有効の助成券は自己負担300円で利用できます。申請は企画課にお問い合わせください。",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "御浜町「新タクシー料金助成事業」",
+        "url": "https://www.town.mihama.mie.jp/kurashinojoho/doro_kotsu/1801.html",
+        "location": "案内本文"
+      }
+    ]
+  },
+  "mie:odai": {
+    "status": "approved",
+    "checked": "2026-12-24",
+    "scope": "自治体公式案内本文。",
+    "paragraphs": [
+      {
+        "text": "町営バスの廃止代替路線は年中無休です。南岸中心路線は方面によって運行日が異なり、土日祝日などは運休します。",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "text": "三重交通大杉線の三瀬谷〜栃原駅口は、町内のバス停で乗り降りする場合に、乗車補助券で町営バスと同額になります。案内に年齢の条件はありませんが、2025年4月の更新のため、現在の受付は公式で要確認です（生活環境課0598-82-3787）。",
+        "sources": [
+          2
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "大台町「大台町営バスについて」",
+        "url": "https://www.odaitown.jp/soshiki/yakuba/8/4/7_2/2294.html",
+        "location": "案内本文"
+      },
+      {
+        "label": "大台町「三重交通路線バス運賃負担事業について」",
+        "url": "https://www.odaitown.jp/soshiki/yakuba/8/4/7_2/2296.html",
+        "location": "案内本文"
+      }
+    ]
+  },
+  "mie:owase": {
+    "status": "approved",
+    "checked": "2026-12-21",
+    "scope": "自治体公式案内本文。",
+    "paragraphs": [
+      {
+        "text": "市内に住所のある65歳以上の人は、フリーパスを事前申請し、降車時に提示するとふれあいバスの運賃が無料になります。",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "尾鷲市「ふれあいバス運賃割引制度」",
+        "url": "https://www.city.owase.lg.jp/0000020490.html",
+        "location": "案内本文"
+      }
+    ]
+  },
+  "mie:suzuka": {
+    "status": "approved",
+    "checked": "2026-12-21",
+    "scope": "自治体公式案内本文。",
+    "paragraphs": [
+      {
+        "text": "C-BUSは後ろのドアから乗り、前のドアから降ります。現金の場合は乗車時に整理券を取り、降車時に運賃と一緒に入れます。",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "鈴鹿市「コミュニティバス（C-BUS）」",
+        "url": "https://www.city.suzuka.lg.jp/shisei/cityprofile/1004196/1009619.html",
+        "location": "案内本文"
+      }
+    ]
   }
 }
