@@ -461,9 +461,16 @@ def generate_pages(data, draft=True):
             f'{name}の掲載市町村から、日常ごみ・粗大ごみの支援と相談先を確認できます。',draft=draft,is_index=True)
     for city in data.get('cities', []):
         relative = _slug(city)
+        title_text = f'{city["name"]}でごみを運び出せないとき｜じもとくらべ'
+        description_text = f'{city["name"]}の日常ごみ支援、粗大ごみ収集、室内搬出、自己搬入の条件と相談先。'
+        if relative == 'kyoto-gomi-support/kyoto.html':
+            # 2026-12-26 検索の掲載順位は12位で説明文が短かったため具体化。室内搬出は本文のとおり「市制度は未確認」と書く
+            title_text = '京都市でごみを運び出せないとき｜玄関先収集・粗大ごみ・持込の条件｜じもとくらべ'
+            description_text = ('京都市でごみを自分で運び出せないときの選び方。玄関先までの収集支援、粗大ごみの出し方、クリーンセンターへの持込の条件と相談先を確認できます。'
+                                '室内からの搬出は、市の制度を確認できていません。')
         pages[relative] = _finish(_city_main(city, sources, '../gomi-support.html', data.get('checked'), bool(data.get('human_reviewed'))), relative,
-                                  f'{city["name"]}でごみを運び出せないとき｜じもとくらべ',
-                                  f'{city["name"]}の日常ごみ支援、粗大ごみ収集、室内搬出、自己搬入の条件と相談先。',
+                                  title_text,
+                                  description_text,
                                   draft=draft,
                                   draft_note=f'{city["name"]}のごみ出し支援の調査用情報です。調査基準日：{data.get("checked") or "未記載"}。')
     return pages
