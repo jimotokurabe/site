@@ -37,6 +37,10 @@ recent_changes = load_changes(ROOT, records)
 
 SIZEJS="""function applySize(size){const big=size==='large';document.documentElement.classList.toggle('large',big);document.querySelectorAll('[data-size]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.size===(big?'large':'normal'))));}try{applySize(sessionStorage.getItem('jk-national-size')||'normal');}catch(e){}document.querySelectorAll('[data-size]').forEach(b=>b.addEventListener('click',()=>{applySize(b.dataset.size);try{sessionStorage.setItem('jk-national-size',b.dataset.size);}catch(e){}}));"""
 
+# 2026-12-26 検索の表示回数が多くCTRが低かった県の題名・説明文（調査/2026-12-24_検索タイトル説明文_下準備.md）。
+# 兵庫は下で個別に決める。ほかの県の定型文は変えていない。
+SEARCH_TITLE_PREFS={'kanagawa','aichi','tochigi','saitama','hokkaido','mie','yamagata','tokyo','chiba','kumamoto','gifu','hiroshima','fukuoka','shizuoka'}
+
 def shell(title,body,script='',description=''):
  return f'''<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>{e(title)}｜じもとくらべ</title><meta name="description" content="{e(description)}"><link rel="stylesheet" href="assets/warm-shared.css?v=conversation-20261009"><link rel="stylesheet" href="assets/warm-navigation.css"></head><body><a href="#main" class="skip">本文へ移動</a><div class="draft">全国版・未公開プレビュー ／ 制度の内容は既存の掲載記録を使用</div><div class="wrap"><header class="mast"><a class="brand" href="index.html">じもと<span>くらべ</span></a><div class="size" role="group" aria-label="文字の大きさ"><span>文字の大きさ</span><button data-size="normal" aria-pressed="true" type="button">標準</button><button data-size="large" aria-pressed="false" type="button">大きく</button></div></header><main id="main">{body}</main><footer><p>制度ごとに対象条件・出典・確認日を確認し、申請前に公式窓口の最新の案内をお確かめください。</p><p>掲載範囲は市町村によって異なります。掲載がないことは、制度がないことを意味しません。</p><a href="index.html">トップへ</a></footer></div>{family_dialog()}<script>{SIZEJS}{script}</script><script src="assets/warm-experience.js?v=analytics-20261016" defer></script></body></html>'''
 LABEL_HELP = 'ラベルは掲載情報に基づく目印です。対象年齢・申請期限などは詳細で確認してください。「要確認」は現行性などの確認が必要な情報です。ラベルがないことは制度がないことを意味しません。県共通の割引だけの場合は「返納特典あり」に含めません。'
@@ -113,8 +117,12 @@ for p,d in prefs.items():
  unit=d['pref'].get('unit','市区町村')
  title=name+str(len(cs))+unit+'の免許返納特典・交通支援を比較｜金額・対象条件'
  description=name+str(len(cs))+unit+'の免許返納特典、バス助成・敬老パス、タクシー支援を比較。金額・本人負担・対象条件・出典と確認日を一覧で確認し、名前や地域で絞り込めます。'
+ if p in SEARCH_TITLE_PREFS:
+  title=f'{name}の免許返納特典｜{len(cs)}{unit}の支援を比較'
+  description=(f'{name}の免許返納で受けられる特典や、バス助成・敬老パス、タクシー支援を{len(cs)}{unit}ごとに比較。'
+               '金額・対象条件・申請先を、公式ページで確認した日付つきで一覧にしています。')
  if p=='hyogo':
-  title='兵庫県の免許返納特典まとめ｜41市町の支援・県内の割引・手続き'
+  title='兵庫県の免許返納特典｜41市町の支援・県内の協賛割引'
   description='兵庫県41市町の免許返納特典を、金額・対象年齢・申請条件で一覧比較。運転経歴証明書で受けられる県内の協賛割引と、免許返納の窓口・必要書類も確認できます。'
   intro=BeautifulSoup(body,'html.parser')
   header=intro.select_one('.pref-intro')

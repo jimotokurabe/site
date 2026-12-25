@@ -141,9 +141,14 @@ def bus_page(pref_data, bus, draft, shell, jdate):
     description = f"{pref['name']}の高齢者バス助成・敬老パスを対象、料金、使える路線、申し込みで比較。{total}{pref['unit']}の公式資料を調査し、未確認の点も表示。{jdate(bus['checked'])}確認。"
     heading = '高齢者のバス代、<br>住むまちでどう違う？'
     search_answer = ""
+    if pref["id"] in ("gifu", "kagoshima"):
+        # 2026-12-26 検索の表示が多くCTRが低かったため、題名を利用者の言葉に合わせた（数字は本文にあるものだけ）
+        title = f"{pref['name']}の{'敬老パス・高齢者バス助成' if pref['id'] == 'gifu' else '高齢者バス助成'}｜{total}{pref['unit']}{'を比較' if pref['id'] == 'gifu' else 'の対象・料金を比較'}｜じもとくらべ"
+        description = (f"{pref['name']}{total}{pref['unit']}の高齢者バス助成・敬老パスを、対象・料金・使える路線・申し込み方法で比較。"
+                       "各市町村の公式ページで確認した内容を載せ、古い資料による条件・金額は「未確認」と表示します。")
     if pref["id"] == "hyogo":
-        title = "兵庫県の高齢者バス割引・敬老パス｜対象年齢・運賃を41市町で比較｜じもとくらべ"
-        description = "兵庫県41市町の高齢者バス運賃助成、敬老パス、バス券を比較。対象年齢・自己負担・路線・申請方法と、尼崎市の乗車払カードのチャージ先を確認できます。"
+        title = "兵庫県の敬老パス・バス割引｜41市町を比較｜じもとくらべ"
+        description = "兵庫県41市町の高齢者バス運賃助成、敬老パス、バス券を比較。対象年齢・自己負担・路線・申請方法を市町ごとに確認でき、尼崎市の乗車払カードのチャージ先も案内します。"
         heading = "兵庫県の高齢者バス割引・敬老パス"
         search_answer = """<section class="answer" aria-labelledby="bus-search-h">
 <h2 id="bus-search-h">何歳から・いくらで乗れる？ 市町ごとに確認</h2>
@@ -152,8 +157,8 @@ def bus_page(pref_data, bus, draft, shell, jdate):
 <p>尼崎市の乗車払カードは、市内の阪神バス営業所やバス車内でチャージできます。入金単位や上限は<a href="https://faq.city.amagasaki.hyogo.jp/faq/detail.aspx?id=1608">尼崎市の乗車払カードの案内</a>で確認できます。</p>
 </section>"""
     elif pref["id"] == "kyoto":
-        title = "京都府の高齢者バス割引・敬老乗車証｜対象年齢・負担金・路線｜じもとくらべ"
-        description = "京都市の敬老乗車証（フリーパス証・敬老バス回数券）と、京都府26市町村の高齢者バス助成の掲載状況を案内。対象年齢、負担金、使える路線、申請方法を市町村ごとに確認できます。"
+        title = "京都府の敬老乗車証・高齢者バス助成｜じもとくらべ"
+        description = "京都市の敬老乗車証（フリーパス証・敬老バス回数券）と、府内26市町村の高齢者バス助成の掲載状況を案内。対象年齢・負担金・路線・申請方法を、公式ページで確認した内容で比べられます。"
         heading = "京都府の高齢者バス割引・敬老乗車証"
         search_answer = """<section class="answer" aria-labelledby="bus-search-h">
 <h2 id="bus-search-h">京都市の敬老乗車証と市町村ごとのバス助成</h2>
