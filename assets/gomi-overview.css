@@ -1,0 +1,15 @@
+.gomi-overview{padding:24px;margin:28px 0;background:#fffef9;border:1px solid #d6ddce;border-radius:12px}
+.gomi-overview h3{font-size:1.05rem;margin:20px 0 8px}
+.gomi-overview ul{margin:0;padding-left:1.3em;line-height:1.85}
+.gomi-overview li+li{margin-top:6px}
+.gomi-overview details{margin:8px 0}
+.gomi-overview summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center}
+.gomi-cmp-wrap{overflow-x:auto;border:1px solid #d6ddce;border-radius:8px}
+.gomi-cmp{border-collapse:collapse;min-width:900px;width:100%;font-size:.88rem;line-height:1.7}
+.gomi-cmp caption{text-align:left;padding:8px 10px;font-weight:700}
+.gomi-cmp th,.gomi-cmp td{padding:8px 10px;border-top:1px solid #e3e7df;text-align:left;vertical-align:top}
+.gomi-cmp thead th{background:#e8efe3}
+.gomi-cmp tbody th{white-space:nowrap}
+.gomi-cmp-nf{background:#f8eee1}.gomi-cmp-none{color:#687365}
+@media(max-width:650px){.gomi-overview{padding:18px 16px}}
+.gomi-prefecture,.gomi-prefecture>*{min-width:0}.gomi-cmp thead th:nth-child(n+2):nth-child(-n+5){min-width:6.5em}.gomi-cmp td:nth-child(6),.gomi-cmp td:nth-child(7){min-width:16em}.gomi-cmp td:nth-child(n+2):nth-child(-n+5){white-space:nowrap}
