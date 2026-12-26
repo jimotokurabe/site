@@ -316,10 +316,6 @@ def _index_main(data):
 <aside class="gomi-unlisted" id="gomi-unlisted" tabindex="-1"><h2>お住まいの地域が未掲載のとき</h2><p>未掲載でも、支援制度がないという意味ではありません。</p><p>自治体のごみ担当窓口へ「ごみをどこまで運べるか」を伝えてご相談ください。</p><a href="#prefectures">都道府県の一覧へ戻る ↑</a></aside></div>'''
 
 
-# 見本：本文を厚くする県（非公開の検証用。全県へ広げるときは空でなく None 判定に変える）
-OVERVIEW_PREFS = {'hyogo'}
-
-
 def _service_of(city, kind):
     return next((s for s in city.get('services', []) if s.get('kind') == kind), None)
 
@@ -340,37 +336,69 @@ def _kind_status(service):
     return ('記載あり', 'ok')
 
 
+def _missing_fields(service):
+    """公式案内に記載のなかった項目（not_stated / not_found など、explicit 以外）の見出し。"""
+    out = []
+    for key in FIELD_ORDER:
+        item = (service.get('fields') or {}).get(key)
+        if item is None or item.get('state') in ('explicit', 'explicit_exclusion'):
+            continue
+        out.append(FIELD_LABELS[key])
+    return out
+
+
 def _prefecture_overview(pid, cities, sources):
     name = _pref_name(pid)
     source_map = {x['id']: x for x in sources}
     n = len(cities)
+    one = n == 1
     names = '、'.join(c['name'] for c in cities)
     dates = sorted({s['checked'] for c in cities for s in c.get('services', []) if s.get('checked')})
     span = f'{dates[0]}〜{dates[-1]}' if len(dates) > 1 else (dates[0] if dates else '未記載')
-    # 1) 県ごとの説明
+
+    def link(c, frag=''):
+        return f'<a href="{_e(_slug(c).split("/", 1)[1])}{frag}">{_e(c["name"])}</a>'
+
+    # 1) 県ごとの説明（制度の見方・対象になりやすい品目・申請の流れ）
     kind_items = []
     for kind in KIND_ORDER:
-        have = sum(1 for c in cities if (_kind_status(_service_of(c, kind))[1] == 'ok'))
-        kind_items.append(f'<li><strong>{_e(KIND_LABELS[kind])}</strong>（{_e(ROUTE_SHORT[kind][1])}）：公式ページに記載があった市町は{have}／{n}市町</li>')
+        if one:
+            svc = _service_of(cities[0], kind)
+            label = _kind_status(svc)[0]
+            detail = f'{_e(svc.get("name", ""))}：{label}' if svc else label
+            kind_items.append(f'<li><strong>{_e(KIND_LABELS[kind])}</strong>（{_e(ROUTE_SHORT[kind][1])}）：{detail}</li>')
+        else:
+            have = sum(1 for c in cities if _kind_status(_service_of(c, kind))[1] == 'ok')
+            kind_items.append(f'<li><strong>{_e(KIND_LABELS[kind])}</strong>（{_e(ROUTE_SHORT[kind][1])}）：公式ページに記載があった市町は{have}／{n}市町</li>')
     scope_rows, flow_rows = [], []
     for c in cities:
         d = _service_of(c, 'daily_support')
         scope, app = _field_text(d, 'waste_scope'), _field_text(d, 'application')
-        link = f'<a href="{_e(_slug(c).split("/", 1)[1])}#daily_support">{_e(c["name"])}</a>'
         if d is None:
-            scope_rows.append(f'<li>{link}：日常のごみ出し支援は調査データに掲載なし</li>')
-            flow_rows.append(f'<li>{link}：日常のごみ出し支援は調査データに掲載なし</li>')
+            scope_rows.append(f'<li>{link(c)}：日常のごみ出し支援は調査データに掲載なし</li>')
+            flow_rows.append(f'<li>{link(c)}：日常のごみ出し支援は調査データに掲載なし</li>')
             continue
-        scope_rows.append(f'<li>{link}（{_e(d.get("name", ""))}）：{_e(scope) if scope else "公式案内に記載なし、または未確認"}</li>')
-        flow_rows.append(f'<li>{link}（{_e(d.get("name", ""))}）：{_e(app) if app else "公式案内に記載なし、または未確認"}</li>')
-    intro = (f'<section class="gomi-overview" id="overview"><h2>{_e(name)}のごみ出し支援の見方</h2>'
-             f'<p>このページでは、{_e(name)}の{n}市町（{_e(names)}）について、各市町の公式ページで確かめた内容を同じ項目で並べています。'
-             f'確認日は{_e(span)}です。制度の有無や条件は市町ごとに異なり、一覧にない市町に制度がないという意味ではありません。</p>'
+        head = f'{link(c, "#daily_support")}（{_e(d.get("name", ""))}）'
+        scope_rows.append(f'<li>{head}：{_e(scope) if scope else "公式案内に記載なし、または未確認"}</li>')
+        flow_rows.append(f'<li>{head}：{_e(app) if app else "公式案内に記載なし、または未確認"}</li>')
+    if one:
+        c = cities[0]
+        lead = (f'このページには、{_e(name)}のうち{_e(c["name"])}（{_e(c["kana"])}）を掲載しています。{_e(c["name"])}の公式ページで確かめた内容を、ほかの地域と同じ項目で並べています。'
+                f'確認日は{_e(span)}です。{_e(name)}のほかの市町村は、今回の調査データに載せていません。載っていない市町村に制度がないという意味ではないため、お住まいの市町村のごみ担当窓口へ確認してください。')
+    else:
+        lead = (f'このページでは、{_e(name)}の{n}市町（{_e(names)}）について、各市町の公式ページで確かめた内容を同じ項目で並べています。'
+                f'確認日は{_e(span)}です。制度の有無や条件は市町ごとに異なり、一覧にない市町に制度がないという意味ではありません。')
+    reading = ('<h3>制度の読み方</h3><ul>'
+               '<li>玄関先まで運べることと、自治体の指定する屋外まで出せることは、同じとは限りません。分からない場合は無理に運ばず、窓口へ回収場所を確認してください。</li>'
+               '<li>日常のごみ出し支援は、多くの自治体で申請と事前の確認が要ります。対象のごみの種類や、粗大ごみが含まれるかは自治体ごとに違います。</li>'
+               '<li>「記載なし」「見つからず」は、公式ページに書かれていなかった、または今回確認した資料で見つからなかったという意味です。制度がない・無料・利用できるとは決まりません。</li></ul>')
+    intro = (f'<section class="gomi-overview" id="overview"><h2>{_e(name)}のごみ出し支援の見方</h2><p>{lead}</p>{reading}'
              f'<h3>4つの経路ごとの掲載状況</h3><ul>{"".join(kind_items)}</ul>'
              f'<h3>日常のごみ出し支援で対象になるごみ（公式ページの記載）</h3><ul>{"".join(scope_rows)}</ul>'
              f'<h3>日常のごみ出し支援の申込みの流れ（公式ページの記載）</h3><ul>{"".join(flow_rows)}</ul>'
              f'<p class="gomi-note">上の文は各市町の公式ページの記載を調査データから転記したものです。詳しい条件・費用は各市町のページと公式出典で確認してください。</p></section>')
-    # 2) 比較
+
+    # 2) 比較（県内の市町の違い／1件の県はその市の確認状況）
     head = ''.join(f'<th scope="col">{_e(KIND_LABELS[k])}</th>' for k in KIND_ORDER) + '<th scope="col">日常支援の費用</th><th scope="col">日常支援の相談・申込先</th>'
     rows = []
     for c in cities:
@@ -382,13 +410,32 @@ def _prefecture_overview(pid, cities, sources):
         fee, contact = _field_text(d, 'fees'), _field_text(d, 'contact')
         cells += f'<td>{_e(fee) if fee else "記載なし"}</td><td>{_e(contact) if contact else "記載なし"}</td>'
         rows.append(f'<tr><th scope="row"><a href="{_e(_slug(c).split("/", 1)[1])}">{_e(c["name"])}</a></th>{cells}</tr>')
-    fee_n = sum(1 for c in cities if _field_text(_service_of(c, 'daily_support'), 'fees'))
-    nf = [c['name'] for c in cities if _kind_status(_service_of(c, 'bulky_carry_support'))[1] == 'nf']
-    nf_text = (f'粗大ごみの室内搬出は、{_e("、".join(nf))}で今回確認した資料では見つかっていません（制度がないと断定するものではありません）。' if nf else '')
-    compare = (f'<section class="gomi-overview" id="compare"><h2>{_e(name)}内の市町の違い</h2>'
-               f'<p>表の「記載あり」は公式ページに制度の記載があったこと、「見つからず」は今回確認した資料で見つからなかったこと、「掲載なし」は調査データに載せていないことを表します。日常のごみ出し支援の費用が公式案内に書かれていた市町は{fee_n}／{n}市町です。書かれていない市町は「記載なし」と表示しています。{nf_text}</p>'
-               f'<div class="gomi-cmp-wrap" tabindex="0" role="region" aria-label="{_e(name)}の市町比較表（横にスクロールできます）"><table class="gomi-cmp"><caption>{_e(name)}の市町別の掲載状況</caption>'
+    legend = '表の「記載あり」は公式ページに制度の記載があったこと、「見つからず」は今回確認した資料で見つからなかったこと、「掲載なし」は調査データに載せていないことを表します。'
+    if one:
+        title, text = f'{_e(cities[0]["name"])}の確認状況', legend
+    else:
+        fee_n = sum(1 for c in cities if _field_text(_service_of(c, 'daily_support'), 'fees'))
+        nf = [c['name'] for c in cities if _kind_status(_service_of(c, 'bulky_carry_support'))[1] == 'nf']
+        nf_text = (f'粗大ごみの室内搬出は、{_e("、".join(nf))}で今回確認した資料では見つかっていません（制度がないと断定するものではありません）。' if nf else '')
+        title = f'{_e(name)}内の市町の違い'
+        text = f'{legend}日常のごみ出し支援の費用が公式案内に書かれていた市町は{fee_n}／{n}市町です。書かれていない市町は「記載なし」と表示しています。{nf_text}'
+    compare = (f'<section class="gomi-overview" id="compare"><h2>{title}</h2><p>{text}</p>'
+               f'<div class="gomi-cmp-wrap" tabindex="0" role="region" aria-label="{_e(name)}の比較表（横にスクロールできます）"><table class="gomi-cmp"><caption>{_e(name)}の掲載状況</caption>'
                f'<thead><tr><th scope="col">市町</th>{head}</tr></thead><tbody>{"".join(rows)}</tbody></table></div></section>')
+
+    # 2b) 公式案内に記載のなかった項目の確認一覧（残す）
+    miss_items = []
+    for c in cities:
+        lines = []
+        for s in c.get('services', []):
+            m = _missing_fields(s)
+            if m:
+                lines.append(f'<li>{_e(KIND_LABELS.get(s.get("kind"), s.get("kind")))}（{_e(s.get("name", ""))}）：{_e("、".join(m))}</li>')
+        if lines:
+            miss_items.append(f'<details><summary>{_e(c["name"])}：公式案内に記載のなかった項目</summary><ul>{"".join(lines)}</ul></details>')
+    missing = (f'<section class="gomi-overview" id="overview-missing"><h2>確認できていない項目の一覧</h2>'
+               f'<p>各市町の公式ページに書かれていなかった、または今回確認した資料で見つからなかった項目です。窓口で確認してください。</p>{"".join(miss_items)}</section>') if miss_items else ''
+
     # 3) 出典
     src_items = []
     for c in cities:
@@ -404,7 +451,7 @@ def _prefecture_overview(pid, cities, sources):
         src_items.append(f'<details><summary>{_e(c["name"])}の公式出典（{len(used)}件）</summary><ul>{links}</ul></details>')
     sourcing = (f'<section class="gomi-overview" id="overview-sources"><h2>出典と確認日</h2>'
                 f'<p>上の内容はすべて、次の公式ページの記載と、調査データに記録した確認日にもとづきます。</p>{"".join(src_items)}</section>')
-    return '<link rel="stylesheet" href="../assets/gomi-overview.css">' + intro + compare + sourcing
+    return '<link rel="stylesheet" href="../assets/gomi-overview.css">' + intro + compare + missing + sourcing
 
 
 def _prefecture_main(pid, cities, sources):
@@ -425,7 +472,7 @@ def _prefecture_main(pid, cities, sources):
                         f'<details><summary>公式出典（{_e(guide["checked"])}確認）</summary><ul>{links}</ul></details></article>')
     guides = (f'<section class="gomi-first" id="daily-guides"><h2>掲載地域の日常ごみ出し支援</h2>{"".join(articles)}</section>'
               if articles else '')
-    overview = _prefecture_overview(pid, cities, sources) if pid in OVERVIEW_PREFS else ''
+    overview = _prefecture_overview(pid, cities, sources)
     return f'''<div class="gomi-page gomi-prefecture" id="prefectures" data-pref="{_e(pid)}"><nav class="gomi-breadcrumb" aria-label="現在のページ"><a href="../index.html">トップ</a><span aria-hidden="true">›</span><a href="../gomi-support.html">ごみ出し支援</a><span aria-hidden="true">›</span><span aria-current="page">{_e(name)}</span></nav><p class="gomi-kicker">ごみ出しの相談先</p><h1>{_e(name)}の市町村を選ぶ</h1><p class="gomi-lead">対象条件・費用・相談先を、地域ごとに確認できます。</p><section class="gomi-cities"><h2>掲載している市町村</h2><ul>{_city_cards(cities,local=True)}</ul></section>{overview}{guides}<p class="gomi-note">一覧にない市町村も、支援制度がないとは限りません。自治体のごみ担当窓口へご相談ください。</p><a class="gomi-pref-back" href="../gomi-support.html#prefectures">← 都道府県を選び直す</a></div>'''
 
 
