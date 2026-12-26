@@ -8420,7 +8420,7 @@
     "mie:watarai": {
       "key": "mie:watarai",
       "status": "partial",
-      "checked": "2026-10-05",
+      "checked": "2026-12-26",
       "sources": [
         {
           "url": "https://www.town.watarai.lg.jp/contents_detail.php?frmId=3504",
@@ -8429,7 +8429,7 @@
       ],
       "updates": [],
       "unresolved": [
-        "指定された町公式ページの取得が内部エラーとなり、現行の交通助成条件・金額を確認できなかった。"
+        "タクシー助成は町の案内（2026年6月18日更新）で原文確認済み。町独自の返納特典は確認できず、長寿福祉課（0596-62-1186）へ確認。"
       ]
     },
     "yamanashi:chuo": {
@@ -19404,7 +19404,7 @@
     "miyagi:kami": {
       "key": "miyagi:kami",
       "status": "partial",
-      "checked": "2026-10-05",
+      "checked": "2026-12-24",
       "sources": [
         {
           "url": "https://www.town.kami.miyagi.jp/kurashi_tetsuzuki_ijuu/takuchi_juukyo_bus/juumimbus/1364.html",
@@ -19417,7 +19417,7 @@
       ],
       "updates": [],
       "unresolved": [
-        "返納支援はリンク先PDFが根拠となるが未読のため保留。高齢者福祉ページも項目の具体条件を確認できず。"
+        "高倉線・色麻線の返納者割引は、県一覧が平成31年4月1日以降の返納に限る一方、町チラシ（2023年更新）に記載なし。現在の受付は企画財政課（0229-63-3115）へ確認。"
       ]
     },
     "aichi:mihama": {
@@ -21565,7 +21565,7 @@
     "miyagi:marumori": {
       "key": "miyagi:marumori",
       "status": "partial",
-      "checked": "2026-10-05",
+      "checked": "2026-12-24",
       "sources": [
         {
           "url": "https://www.town.marumori.miyagi.jp/reiki/reiki_honbun/c218RG00001032.html",
@@ -21597,7 +21597,7 @@
         }
       ],
       "unresolved": [
-        "返納者向け券の各券種額・枚数/有効期限の続き条文未確認。"
+        "要綱に申請窓口・券の有効期限の記載なし。返納支援の窓口と現在の受付は町役場（0224-72-2111）へ確認。"
       ]
     },
     "kumamoto:ozu": {
@@ -31581,7 +31581,7 @@
     "mie:taki": {
       "key": "mie:taki",
       "status": "hold",
-      "checked": "2026-10-05",
+      "checked": "2026-12-24",
       "sources": [
         {
           "url": "https://www.town.taki.mie.jp/life/soshiki/kenko_fukushi/koreishafukushi_kaigo/1/922.html",
@@ -31594,7 +31594,7 @@
       ],
       "updates": [],
       "unresolved": [
-        "高齢者福祉一覧に生活支援サービスはありますが、今回確認範囲で外出交通の具体条件を確認できず保留。"
+        "町営バス半額は条例（令和8年4月1日施行）と案内で確認済み。町独自の返納特典は確認できず、福祉課（0598-38-1114）へ確認。"
       ]
     },
     "kochi:tosashimizu": {
@@ -32386,7 +32386,7 @@
       "checked": "2026-10-05",
       "sources": [
         {
-          "url": "https://www.pref.miyagi.jp/documents/40612/zisyuhennnou0915.pdf",
+          "url": "https://www.pref.miyagi.jp/documents/40612/zisyuhennou08915.pdf",
           "fetch_status": 200
         },
         {
@@ -32437,7 +32437,7 @@
     "mie:tamaki": {
       "key": "mie:tamaki",
       "status": "hold",
-      "checked": "2026-10-05",
+      "checked": "2026-12-24",
       "sources": [
         {
           "url": "https://www.pref.mie.lg.jp/ANZEN/HP/m0053500172_00001.htm",
@@ -32450,7 +32450,7 @@
       ],
       "updates": [],
       "unresolved": [
-        "返納案内は県の協賛支援、町の福祉タクシーは障害・要介護条件の制度で、返納特典との関係を確定できず保留。"
+        "返納者向けは県一覧（令和08年12月14日掲載）の手数料全額補助のみ。町ページで確認できず、現在の受付は税務住民課（0596-58-8201）へ確認。"
       ]
     },
     "kumamoto:hikawa": {
@@ -34702,7 +34702,7 @@
     "miyagi:ogawara": {
       "key": "miyagi:ogawara",
       "status": "partial",
-      "checked": "2026-10-05",
+      "checked": "2026-12-24",
       "sources": [
         {
           "url": "https://www.town.ogawara.miyagi.jp/1977.htm",
@@ -34713,7 +34713,7 @@
         {
           "topic": "運転免許自主返納支援事業",
           "field": "applicable_modes",
-          "value": "すべての免許を自主返納した人は申請でき、町のデマンド型乗合タクシー利用券またはタクシー乗車券が郵送で交付されます。券の金額・枚数は確認できませんでした。",
+          "value": "すべての免許を自主返納した人は申請でき、①デマンド型乗合タクシー利用券21,600円分、②タクシー乗車券15,000円分、③デマンド7,200円分とタクシー10,000円分の組合せのいずれかが1人1回、郵送で交付されます。申請期限は取消通知書の交付日から1年。",
           "source": "https://www.town.ogawara.miyagi.jp/1977.htm",
           "evidence": "「デマンド型乗合タクシー利用券又はタクシー乗車券を郵送で交付」",
           "reviewed": true,
@@ -34721,8 +34721,7 @@
         }
       ],
       "unresolved": [
-        "交付される利用券の金額・枚数、利用期限を公式本文から確認できず。",
-        "既存の返納支援・交通情報以外の交通網や対象地域の全容は未確認。"
+        "利用券の利用期限は公式本文に記載なし。町ページの更新日は2018年5月1日で、現在の受付は総務課（0224-53-2111）へ確認。"
       ]
     },
     "ishikawa:nonoichi": {
@@ -35905,7 +35904,7 @@
     "miyagi:onagawa": {
       "key": "miyagi:onagawa",
       "status": "partial",
-      "checked": "2026-10-05",
+      "checked": "2026-12-26",
       "sources": [
         {
           "url": "https://www.town.onagawa.miyagi.jp/pdf/bus/r0803_bus_guidebook.pdf",
@@ -35928,8 +35927,7 @@
         }
       ],
       "unresolved": [
-        "福祉サービス案内は取得できたが、今回は町民バス運賃のみを補完。",
-        "既存の返納支援・交通情報以外の交通網や対象地域の全容は未確認。"
+        "外出支援サービス利用助成はガイドブック令和8年度版で原文確認済み。返納者への回数券交付は町案内に更新日なく、現在の受付は町民生活課（0225-54-3131）へ確認。"
       ]
     },
     "hokkaido:kitahiroshima": {
@@ -36070,7 +36068,7 @@
     "miyagi:murata": {
       "key": "miyagi:murata",
       "status": "partial",
-      "checked": "2026-10-05",
+      "checked": "2026-12-26",
       "sources": [
         {
           "url": "https://www.town.murata.miyagi.jp/kurashi/kostu/stuinhojyo/index.html",
@@ -36089,7 +36087,7 @@
         }
       ],
       "unresolved": [
-        "既存の返納支援・交通情報以外の交通網や対象地域の全容は未確認。"
+        "返納支援は町の資料（2025年5月）と県一覧で確認済み。通院タクシー助成も町ページで確認済み。"
       ]
     },
     "hyogo:tambasasayama": {
@@ -47858,7 +47856,7 @@
       "checked": "2026-10-05",
       "sources": [
         {
-          "url": "https://www.pref.miyagi.jp/documents/40612/zisyuhennnou0915.pdf",
+          "url": "https://www.pref.miyagi.jp/documents/40612/zisyuhennou08915.pdf",
           "fetch_status": 0
         }
       ],

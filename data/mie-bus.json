@@ -734,25 +734,31 @@
           "age_min": 70,
           "eligibility": "多気町民の満70歳以上。",
           "benefit": "普通・回数・定期の料金2分の1。",
-          "fare": "普通100円。回数券11枚1,000円、定期1か月3,000円・3か月9,000円。",
+          "fare": "通常は大人200円、回数券2,000円（11枚つづり）、定期1か月6,000円・3か月18,000円。70歳以上は半額で、普通100円、回数券1,000円、定期1か月3,000円・3か月9,000円。",
           "routes": "多気勢和線（幹線バス）。でん多の年齢割引は記載なし。",
-          "apply": "料金支払い時に身分確認できるもの提示。回数・定期は町役場・勢和振興事務所で購入。",
+          "apply": "環境生活課または勢和振興事務所で「半額免除券」の発行を受け、精算時に運転手へ提示。回数券・定期券は同じ窓口で購入。",
           "notes": [],
           "sources": [
             {
               "url": "https://www.town.taki.mie.jp/section/reiki_int/reiki_honbun/r362RG00000073.html",
               "label": "多気町町営バス設置条例（2022年4月1日施行の現行本文）",
               "updated": "",
-              "checked": "2026-10-06"
+              "checked": "2026-12-24"
             },
             {
               "url": "https://www.town.taki.mie.jp/life/soshiki/kankyo/1/490.html",
               "label": "多気町の公共交通について",
               "updated": "2024-07-16",
-              "checked": "2026-10-06"
+              "checked": "2026-12-24"
+            },
+            {
+              "url": "https://www.town.taki.mie.jp/life/soshiki/kankyo/1/489.html",
+              "label": "運賃補助等の取組について（半額免除券）",
+              "updated": "2024-03-28",
+              "checked": "2026-12-24"
             }
           ],
-          "current": "needs_confirmation"
+          "current": "document_checked"
         }
       ],
       "sources": [
@@ -760,16 +766,22 @@
           "url": "https://www.town.taki.mie.jp/section/reiki_int/reiki_honbun/r362RG00000073.html",
           "label": "多気町町営バス設置条例（2022年4月1日施行の現行本文）",
           "updated": "",
-          "checked": "2026-10-06"
+          "checked": "2026-12-24"
         },
         {
           "url": "https://www.town.taki.mie.jp/life/soshiki/kankyo/1/490.html",
           "label": "多気町の公共交通について",
           "updated": "2024-07-16",
-          "checked": "2026-10-06"
+          "checked": "2026-12-24"
+        },
+        {
+          "url": "https://www.town.taki.mie.jp/life/soshiki/kankyo/1/489.html",
+          "label": "運賃補助等の取組について（半額免除券）",
+          "updated": "2024-03-28",
+          "checked": "2026-12-24"
         }
       ],
-      "flag": "案内は2024年、条例は2022年施行の現行本文です。現在の料金・減額は環境生活課で確認してください。"
+      "flag": "町営バス設置条例（令和8年4月1日施行）と町案内（2024年7月更新）で、通常運賃200円と70歳以上半額が一致。免除券の発行窓口は環境生活課（0598-38-1152）。条例は減額「できる」規定。"
     },
     {
       "slug": "meiwa",
@@ -1110,7 +1122,7 @@
           "url": "https://kizuna.town.tamaki.mie.jp/kurashi/bus/index.html",
           "label": "元気バス",
           "updated": "",
-          "checked": "2026-10-06"
+          "checked": "2026-12-24"
         }
       ],
       "flag": "元気バス案内は更新日なし。全年齢共通の無料運行は対象外。保健福祉課で高齢者固有支援を確認。"
@@ -1126,7 +1138,7 @@
           "url": "https://www.town.watarai.lg.jp/contents_detail.php?co=cat&frmCd=1-10-1-0-0&frmId=2586",
           "label": "度会町内のバスの運行について",
           "updated": "2026-04-01",
-          "checked": "2026-10-06"
+          "checked": "2026-12-24"
         }
       ],
       "flag": "高齢者タクシー助成はバス対象外。高齢者固有の支援はみらい安心課0596-62-2423へ確認。"

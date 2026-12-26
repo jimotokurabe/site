@@ -295,5 +295,76 @@
         "location": "案内本文"
       }
     ]
+  },
+  "mie:taki": {
+    "status": "approved",
+    "checked": "2026-12-21",
+    "scope": "多気町の公共交通と2026年4月改訂の乗り物マップ",
+    "paragraphs": [
+      {
+        "text": "エリアタクシー「でん多」は、指定された乗降場所の間を移動する予約制の乗合交通です。町の案内では、前日から乗車希望時間帯の1時間前までに、日時・乗降場所・人数などを電話で予約します。",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "text": "2026年4月改訂の案内では、土日祝日を含む全日運行で、住む地域に関係なく利用できます。予約が満員のときは乗車時刻の調整があります。",
+        "sources": [
+          2
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "多気町「多気町の公共交通について」",
+        "url": "https://www.town.taki.mie.jp/life/soshiki/kankyo/1/490.html",
+        "location": "でん多の利用方法と乗り方"
+      },
+      {
+        "label": "多気町「多気町乗り物マップについて」",
+        "url": "https://www.town.taki.mie.jp/life/kakukayori/3940.html",
+        "location": "令和8年4月1日改訂"
+      }
+    ]
+  },
+  "mie:tamaki": {
+    "status": "approved",
+    "checked": "2026-12-21",
+    "scope": "会員登録と予約・運行",
+    "paragraphs": [
+      {
+        "text": "元気バスを使うには、社会福祉協議会または役場保健福祉課で会員登録し、乗る場所と降りる場所を決めて予約します。町内の決められた乗降場の間を無料で利用でき、年末年始は運休です。",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "玉城町「元気バス」",
+        "url": "https://kizuna.town.tamaki.mie.jp/kurashi/bus/index.html",
+        "location": "会員登録と予約・運行"
+      }
+    ]
+  },
+  "mie:watarai": {
+    "status": "approved",
+    "checked": "2026-12-21",
+    "scope": "2026年6月18日掲載、対象者・申請・利用方法",
+    "paragraphs": [
+      {
+        "text": "通院や調剤薬局での薬の受け取りに使うタクシーの助成は、町内居住の住民税非課税世帯で障がいや要介護認定などの条件があります。対象外となる場合もあるため、申請前に町の対象者欄を確認してください。",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "度会町「高齢者・重度心身障害者タクシー料金助成事業」",
+        "url": "https://www.town.watarai.lg.jp/contents_detail.php?frmId=3504",
+        "location": "2026年6月18日掲載、対象者・申請・利用方法"
+      }
+    ]
   }
 }
