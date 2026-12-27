@@ -34,6 +34,11 @@ CITIES = [
 # 対象条件の文から読み取った区分。min/max=年代（歳）、henno=返納済み（免許を持たない）が条件、
 # or_henno=年齢条件を満たすか、返納済みならどの年齢でも対象、extra=入力では判定できず別枠に出す。
 RETURN = '運転免許の自主返納に関する支援'  # 返納特典の記録には制度名がないため、この呼び名で出す
+# 市区の公式案内を個別に照合した、診断専用の補足。運賃や対象路線は公式で確認する。
+SUPPLEMENTS = {
+    'itabashi': [dict(name='東京都シルバーパス', cond='満70歳以上の都民。寝たきり等でバスの利用が困難な方を除く。', body='都内の民営バスや都営交通に使えるパスを購入できます。費用や対象交通は公式案内で確認してください。', src='板橋区 シルバーパス', url='https://www.city.itabashi.tokyo.jp/kenko/kourei/josei/1003558.html', checked='2026-12-27', min=70)],
+    'kashiwa': [dict(name='東武バス ラブリーパス', cond='65歳以上。対象路線や購入条件は事業者に確認。', body='東武バスの高齢者向け定期券を購入できます。', src='柏市内のバスの高齢者割引', url='https://www.city.kashiwa.lg.jp/kotsuseisaku/bus-discount.html', checked='2026-12-27', min=65)],
+}
 RULES = {
     ('sendai', '敬老乗車証（ICカード）'): dict(min=70),
     ('sendai', '敬老乗車証（愛子観光バス・タケヤ交通回数券）'): dict(min=70),
@@ -102,6 +107,7 @@ def build_data():
                                                   names=[x['name'] for x in n['rows'] + n['extra']]))
     for pref, slug, pref_name, nb in CITIES:
         c = city_record(pref, slug)
+        c['rows'].extend(SUPPLEMENTS.get(slug, []))
         n = city_record(pref, nb)
         c.update(pref_name=pref_name, neighbor=dict(slug=nb, name=n['name'], page=n['page'],
                                                     names=[x['name'] for x in n['rows'] + n['extra']]))
@@ -185,7 +191,7 @@ def diagnosis_page(shell, root=None, draft=False):
     for css in ('diagnosis-card.css', 'diagnosis-multi.css'):
         soup.head.append(soup.new_tag('link', rel='stylesheet', href=f'../assets/{css}?v=20261224'))
     apply_site_header(soup, base='../')
-    for src in ('../assets/warm-guides.js', '../assets/diagnosis-multi.js?v=20261224'):
+    for src in ('../assets/warm-guides.js', '../assets/diagnosis-multi.js?v=20261227'):
         soup.body.append(soup.new_tag('script', src=src, defer=True))
     return str(soup)
 
