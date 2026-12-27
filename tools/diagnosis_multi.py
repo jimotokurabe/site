@@ -39,7 +39,9 @@ SUPPLEMENTS = {
     'itami': [dict(name='阪神バス 運転免許自主返納割引', cond='65歳以上で、兵庫県内の住所が記載された運転経歴証明書を持つ方。対象路線・利用方法は事業者に確認。', body='阪神バスの対象路線の運賃が割引されます。', src='阪神バス お得な割引運賃', url='https://www.hanshin-bus.co.jp/rosen/discount/index.html', checked='2026-12-27', min=65, henno=True)],
     'hokuei': [dict(name='日ノ丸バス 高齢者向け定期券「架け橋」', cond='満70歳以上。対象路線・購入条件は事業者に確認。', body='日ノ丸バスの対象路線で使える高齢者向け定期券を購入できます。', src='日ノ丸自動車 よくある質問', url='https://hinomarubus.co.jp/faq/', checked='2026-12-27', min=70)],
     'sendai': [dict(name='宮城県タクシー協会の運転経歴証明書割引', cond='宮城県内在住の65歳以上で、運転経歴証明書を提示できる方。対象は協会加盟各社。', body='対象タクシーの料金が割引されます。詳細は事業者へ確認してください。', src='宮城県 運転免許自主返納支援施策一覧（2026年9月15日現在）', url='https://www.pref.miyagi.jp/documents/40612/zisyuhennou08915.pdf', checked='2026-12-27', min=65, henno=True)],
-    'itabashi': [dict(name='東京都シルバーパス', cond='満70歳以上の都民。寝たきり等でバスの利用が困難な方を除く。', body='都内の民営バスや都営交通に使えるパスを購入できます。費用や対象交通は公式案内で確認してください。', src='板橋区 シルバーパス', url='https://www.city.itabashi.tokyo.jp/kenko/kourei/josei/1003558.html', checked='2026-12-27', min=70)],
+    'itabashi': [dict(name='東京都シルバーパス', cond='満70歳以上の都民。寝たきり等でバスの利用が困難な方を除く。', body='都内の民営バスや都営交通に使えるパスを購入できます。費用や対象交通は公式案内で確認してください。', src='板橋区 シルバーパス', url='https://www.city.itabashi.tokyo.jp/kenko/kourei/josei/1003558.html', checked='2026-12-27', min=70),
+        dict(name='国際興業バス 彩京のびのびパス', cond='65歳以上。対象路線・発売期間や購入条件は事業者に確認。', body='板橋区のりんりんGOを含む対象路線の定期券を購入できます。', src='国際興業バス 彩京のびのびパス', url='https://5931bus.com/routebus/pass/detail/saikyo_nobinobi.html', checked='2026-12-27', min=65),
+        dict(name='個人タクシーの免許返納割引', cond='免許を全部自主返納し、運転経歴証明書を提示する方。実施しない事業者もあるため事前に確認。', body='実施事業者のタクシー運賃が割引されます。', src='全国個人タクシー協会関東支部 割引制度', url='https://kojin-taxi-kanto.jp/waribiki', checked='2026-12-27', henno=True)],
     'kashiwa': [dict(name='東武バス ラブリーパス', cond='65歳以上。対象路線や購入条件は事業者に確認。', body='東武バスの高齢者向け定期券を購入できます。', src='柏市内のバスの高齢者割引', url='https://www.city.kashiwa.lg.jp/kotsuseisaku/bus-discount.html', checked='2026-12-27', min=65)],
 }
 RULES = {
