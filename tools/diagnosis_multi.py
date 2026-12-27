@@ -36,6 +36,7 @@ CITIES = [
 RETURN = '運転免許の自主返納に関する支援'  # 返納特典の記録には制度名がないため、この呼び名で出す
 # 市区の公式案内を個別に照合した、診断専用の補足。運賃や対象路線は公式で確認する。
 SUPPLEMENTS = {
+    'itami': [dict(name='阪神バス 運転免許自主返納割引', cond='65歳以上で、兵庫県内の住所が記載された運転経歴証明書を持つ方。対象路線・利用方法は事業者に確認。', body='阪神バスの対象路線の運賃が割引されます。', src='阪神バス お得な割引運賃', url='https://www.hanshin-bus.co.jp/rosen/discount/index.html', checked='2026-12-27', min=65, henno=True)],
     'hokuei': [dict(name='日ノ丸バス 高齢者向け定期券「架け橋」', cond='満70歳以上。対象路線・購入条件は事業者に確認。', body='日ノ丸バスの対象路線で使える高齢者向け定期券を購入できます。', src='日ノ丸自動車 よくある質問', url='https://hinomarubus.co.jp/faq/', checked='2026-12-27', min=70)],
     'sendai': [dict(name='宮城県タクシー協会の運転経歴証明書割引', cond='宮城県内在住の65歳以上で、運転経歴証明書を提示できる方。対象は協会加盟各社。', body='対象タクシーの料金が割引されます。詳細は事業者へ確認してください。', src='宮城県 運転免許自主返納支援施策一覧（2026年9月15日現在）', url='https://www.pref.miyagi.jp/documents/40612/zisyuhennou08915.pdf', checked='2026-12-27', min=65, henno=True)],
     'itabashi': [dict(name='東京都シルバーパス', cond='満70歳以上の都民。寝たきり等でバスの利用が困難な方を除く。', body='都内の民営バスや都営交通に使えるパスを購入できます。費用や対象交通は公式案内で確認してください。', src='板橋区 シルバーパス', url='https://www.city.itabashi.tokyo.jp/kenko/kourei/josei/1003558.html', checked='2026-12-27', min=70)],
