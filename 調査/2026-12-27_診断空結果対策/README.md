@@ -11,3 +11,9 @@
 貝塚市の[市議会だより](https://www.city.kaizuka.lg.jp/kakuka/gikaijimu/gikai/menu/jouhou_koukai/shigikai_dayori/sigikaidayori_backnumber/reiwa7/dayori142gou/dayori142gouhtml/142gou2.html)では市独自の特典導入を検討しない旨と府のサポート制度の周知を確認したが、府の制度の個別特典・条件をこの診断へ反映できる根拠は未照合。下関市の2017年の広報に返納者向け割引の記載があったが、現行か確認できないため採用しない。
 
 検査：`python3 tools/check_publication.py` は issues 0、`python3 tools/validate_bus.py` は47県成功、`python3 tools/check_seo_fixes.py` は1982ページ成功、`node tools/test_diagnosis_switch.js` は144通りの切替・件数・空表示・計測呼出が一致。計測イベント名と判定基準は変更していない。
+
+## 追加照合（同日続き）
+
+上記は最初のコミット時点。続きの自治体別公式照合で、12自治体の0件を58→40通りに減らした。今回の追加は7件（仙台・北栄・伊丹・板橋2件・川崎・下関）で全件に自治体、運行事業者または運行事業者団体のURLを付け、18通りを埋めた。残り40通りは各市町の公式情報で当該条件に適用できる根拠が取れず、「公式で要確認」のままとした。CSVに組ごとの理由、自治体別公式照合.mdに公式資料と採否を記載する。
+
+津山市の返納判定は2024年の市広報に当時の根拠があるが、現行案内の本文取得ができず、診断の条件文に返納区分がない不一致が残る。現行条件が確認でき次第、返納者区分と証明書を条件文に加える修正案を自治体別の表に記載した。
