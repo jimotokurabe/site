@@ -1,0 +1,11 @@
+const fs=require('fs'),vm=require('vm');
+const html=fs.readFileSync('shindan/kasugai-komaki.html','utf8');
+const data=JSON.parse(html.match(/<script id="dg-data" type="application\/json">(.*?)<\/script>/s)[1]);
+const {execFileSync}=require('child_process');
+const expected=JSON.parse(execFileSync('python3',['-c',"import sys,json; sys.path.insert(0,'tools'); import diagnosis_multi as d; print(json.dumps({k:{a+'|'+s:d.count(c,int(a),s) for a,_ in d.AGES for s,_ in d.STATUS} for k,c in d.build_data().items()}))"],{encoding:'utf8'}));
+let events=[]; const els={};
+for(const id of ['dg-city','dg-age','dg-st','dg-card','dg-pages','dg-copy','dg-copied']) els[id]={value:'',innerHTML:'',selectedOptions:[{text:'test'}],addEventListener(type,fn){this.change=fn}};
+els['dg-city'].value='kasugai';els['dg-age'].value='80';els['dg-st'].value='done';
+const doc={getElementById(id){return id==='dg-data'?{textContent:JSON.stringify(data)}:els[id]}};
+vm.runInNewContext(fs.readFileSync('assets/diagnosis-multi.js','utf8'),{document:doc,location:{search:''},URLSearchParams,window:{jkAnalytics:{diagnosisView(){events.push('view')},diagnosisSelect(x){events.push(x)}}},navigator:{}});
+let count=0;for(const city of Object.keys(expected)) for(const key of Object.keys(expected[city])) {const [age,st]=key.split('|');els['dg-city'].value=city;els['dg-city'].change();els['dg-age'].value=age;els['dg-age'].change();els['dg-st'].value=st;els['dg-st'].change();const n=Number(els['dg-card'].innerHTML.match(/dg-count">(\d+)件/)[1]);if(n!==expected[city][key])throw Error(`${city} ${key} ${n}`);if(!n&&!els['dg-card'].innerHTML.includes('公式で要確認'))throw Error('missing confirmation');count++} if(events[0]!=='view'||events.length!==1+count*3)throw Error('events');console.log(`PASS: ${count} 切替組合せ、件数・空結果・計測呼出`);
