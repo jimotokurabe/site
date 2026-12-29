@@ -6,6 +6,19 @@ extraction that could omit a restriction, closure, or uncertainty.
 """
 import html
 import re
+import json
+from pathlib import Path
+
+# 検索結果測定中のページと公開対象外は既存のメタ情報を維持する。
+PRESERVED_CITY_KEYS = {
+    ("hokkaido", "sapporo"), ("aichi", "nagoya"), ("miyagi", "sendai"),
+    ("kanagawa", "yokohama"), ("saitama", "saitama"),
+    ("fukuoka", "kitakyushu"), ("chiba", "ichikawa"),
+    ("fukuoka", "fukuoka"), ("chiba", "chiba"),
+    ("miyagi", "ohira"), ("miyagi", "misato"),
+}
+_noindex = json.loads((Path(__file__).resolve().parents[1] / "data/noindex-municipal-pages.json").read_text(encoding="utf-8"))
+NOINDEX_CITY_PATHS = {entry["page"] for entry in _noindex["entries"]}
 from compact_records import has_sources
 
 
@@ -415,6 +428,11 @@ def make_city_content(pid,city,pref_data,adopted):
     else:description+=status_line
     if a.get('bus') and a['bus'].get('status')=='unknown':description+='バス支援の現在の条件は要確認です。'
     if key in DESCRIPTION_OVERRIDES:description=DESCRIPTION_OVERRIDES[key]
+    if key not in PRESERVED_CITY_KEYS and f'{pid}-menkyo-henno/{city["slug"]}.html' not in NOINDEX_CITY_PATHS:
+        title = f'{city["n"]}の免許返納｜支援の確認状況（{prefname}）'
+        description = (f'{city["n"]}の免許返納や返納後の支援について、掲載情報と確認状況を案内。'
+                       '対象や申請先などはページの記載と出典を確認できます。制度の内容や利用条件は地域によって異なるため、'
+                       '申し込み前に公式窓口の最新情報をお確かめください。')
     intro='<aside class="search-answer" id="quick-answer" aria-labelledby="quick-answer-title"><h2 id="quick-answer-title">まず知っておきたいこと</h2><p class="answer-intro">掲載情報から、よくある疑問を確認できます。</p>'+''.join(render_question(q,i) for i,q in enumerate(questions))+'</aside>'
     audit={'key':pid+':'+city['slug'],'title':title,'title_evidence_keys':title_keys,'return_state':state,
            'bus_state':a['bus'].get('status') if a.get('bus') else 'unlisted',
