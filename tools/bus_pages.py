@@ -137,8 +137,9 @@ def bus_page(pref_data, bus, draft, shell, jdate):
     common_link = (f'<p><a href="{e(common["url"])}" target="_blank" rel="noopener">{e(common["label"])}</a>も別に確認できます。</p>'
                    if common.get('url') else '')
     taxi_link = f'<a href="{pref["id"]}-taxi.html">高齢者のタクシー助成</a> ／ ' if pref_data.get('taxi') else ''
-    title = f"{pref['name']}の高齢者バス助成・敬老パス {total}{pref['unit']}比較｜じもとくらべ"
-    description = f"{pref['name']}の高齢者バス助成・敬老パスを対象、料金、使える路線、申し込みで比較。{total}{pref['unit']}の公式資料を調査し、未確認の点も表示。{jdate(bus['checked'])}確認。"
+    title = f"{pref['name']}の高齢者バス助成｜対象・料金を市町村で比較｜じもとくらべ"
+    description = (f"{pref['name']}の高齢者バス助成を、市町村ごとに比較。対象条件、利用時の費用、使える路線や申し込み方法を確認できます。"
+                   "公式資料をもとに掲載し、確認が必要な情報も表示しています。詳しい条件は各市町村の案内をご確認ください。")
     heading = '高齢者のバス代、<br>住むまちでどう違う？'
     search_answer = ""
     if pref["id"] in ("gifu", "kagoshima"):

@@ -6,6 +6,19 @@ extraction that could omit a restriction, closure, or uncertainty.
 """
 import html
 import re
+import json
+from pathlib import Path
+
+# 検索結果測定中のページと公開対象外は既存のメタ情報を維持する。
+PRESERVED_CITY_KEYS = {
+    ("hokkaido", "sapporo"), ("aichi", "nagoya"), ("miyagi", "sendai"),
+    ("kanagawa", "yokohama"), ("saitama", "saitama"),
+    ("fukuoka", "kitakyushu"), ("chiba", "ichikawa"),
+    ("fukuoka", "fukuoka"), ("chiba", "chiba"),
+    ("miyagi", "ohira"), ("miyagi", "misato"),
+}
+_noindex = json.loads((Path(__file__).resolve().parents[1] / "data/noindex-municipal-pages.json").read_text(encoding="utf-8"))
+NOINDEX_CITY_PATHS = {entry["page"] for entry in _noindex["entries"]}
 from compact_records import has_sources
 
 
@@ -350,6 +363,58 @@ def render_question(q,index):
     return h
 
 
+def search_support_types(a):
+    """Use only names present in adopted records, without implying eligibility."""
+    c = a['return']
+    text = ' '.join(values(c.get('what')) + values(c.get('amt')))
+    labels = []
+    for pattern, label in (
+        (r'ICOCA', 'ICOCA'), (r'hanica', 'hanica'), (r'マナカ|manaca', 'マナカ'),
+        (r'SUGOCA', 'SUGOCA'), (r'商品券', '商品券'), (r'図書カード', '図書カード'),
+        (r'タクシー', 'タクシー支援'), (r'バス', 'バス支援'),
+        (r'定期券', '定期券支援'), (r'自転車', '自転車支援'),
+        (r'経歴証明書.*(?:手数料|交付費用)|(?:手数料|交付費用).*経歴証明書', '証明書の費用助成'),
+    ):
+        if re.search(pattern, text, re.I):
+            labels.append(label)
+    bus = a.get('bus') or {}
+    if bus.get('status') in ('active', 'henno') and bus.get('programs') and 'バス支援' not in labels:
+        labels.append('バス支援')
+    taxi = a.get('taxi') or {}
+    if taxi.get('k') in ('yes', 'care', 'henno_only') and 'タクシー支援' not in labels:
+        labels.append('タクシー支援')
+    shared = a.get('statewide') or {}
+    shared_text = ' '.join(values(shared.get('title')) + values(shared.get('body')))
+    if re.search(r'協賛店|協力店|協力する店|加盟店', shared_text) and '割引' in shared_text:
+        labels.append('協力店割引')
+    return labels
+
+
+def search_city_metadata(city, prefname, a):
+    labels = search_support_types(a)
+    state = a['return'].get('k')
+    status_label = {'end': '終了情報', 'notfound': '確認状況', 'none': '確認状況'}.get(state)
+    parts = ([status_label] if status_label else []) + labels[:2]
+    suffix = '・'.join(parts) if parts else '支援の確認状況'
+    title = f'{city["n"]}の免許返納特典｜{suffix}（{prefname}）'
+    while len(title) > 38 and len(parts) > 1:
+        parts.pop()
+        title = f'{city["n"]}の免許返納特典｜{"・".join(parts)}（{prefname}）'
+    status = {'end': '市町村の返納支援には終了した情報を含みます。',
+              'notfound': '市町村独自の返納特典は掲載調査では確認できていません。',
+              'none': '市町村独自の返納特典がないとする公式案内を掲載しています。'}.get(state, '')
+    if labels:
+        topics = '・'.join(labels[:4])
+        description = (f'{prefname}の{city["n"]}の免許返納特典と、{topics}の掲載情報を案内。'
+                       f'{status}返納を条件とするかどうかや対象、申請先、公式出典を確認できます。'
+                       '利用前に自治体の最新情報をご確認ください。')
+    else:
+        description = (f'{prefname}の{city["n"]}の免許返納特典と返納後の支援について、掲載情報を案内。'
+                       f'{status}対象条件や申請先、公式出典を確認できます。制度の内容は地域によって異なるため、'
+                       '利用前に自治体の最新情報をご確認ください。')
+    return title, description
+
+
 def make_city_content(pid,city,pref_data,adopted):
     a=adopted;key=(pid,city['slug']);c=a['return'];prefname=pref_data['pref']['name'];a['prefname']=prefname
     title,title_keys=title_content(pid,city,a)
@@ -415,6 +480,8 @@ def make_city_content(pid,city,pref_data,adopted):
     else:description+=status_line
     if a.get('bus') and a['bus'].get('status')=='unknown':description+='バス支援の現在の条件は要確認です。'
     if key in DESCRIPTION_OVERRIDES:description=DESCRIPTION_OVERRIDES[key]
+    if key not in PRESERVED_CITY_KEYS and f'{pid}-menkyo-henno/{city["slug"]}.html' not in NOINDEX_CITY_PATHS:
+        title, description = search_city_metadata(city, prefname, a)
     intro='<aside class="search-answer" id="quick-answer" aria-labelledby="quick-answer-title"><h2 id="quick-answer-title">まず知っておきたいこと</h2><p class="answer-intro">掲載情報から、よくある疑問を確認できます。</p>'+''.join(render_question(q,i) for i,q in enumerate(questions))+'</aside>'
     audit={'key':pid+':'+city['slug'],'title':title,'title_evidence_keys':title_keys,'return_state':state,
            'bus_state':a['bus'].get('status') if a.get('bus') else 'unlisted',

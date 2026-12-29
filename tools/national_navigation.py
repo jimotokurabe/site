@@ -115,8 +115,9 @@ for p,d in prefs.items():
  page_body.select_one('.pref-layout').insert_after(BeautifulSoup(render_changes(recent_changes, p), 'html.parser'))
  body=str(page_body)
  unit=d['pref'].get('unit','市区町村')
- title=name+str(len(cs))+unit+'の免許返納特典・交通支援を比較｜金額・対象条件'
- description=name+str(len(cs))+unit+'の免許返納特典、バス助成・敬老パス、タクシー支援を比較。金額・本人負担・対象条件・出典と確認日を一覧で確認し、名前や地域で絞り込めます。'
+ title=f'{name}の免許返納特典｜市町村の支援を比較'
+ description=(f'{name}の免許返納特典や交通支援の掲載状況を、市町村ごとに比較。対象条件や費用、出典と確認日を一覧で確認できます。'
+              '名前や地域で絞り込み、気になる市町村の詳しい情報や公式案内へ進めます。')
  if p in SEARCH_TITLE_PREFS:
   title=f'{name}の免許返納特典｜{len(cs)}{unit}の支援を比較'
   description=(f'{name}の免許返納で受けられる特典や、バス助成・敬老パス、タクシー支援を{len(cs)}{unit}ごとに比較。'

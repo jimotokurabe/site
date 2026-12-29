@@ -596,12 +596,17 @@ def generate_pages(data, draft=True):
         relative = f'{pid}-gomi-support/index.html'
         name = _pref_name(pid)
         pages[relative] = _finish(_prefecture_main(pid, cities, sources), relative,
-            f'{name}のごみ出し支援を市町村から探す｜じもとくらべ',
-            f'{name}の掲載市町村から、日常ごみ・粗大ごみの支援と相談先を確認できます。',draft=draft,is_index=True)
+            f'{name}のごみ出し支援｜市町村の相談先を探す｜じもとくらべ',
+            (f'{name}の掲載市町村から、日常ごみや粗大ごみの支援情報を探せます。対象条件や費用、相談先と公式出典を地域ごとに確認できます。'
+             '掲載のない市町村も支援がないとは限りません。詳しい条件は自治体へご相談ください。'),draft=draft,is_index=True)
     for city in data.get('cities', []):
         relative = _slug(city)
-        title_text = f'{city["name"]}でごみを運び出せないとき｜じもとくらべ'
-        description_text = f'{city["name"]}の日常ごみ支援、粗大ごみ収集、室内搬出、自己搬入の条件と相談先。'
+        title_text = f'{city["name"]}のごみ出し支援｜出し方と相談先｜じもとくらべ'
+        description_text = (f'{city["name"]}の日常ごみや粗大ごみの出し方、運び出しに関する掲載情報を案内。対象条件や相談先、公式出典を確認できます。'
+                            '掲載のない支援もあるため、詳しい条件や受付状況は自治体の公式窓口にお確かめください。')
+        if relative in {'fukuoka-gomi-support/fukuoka.html', 'chiba-gomi-support/chiba.html'}:
+            title_text = f'{city["name"]}でごみを運び出せないとき｜じもとくらべ'
+            description_text = f'{city["name"]}の日常ごみ支援、粗大ごみ収集、室内搬出、自己搬入の条件と相談先。'
         if relative == 'kyoto-gomi-support/kyoto.html':
             # 2026-12-26 検索の掲載順位は12位で説明文が短かったため具体化。室内搬出は本文のとおり「市制度は未確認」と書く
             title_text = '京都市でごみを運び出せないとき｜玄関先収集・粗大ごみ・持込の条件｜じもとくらべ'
