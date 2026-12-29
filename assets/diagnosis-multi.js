@@ -47,6 +47,7 @@
     const rows = pick(c, age, st), n = rows.length, name = c.name;
     let h = `<h2>${esc(name)}で、この条件で受けられる支援 <span class="dg-count">${n}件</span></h2><p class="dg-sub">${esc($('dg-age').selectedOptions[0].text)}・${esc($('dg-st').selectedOptions[0].text)}</p>`;
     if (!n) h += `<div class="dg-empty"><strong>公式で要確認</strong><br>${empty(c)} 記録は網羅的ではないため、公式ページや窓口で対象となる支援を確認してください。</div>`;
+    if (c.unverified) h += `<div class="dg-empty"><strong>公式で要確認</strong><br>条件や出典を判断できない記録は件数に含めていません。公式ページや窓口でご確認ください。</div>`;
     for (const {r, tag} of rows)
       h += `<div class="dg-row"><h3>${esc(r.name)}${tag ? `<span class="dg-tag">${esc(tag)}</span>` : ''}</h3><dl><dt>条件</dt><dd>${esc(r.cond)}</dd><dt>内容</dt><dd>${esc(r.body)}</dd></dl><p class="dg-meta">出典：<a href="${esc(r.url)}">${esc(r.src)}</a>／確認日 ${esc(r.checked)}</p></div>`;
     for (const x of c.extra)

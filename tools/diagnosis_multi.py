@@ -29,6 +29,16 @@ CITIES = [
     ('kanagawa', 'kawasaki', '神奈川県', 'yokohama'),
     ('tokyo', 'itabashi', '東京都', 'nerima'),
     ('yamaguchi', 'shimonoseki', '山口県', 'mine'),
+    ('akita', 'kosaka', '秋田県', 'kazuno'),
+    ('akita', 'nikaho', '秋田県', 'yurihonjo'),
+    ('saitama', 'soka', '埼玉県', 'yashio'),
+    ('saitama', 'shiki', '埼玉県', 'fujimi'),
+    ('hokkaido', 'nakafurano', '北海道', 'furano'),
+    ('fukushima', 'kaneyama', '福島県', 'tadami'),
+    ('ishikawa', 'kaga', '石川県', 'komatsu'),
+    ('nara', 'yamatotakada', '奈良県', 'kashihara'),
+    ('fukushima', 'ono', '福島県', 'tamura'),
+    ('miyazaki', 'saito', '宮崎県', 'nishimera'),
 ]
 
 # 対象条件の文から読み取った区分。min/max=年代（歳）、henno=返納済み（免許を持たない）が条件、
@@ -60,7 +70,31 @@ RULES = {
     ('kawasaki', '高齢者特別乗車証IC登録'): dict(min=70),
     ('kawasaki', '高齢者フリーパス'): dict(min=70),
     ('shimonoseki', 'いきいきシルバー100'): dict(min=70),
+    ('kosaka', 'かぶきんパス（65歳以上）'): dict(min=65),
+    ('kosaka', '運転免許証自主返納支援事業'): dict(henno=True),
+    ('nikaho', 'コミュニティバス無料パス（75歳以上）'): dict(min=75),
+    ('nikaho', 'コミュニティバス無料パス（返納者）'): dict(henno=True),
+    ('soka', '高年者フリーパス購入補助（東武ラブリーパス65～69歳）'): dict(min=65, max=69),
+    ('soka', '高年者フリーパス購入補助（東武ラブリーパス70歳以上）'): dict(min=70),
+    ('soka', '高年者フリーパス購入補助（朝日アクティブシニアパス）'): dict(min=70),
+    ('soka', '高年者フリーパス購入補助（国際興業彩京のびのびパス）'): dict(min=65),
+    ('shiki', '志木市デマンド交通'): dict(min=65),
+    ('shiki', RETURN): dict(min=70, henno=True),
+    ('nakafurano', 'なかふらの予約型乗合タクシー・なかモビ'): dict(min=65),
+    ('nakafurano', RETURN): dict(min=65, henno=True),
+    ('kaneyama', 'かねやま乗合タクシー'): dict(min=70),
+    ('kaneyama', RETURN): dict(min=65, henno=True),
+    ('kaga', 'のりあいタクシー（のりあい号）の70歳以上の割引定期券'): dict(min=70),
+    ('kaga', RETURN): dict(min=65, henno=True),
+    ('yamatotakada', 'きぼう号カード（高齢者優待乗車）'): dict(min=70),
+    ('yamatotakada', RETURN): dict(min=65, henno=True),
+    ('ono', '小野町タクシー利用料金助成制度（おの町えがおタクシー）'): dict(min=70, or_henno=True),
+    ('ono', RETURN): dict(min=70, henno=True),
+    ('saito', '西都市敬老バスカード'): dict(min=65),
+    ('saito', '宮交スマート65購入費補助'): dict(min=65),
 }
+EXPANDED = {'kosaka', 'nikaho', 'soka', 'shiki', 'nakafurano', 'kaneyama', 'kaga', 'yamatotakada', 'ono', 'saito'}
+
 AGES = (('60', '65歳未満'), ('67', '65〜69歳'), ('72', '70〜74歳'), ('80', '75歳以上'))
 STATUS = (('done', '返納済み'), ('plan', '返納予定'), ('worry', '運転に不安（返納は未定）'))
 
@@ -115,6 +149,12 @@ def build_data():
     for pref, slug, pref_name, nb in CITIES:
         c = city_record(pref, slug)
         c['rows'].extend(SUPPLEMENTS.get(slug, []))
+        if slug in EXPANDED:
+            original = c['rows'] + c['extra']
+            c['rows'] = [r for r in original if (slug, r['name']) in RULES
+                         and not r.get('confirm') and r.get('url') and r.get('checked')]
+            c['extra'] = []
+            c['unverified'] = len(c['rows']) < len(original)
         n = city_record(pref, nb)
         c.update(pref_name=pref_name, neighbor=dict(slug=nb, name=n['name'], page=n['page'],
                                                     names=[x['name'] for x in n['rows'] + n['extra']]))
@@ -166,7 +206,7 @@ def diagnosis_page(shell, root=None, draft=False):
 <header class="dg-hero">
 <p class="dg-test">公開テスト中。表示や内容を変えることがあります。</p>
 <h1>あなたの市町で、受けられる支援は？</h1>
-<p>自治体・年代・状況を選ぶと、公式ページで確かめて記録した制度のうち、当てはまるものを一覧にします。同じ県の隣町の記録とも件数を並べます。対象は、春日井市・小牧市と、訪問の多い10の市区町です。</p>
+<p>自治体・年代・状況を選ぶと、公式ページで確かめて記録した制度のうち、当てはまるものを一覧にします。同じ県の隣町の記録とも件数を並べます。対象は、春日井市・小牧市と、訪問の多い市区町です。</p>
 </header>
 <div class="dg-inputs">
 <label>自治体<select id="dg-city">{options}</select></label>
@@ -178,8 +218,8 @@ def diagnosis_page(shell, root=None, draft=False):
 <p class="dg-note">制度名・条件・内容は、公式ページを確かめて記録した本文のままです。金額の計算や、受けられるかどうかの最終判断はしていません。申し込む前に、出典の公式ページで確かめてください。入力した内容は送信も保存もしません。</p>
 <p class="dg-note" id="dg-pages"></p>
 <script type="application/json" id="dg-data">{blob}</script>'''
-    raw = shell(title='市町で受けられる支援を診断｜春日井市・小牧市・仙台市ほか12市区町｜じもとくらべ',
-                description='春日井市・小牧市・仙台市・柏市・大分市など12の市区町で、バス・タクシーなどの高齢者向け支援を、年代と状況で絞り込みます。制度名・条件・内容・出典・確認日は公式ページを確かめた記録のまま。受けられるかの最終判断はしません。',
+    raw = shell(title='市町で受けられる支援を診断｜春日井市・小牧市・仙台市ほか22市区町｜じもとくらべ',
+                description='春日井市・小牧市・仙台市・柏市・大分市など22の市区町で、バス・タクシーなどの高齢者向け支援を、年代と状況で絞り込みます。制度名・条件・内容・出典・確認日は公式ページを確かめた記録のまま。受けられるかの最終判断はしません。',
                 path=PATH, main=main, draft=draft, base='../')
     soup = BeautifulSoup(raw, 'html.parser')
     soup.body['class'] = ['diagnosis-page']
