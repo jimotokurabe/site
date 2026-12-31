@@ -69,6 +69,7 @@ input.addEventListener('compositionstart',()=>composing=true);input.addEventList
 '''
 home=BeautifulSoup(body,'html.parser')
 hero=home.select_one('.hero')
+home.insert(0, BeautifulSoup('<nav class="top-entrances" aria-label="主な入口"><a href="shindan/kasugai-komaki.html">市区町の支援を診断 <small>対応地域のみ</small> →</a><a href="#prefectures">県ごとに比べる →</a><a href="menkyo-henno-guide.html">制度の基本を読む →</a></nav>', 'html.parser'))
 hero.select_one('.eyebrow').string='いつものまちで、これからも。'
 hero.h1.clear();hero.h1.append(BeautifulSoup('免許返納の特典を、<br>お住まいの地域から。','html.parser'))
 hero.select_one('.lead').string='バス代やタクシー代の支援、通院・買い物の足を、市町村ごとに確認できます。'
